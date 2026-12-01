@@ -18,10 +18,10 @@ feature_v2:
   - id: f08fa0de-a550-4acd-b570-f81cf1d03aaf
     internal-label: Commerce ecosystem
 nudge: true
-source-git-commit: 36290545f5b405f0ab8d0e75da8758a16047348d
+source-git-commit: feccf96a0c3dff4ada64a0d95abb8cc14690a159
 workflow-type: tm+mt
-source-wordcount: '132'
-ht-degree: 3%
+source-wordcount: '134'
+ht-degree: 2%
 ---
 
 # Commerce 정보 센터 {#information-center}
@@ -49,6 +49,7 @@ ht-degree: 3%
   - [개요](migration-adoption/overview.md)
 - 구현 안내서 {#implementation-guides}
   - [개요](implementation-guides/overview.md)
+  - [[!DNL Adobe Brand Visibility] 통합 개요](implementation-guides/comm-abv-integration-overview.md)
   - [새 상점 만들기](implementation-guides/build-new-storefront.md)
   - [기존 상점 현대화](implementation-guides/modernize-storefront.md)
   - [결제 구성](implementation-guides/configure-payments.md)
