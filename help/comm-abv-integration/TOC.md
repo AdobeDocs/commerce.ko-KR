@@ -16,8 +16,8 @@ ht-degree: 3%
 - [사전 요구 사항](prerequisites.md)
 - 카탈로그 연결 {#connect}
   - [연결 경로 선택](connect-to-abv/overview.md)
-  - [ [!DNL Adobe Commerce] 카탈로그 연결](connect-to-abv/cloud-on-prem.md)
-  - [ [!DNL Adobe Commerce Optimizer] 카탈로그 연결](connect-to-abv/optimizer.md)
+  - [&#x200B; [!DNL Adobe Commerce] 카탈로그 연결](connect-to-abv/cloud-on-prem.md)
+  - [&#x200B; [!DNL Adobe Commerce Optimizer] 카탈로그 연결](connect-to-abv/optimizer.md)
   - 서드파티 상거래 카탈로그 연결 {#third-party}
     - [타사 통합 작동 방식](connect-to-abv/third-party/overview.md)
     - [카탈로그 데이터 준비](connect-to-abv/third-party/prepare-catalog-data.md)

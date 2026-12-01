@@ -16,8 +16,8 @@ ht-degree: 0%
 
 | 카탈로그가 다음에서 관리되는 경우 | 수행 | 누가 작업을 합니까 |
 | --- | --- | --- |
-| 클라우드 인프라 또는 온-프레미스의 [!DNL Adobe Commerce] 또는 [!DNL Adobe Commerce as a Cloud Service] | [카탈로그 연결 [!DNL Adobe Commerce] 2}](cloud-on-prem.md) | [!DNL Adobe Brand Visibility] 관리자(Commerce 관리자의 세부 정보 포함) |
-| [!DNL Adobe Commerce Optimizer] | [카탈로그 연결 [!DNL Adobe Commerce Optimizer] 2}](optimizer.md) | [!DNL Adobe Brand Visibility] 관리자 및 기술 계정 관리자 |
+| 클라우드 인프라 또는 온-프레미스의 [!DNL Adobe Commerce] 또는 [!DNL Adobe Commerce as a Cloud Service] | [카탈로그 연결 [!DNL Adobe Commerce] 2&rbrace;](cloud-on-prem.md) | [!DNL Adobe Brand Visibility] 관리자(Commerce 관리자의 세부 정보 포함) |
+| [!DNL Adobe Commerce Optimizer] | [카탈로그 연결 [!DNL Adobe Commerce Optimizer] 2&rbrace;](optimizer.md) | [!DNL Adobe Brand Visibility] 관리자 및 기술 계정 관리자 |
 | 서드파티 상거래 플랫폼 | 카탈로그를 [!DNL Adobe Commerce Optimizer]&#x200B;(으)로 수집한 다음 동기화 백 통합을 빌드하고 [!DNL Adobe Commerce Optimizer]에 연결합니다. [서드파티 통합 작동 방식](third-party/overview.md)(으)로 시작합니다. | 개발자, [!DNL Adobe Brand Visibility] 관리자 |
 
 연결한 후 [데이터 보강 개요](../enrich-products/overview.md)로 이동하여 기회를 검토하십시오.
