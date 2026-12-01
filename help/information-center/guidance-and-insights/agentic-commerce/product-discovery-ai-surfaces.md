@@ -55,7 +55,7 @@ ht-degree: 0%
 
 구매 결정에 영향을 미칠 수 있는 기회는 쇼핑객이 상점 앞에 방문하기도 전에 상실될 수 있습니다.
 
-Adobe의 [2026년 10월 연구](https://business.adobe.com/blog/ai-traffic-higher-revenue-per-visit-retail-holiday)에서는 미국 소매 웹 사이트에 대한 AI 참조 트래픽이 2026년 9월에 전년 동기 대비 71% 증가했음을 보여 줍니다. 이러한 방문은 비 AI 소스의 트래픽보다 방문당 83% 더 많은 매출을 창출했습니다.
+Adobe의 [2026년 10월 연구](https://business.adobe.com/kr/blog/ai-traffic-higher-revenue-per-visit-retail-holiday)에서는 미국 소매 웹 사이트에 대한 AI 참조 트래픽이 2026년 9월에 전년 동기 대비 71% 증가했음을 보여 줍니다. 이러한 방문은 비 AI 소스의 트래픽보다 방문당 83% 더 많은 매출을 창출했습니다.
 
 상거래 비즈니스의 경우 이는 새로운 트래픽 소스 이상을 나타냅니다. AI 시스템이 제품을 발굴, 이해, 추천할 수 있는 능력이 고객 확보에 점점 더 중요해지는 새로운 경쟁 환경을 도입한다.
 
