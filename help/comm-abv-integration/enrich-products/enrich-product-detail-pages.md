@@ -28,11 +28,11 @@ ht-degree: 0%
 
 PDP(Product Detail Page) 보강 기회는 AI 에이전트가 연결된 카탈로그에 있는 모든 제품 세부 정보에 액세스할 수 없는 제품 페이지를 찾습니다. AI 에이전트가 읽을 수 있는 상점 내 콘텐츠를 카탈로그 데이터와 비교하고 누락된 속성, 변형 및 제품 특성을 표시합니다.
 
-PDP 최적화를 배포하면 CDN 에지에서 [Edge에서 최적화](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview)를 통해 전달되고 AI 에이전트에만 제공됩니다. 구매자는 페이지가 변경되지 않은 상태로 표시되고 카탈로그, 상점 코드 및 상거래 백엔드가 수정되지 않습니다.
+PDP 최적화를 배포하면 CDN 에지에서 [Edge에서 최적화](https://experienceleague.adobe.com/ko/docs/brand-visibility/using/resources/optimize-at-edge/overview)를 통해 전달되고 AI 에이전트에만 제공됩니다. 구매자는 페이지가 변경되지 않은 상태로 표시되고 카탈로그, 상점 코드 및 상거래 백엔드가 수정되지 않습니다.
 
 PDP 보강은 모든 [카탈로그 원본](../overview.md#supported-sources)에 대해 동일한 방식으로 작동합니다.
 
-제안을 검토하고 배포하려면 [!DNL Adobe Brand Visibility] 설명서의 [제품 세부 정보 페이지 강화](https://experienceleague.adobe.com/en/docs/brand-visibility/using/dashboards/opportunities/enrich-product-detail-pages)를 참조하십시오.
+제안을 검토하고 배포하려면 [!DNL Adobe Brand Visibility] 설명서의 [제품 세부 정보 페이지 강화](https://experienceleague.adobe.com/ko/docs/brand-visibility/using/dashboards/opportunities/enrich-product-detail-pages)를 참조하십시오.
 
 ## 배포된 최적화 확인 {#verify}
 

@@ -15,7 +15,7 @@ ht-degree: 0%
 | 영업 기회 | 기능 | 승인된 변경 사항 이동 위치 |
 | --- | --- | --- |
 | [제품 카탈로그 보강](enrich-product-catalog.md) | 사본이 얇거나, 모호하거나, 일관성이 없는 경우 더 명확한 제품 이름과 설명을 제안합니다. | 카탈로그. 대상은 [카탈로그 원본](../overview.md#supported-sources)에 따라 다릅니다. |
-| [제품 세부 정보 페이지 보강](enrich-product-detail-pages.md) | AI 에이전트가 상점에서 액세스할 수 없는 제품 세부 정보를 식별합니다. | [Edge에서 최적화](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview)를 통해 CDN 에지에서 AI 에이전트에 제공됩니다. 쇼핑객 대면 매장은 변함이 없다. |
+| [제품 세부 정보 페이지 보강](enrich-product-detail-pages.md) | AI 에이전트가 상점에서 액세스할 수 없는 제품 세부 정보를 식별합니다. | [Edge에서 최적화](https://experienceleague.adobe.com/ko/docs/brand-visibility/using/resources/optimize-at-edge/overview)를 통해 CDN 에지에서 AI 에이전트에 제공됩니다. 쇼핑객 대면 매장은 변함이 없다. |
 
 ## Commerce 기회 열기 {#open-opportunities}
 
@@ -48,4 +48,4 @@ ht-degree: 0%
 
 <!-- TBD (SME): Confirm which view Stale suggestions appear in, and whether Stale also applies to PDP enrichment. -->
 
-[!DNL Adobe Brand Visibility] 인터페이스에서 검토, 배포 및 롤백 단계는 [[!DNL Adobe Brand Visibility] 기회 설명서](https://experienceleague.adobe.com/en/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog)를 참조하십시오.
+[!DNL Adobe Brand Visibility] 인터페이스에서 검토, 배포 및 롤백 단계는 [[!DNL Adobe Brand Visibility] 기회 설명서](https://experienceleague.adobe.com/ko/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog)를 참조하십시오.
