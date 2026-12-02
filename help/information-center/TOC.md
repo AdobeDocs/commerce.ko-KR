@@ -18,10 +18,10 @@ feature_v2:
   - id: f08fa0de-a550-4acd-b570-f81cf1d03aaf
     internal-label: Commerce ecosystem
 nudge: true
-source-git-commit: 885ac15bc30ac9d9fe9ab416db7fdbfcad0ff026
+source-git-commit: feccf96a0c3dff4ada64a0d95abb8cc14690a159
 workflow-type: tm+mt
-source-wordcount: '127'
-ht-degree: 3%
+source-wordcount: '134'
+ht-degree: 2%
 ---
 
 # Commerce 정보 센터 {#information-center}
@@ -39,6 +39,7 @@ ht-degree: 3%
   - [개요](guidance-and-insights/overview.md)
   - [쇼핑객 및 AI 에이전트를 위한 상거래 플랫폼 설계](guidance-and-insights/agentic-commerce/architectural-foundations-agentic-commerce.md)
   - [2027년 Agentic commerce: 상거래 리더를 위한 5가지 우선 순위](guidance-and-insights/agentic-commerce/five-priorities-commerce-leaders-2027.md)
+  - [AI 표면에 대한 제품 검색](guidance-and-insights/agentic-commerce/product-discovery-ai-surfaces.md)
   - [Adobe Commerce Live Search를 통해 제품 검색 개선](guidance-and-insights/catalog-management/improve-product-discovery-live-search.md)
 - 아키텍처 {#architecture}
   - [개요](architecture-options/overview.md)
@@ -48,6 +49,7 @@ ht-degree: 3%
   - [개요](migration-adoption/overview.md)
 - 구현 안내서 {#implementation-guides}
   - [개요](implementation-guides/overview.md)
+  - [[!DNL Adobe Brand Visibility] 통합 개요](implementation-guides/comm-abv-integration-overview.md)
   - [새 상점 만들기](implementation-guides/build-new-storefront.md)
   - [기존 상점 현대화](implementation-guides/modernize-storefront.md)
   - [결제 구성](implementation-guides/configure-payments.md)

@@ -1,8 +1,8 @@
 ---
-source-git-commit: 6df83f027ef780ad13c7310fe4c47638ed072b8d
+source-git-commit: cc890d8ee9715cfa2ce24979d57626eb5504deb3
 workflow-type: tm+mt
-source-wordcount: '2047'
-ht-degree: 0%
+source-wordcount: '1995'
+ht-degree: 1%
 ---
 # 새로운 기능 템플릿
 
@@ -12,6 +12,8 @@ ht-degree: 0%
 
 | 설명 | 유형 | 날짜/소스 |
 | --- | --- | --- |
+| REST 및 GraphQL API에 대한 시작 링크가 포함된 [머천다이징 API 지침](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/merchandising-services)이 추가되었습니다. | 기술 | [2026년 11월 25일](https://github.com/AdobeDocs/commerce.en/commit/f35140dc239c7a8682e4aa6533fd952016371b6c) |
+| Adobe Commerce as a Cloud Service에 대한 샌드박스 [릴리스 노트](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/release-notes)를 추가했습니다. | 릴리스 정보 | [2026년 11월 23일](https://github.com/AdobeDocs/commerce.en/commit/6cc38f7099ab33ba06677e804dc42034995a8935) |
 | 2026년 11월 18일 이후에 온보딩되는 고객에 대한 프로젝트가 이제 구성 가능한 카탈로그 데이터 모델과 함께 머천다이징 서비스를 사용하도록 프로비저닝되었음을 고객에게 알리도록 _Adobe Commerce as a Cloud Service 안내서_&#x200B;를 업데이트했습니다. | 기술 | [2026년 11월 23일](https://github.com/AdobeDocs/commerce.en/commit/a3c7e121397281fae0b8e9fd05697d71243eeb9d) |
 | Adobe Commerce as a Cloud Service에 대한 프로덕션 [릴리스 노트](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/release-notes)를 추가했습니다. | 릴리스 정보 | [2026년 11월 20일](https://github.com/AdobeDocs/commerce.en/commit/740feb6b01d0acc7c99fcbef5d91029d1a3cb15a) |
 | 보다 명확한 구성 지침, SKU 일치 지침 및 전체 확인 단계로 [AEM Assets 통합 설정 지침](https://experienceleague.adobe.com/ko/docs/commerce/aem-assets-integration/get-started/setup-synchronization)을 업데이트했습니다. 작성자 API 액세스, API 기반 메타데이터 통합 및 지원되는 대량 작업과 API 기반 자동화의 구분을 포함하여 [제품 시각적 개체 권한 경계](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/boundaries-limits#product-visuals-limits)를 명확히 했습니다. | 주요 업데이트 | [2026년 11월 20일](https://github.com/AdobeDocs/commerce.en/commit/5e9c42e5c93ac81604aa38bf3e55c5df729650a0) |
@@ -47,5 +49,3 @@ ht-degree: 0%
 | Adobe Commerce Optimizer 커넥터 안내서<br/>B2B용 Adobe Commerce Optimizer 커넥터에 대한 설명서를 추가했습니다.<br/>- B2B Commerce의 커넥터 설정에 대한 상호 참조 정보를 위해 [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/ko/docs/commerce/aco-optimizer-connector/overview) 및 [Adobe Commerce용 커넥터 설정](https://experienceleague.adobe.com/ko/docs/commerce/aco-optimizer-connector/get-started/get-started).<br/>- Adobe B2B Commerce 공유 카탈로그가 [!DNL Adobe Commerce Optimizer]에 동기화되는 방법을 설명하기 위해 [B2B 공유 카탈로그 프로젝션](https://experienceleague.adobe.com/ko/docs/commerce/aco-optimizer-connector/b2b-shared-catalog-projection) 항목을 추가했습니다.<br/>- 확장 설치 및 동기화 유효성 검사에 대해 설명하기 위해 [B2B Commerce용 커넥터를 설정합니다](https://experienceleague.adobe.com/ko/docs/commerce/aco-optimizer-connector/get-started/get-started-b2b-shared-catalogs).<br/>- [카탈로그 보기 동기화 모니터링](https://experienceleague.adobe.com/ko/docs/commerce/aco-optimizer-connector/manage-sync/catalog-view-sync/catalog-view-sync-status) 및 Adobe B2B용 [제한된 액세스 키 관리](https://experienceleague.adobe.com/ko/docs/commerce/aco-optimizer-connector/manage-sync/catalog-view-sync/restricted-access-keys)에 대한 새 주제를 추가했습니다.&lbrace;18 사용 안내서<br/>- 기존 수동 흐름과 함께 B2B 공유 카탈로그에 대한 자동 키 및 카탈로그 보기 프로비저닝을 설명하기 위해 [개인 카탈로그 보기](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/setup/private-catalog-view) 및 [제한된 액세스 키](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/setup/restricted-access-keys)를 업데이트했습니다.<br/> | 주요 업데이트, 새 주제 | [2026년 10월 1일](https://github.com/AdobeDocs/commerce.en/commit/479c14c5f7da567510e344364b0b721ad73eba6f) |
 | [사용자 지정 제품 유형](https://experienceleague.adobe.com/ko/docs/commerce/saas-data-export/data-synchronization/custom-product-types)을(를) 내보내는 방법에 대한 정보가 추가되었습니다. | 새 주제 | [2026년 9월 30일](https://github.com/AdobeDocs/commerce.en/commit/2564e6acca899868795e73346d66964c59b0a56c) |
 | Adobe Commerce as a Cloud Service에 대한 샌드박스 [릴리스 노트](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/release-notes)를 추가했습니다. | 주요 업데이트 | [2026년 9월 29일](https://github.com/AdobeDocs/commerce.en/commit/b1524825387c1d5fe061bdadf76f27b2f614879d) |
-| 동기화하는 동안 [사용자 지정 AEM 이미지 역할](https://experienceleague.adobe.com/ko/docs/commerce/aem-assets-integration/synchronize/custom-match)을(를) 유지하는 기능이 추가되었습니다. 또한 Adobe Commerce에서 [AEM Assets 통합 확장 업데이트를 비동기적으로 확인](https://experienceleague.adobe.com/ko/docs/commerce/aem-assets-integration/get-started/check-for-updates)하는 기능이 추가되었습니다. | 주요 업데이트 | [2026년 9월 28일](https://github.com/AdobeDocs/commerce.en/commit/44272d96ca697d54cbbfbb9ed5a045da94652d75) |
-| 번들형 및 그룹화된 제품이 지원되지 않는다고 잘못 언급된 [PaaS](https://experienceleague.adobe.com/ko/docs/commerce/product-recommendations/boundaries-limits) 및 [Commerce Optimizer](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/merchandising/recommendations/create) 모두에 대한 제품 권장 사항 설명서를 수정했습니다. | 피드백 | [2026년 9월 25일](https://github.com/AdobeDocs/commerce.en/commit/55b17947196acfa459934e4ee373469b84e16ea1) |

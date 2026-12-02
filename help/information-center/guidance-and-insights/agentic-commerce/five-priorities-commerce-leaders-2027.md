@@ -2,7 +2,6 @@
 title: '2027년 Agentic Commerce: Commerce 리더를 위한 5가지 우선 순위'
 description: AI 지원 쇼핑을 준비하고 데이터 준비, 발견 가능성, 인프라, 측정 및 실험을 다루는 브랜드에 대한 지침을 전달합니다.
 role: Leader
-recommendations: noCatalog
 autotag-review: '2026-11-13T23:51:37.941Z'
 TQID: 'https://experienceleague.adobe.com/CpeVDHdshsRznMyA0kj851-vvNbrPGbgdW2ZFMc8KlA'
 product_v2:
@@ -30,7 +29,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: fce1883288916620e0574412e01d67bad84309f5
+source-git-commit: 0b8e355a8131e5b7e2f2e6b83e825cc06f245e9c
 workflow-type: tm+mt
 source-wordcount: '1165'
 ht-degree: 0%
