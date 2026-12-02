@@ -47,8 +47,8 @@ topic_v2:
     internal-label: Data management
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-last-update: 2026-11-17
-source-git-commit: c56c73864a05604cbbca8126ba1eaed231875647
+last-update: 2026-12-01
+source-git-commit: eed8a5159edc3878885a5366985b24ef72a0d448
 workflow-type: tm+mt
 source-wordcount: '1522'
 ht-degree: 0%
