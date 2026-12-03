@@ -28,7 +28,7 @@ ht-degree: 0%
 
 ## 브랜드 가시성 개선
 
-[!DNL AI Product Discovery]은(는) AI 검색을 위해 제품 정보를 보강하는 기본 [!DNL Adobe Commerce] 기능입니다. PDP(Product Detail Page) 보강은 AI 웹 크롤러를 위해 속성, 변형, 옵션, 카테고리 관계, 가격 책정 및 가용성과 같은 구조화된 제품 팩트를 준비합니다. 쇼핑객 대상 매장을 변경하지 않고 [!DNL Optimize at Edge]을(를) 사용합니다. 카탈로그 보강은 구매자 의도에 맞게 제품 이름과 설명을 개선합니다. 판매자는 [!DNL Adobe Commerce] 카탈로그에 적용하기 전에 제안을 검토하고 승인할 수 있으며 브랜드 거버넌스 규칙이 제안된 사본을 안내할 수 있습니다. [[!DNL AI Product Discovery]](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview)에 대해 자세히 알아보세요.
+[!DNL AI Product Discovery]은(는) AI 검색을 위해 제품 정보를 보강하는 기본 [!DNL Adobe Commerce] 기능입니다. PDP(Product Detail Page) 보강은 AI 웹 크롤러를 위해 속성, 변형, 옵션, 카테고리 관계, 가격 책정 및 가용성과 같은 구조화된 제품 팩트를 준비합니다. 쇼핑객 대상 매장을 변경하지 않고 [!DNL Optimize at Edge]을(를) 사용합니다. 카탈로그 보강은 구매자 의도에 맞게 제품 이름과 설명을 개선합니다. 판매자는 [!DNL Adobe Commerce] 카탈로그에 적용하기 전에 제안을 검토하고 승인할 수 있으며 브랜드 거버넌스 규칙이 제안된 사본을 안내할 수 있습니다. [[!DNL AI Product Discovery]](https://experienceleague.adobe.com/ko/docs/commerce-admin/ai-product-discovery/guide-overview)에 대해 자세히 알아보세요.
 
 [!DNL Adobe Brand Visibility]은(는) 가맹점이 AI 검색 경험에서 브랜드 및 제품 가시성 기회를 검토할 수 있도록 지원하는 [!DNL Adobe Commerce]과의 통합입니다. 통합은 카탈로그 아키텍처에 따라 다릅니다. 판매자는 [!DNL Adobe Commerce] 카탈로그를 직접 연결하거나 [!DNL Adobe Commerce Optimizer]을(를) 서드파티 카탈로그의 중개자로 사용할 수 있습니다. [[!DNL Adobe Brand Visibility] Commerce과 통합](../../comm-abv-integration/overview.md)에 대해 자세히 알아보세요.
 
