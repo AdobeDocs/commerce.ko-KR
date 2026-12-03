@@ -25,7 +25,7 @@ ht-degree: 1%
     - [Adobe Commerce Optimizer에 대한 쇼핑객 인증 설정](authentication/aco-merchant.md)
     - [쇼핑객 인증을 위한 AI 에이전트 설정](authentication/aco-agent.md)
   - [구매자 MCP 서버에 연결](connect.md)
-  - [ [!DNL Google Pay] 설정](payments-integration.md)
+  - [&#x200B; [!DNL Google Pay] 설정](payments-integration.md)
 - [도구 참조](tools-reference.md)
 - 사용자 정의 도구 {#custom-tools}
   - [사용자 지정 도구 서버 만들기](custom-tools/create-server.md)
