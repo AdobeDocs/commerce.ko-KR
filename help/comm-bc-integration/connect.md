@@ -20,7 +20,7 @@ ht-degree: 0%
 
 ## 사전 요구 사항 {#prerequisites}
 
-- 조직에 [!DNL Adobe Brand Concierge]이(가) 프로비전되었습니다. 액세스하려면 Adobe 계정 팀에 문의하십시오. [[!DNL Adobe Brand Concierge] 설명서](https://experienceleague.adobe.com/en/docs/brand-concierge/content/home){target="_blank"}를 참조하세요.
+- 조직에 [!DNL Adobe Brand Concierge]이(가) 프로비전되었습니다. 액세스하려면 Adobe 계정 팀에 문의하십시오. [[!DNL Adobe Brand Concierge] 설명서](https://experienceleague.adobe.com/ko/docs/brand-concierge/content/home){target="_blank"}를 참조하세요.
 - Commerce 배포에 [!DNL Catalog Service] 및 [!DNL Live Search]이(가) 모두 구성되어 있고 나머지 [구매자 MCP 서버 필수 구성 요소](/help/shopper-mcp/prerequisites.md)를 충족합니다.
 - 연결하려는 Commerce 환경에 대한 환경 ID와 공개 Commerce 서비스 커넥터 API 키가 있습니다. Commerce 관리자는 두 가지를 모두 제공할 수 있습니다. [환경 식별](/help/shopper-mcp/connect.md#identify-environment)을 참조하세요.
 
@@ -99,4 +99,4 @@ ht-degree: 0%
 
 - [[!DNL Adobe Brand Concierge] 통합 개요](overview.md)
 - [구매자 MCP 서버 개요](/help/shopper-mcp/overview.md)
-- [[!DNL Adobe Brand Concierge] 설명서](https://experienceleague.adobe.com/en/docs/brand-concierge/content/home)
+- [[!DNL Adobe Brand Concierge] 설명서](https://experienceleague.adobe.com/ko/docs/brand-concierge/content/home)

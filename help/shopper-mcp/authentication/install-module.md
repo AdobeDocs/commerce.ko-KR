@@ -12,7 +12,7 @@ ht-degree: 0%
 
 # 구매자 MCP 인증 지원 모듈 설치
 
-[!BADGE PaaS만]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."}
+[!BADGE PaaS만]{type=Informative url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."}
 
 Shopper MCP 인증 활성화 모듈은 AI 에이전트에서 로그인할 수 있도록 해주는 [!DNL Adobe Commerce] OAuth 2.0 서버를 추가하고 Shopper MCP 서버에 스토어를 등록할 수 있도록 합니다. [쇼핑객 인증 설정](../authentication.md)의 첫 번째 단계입니다.
 
@@ -33,7 +33,7 @@ Shopper MCP 인증 활성화 모듈은 AI 에이전트에서 로그인할 수 �
 ## 시작하기 전에 {#before-you-begin}
 
 - [필수 구성 요소](../prerequisites.md)를 완료합니다.
-- 연결할 프로덕션 또는 샌드박스 환경에 대한 Commerce Services 커넥터 API 키를 구성합니다. [Commerce 서비스 커넥터](https://experienceleague.adobe.com/en/docs/commerce/user-guides/integration-services/saas)를 참조하십시오.
+- 연결할 프로덕션 또는 샌드박스 환경에 대한 Commerce Services 커넥터 API 키를 구성합니다. [Commerce 서비스 커넥터](https://experienceleague.adobe.com/ko/docs/commerce/user-guides/integration-services/saas)를 참조하십시오.
 
 ## 모듈 설치 {#install}
 

@@ -135,4 +135,4 @@ Ecommerce는 더 이상 상점 및 검색 결과에 제한되지 않습니다. L
 * [COMMERCE API](../../apis/commerce-apis.md)
 * [구매자 MCP 서버에 연결](/help/shopper-mcp/connect.md)
 * [[!DNL Adobe Brand Concierge] 통합 개요](/help/comm-bc-integration/overview.md)
-* [Commerce 개발자 에이전트 재생 목록](https://experienceleague.adobe.com/en/playlists/commerce-developer-agent) - Commerce 개발자 에이전트 설정 및 사용에 대한 기술 비디오를 시청합니다.
+* [Commerce 개발자 에이전트 재생 목록](https://experienceleague.adobe.com/ko/playlists/commerce-developer-agent) - Commerce 개발자 에이전트 설정 및 사용에 대한 기술 비디오를 시청합니다.

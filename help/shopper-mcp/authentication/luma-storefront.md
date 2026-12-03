@@ -12,7 +12,7 @@ ht-degree: 0%
 
 # Luma 상점 첫 화면의 로그인 구성
 
-[!BADGE PaaS만]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."}
+[!BADGE PaaS만]{type=Informative url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."}
 
 Luma 상점 첫 화면에서 쇼핑객이 [!DNL Adobe Commerce] 페이지에 로그인하므로 로그인은 [!DNL Adobe Commerce] 고객 세션을 사용합니다.
 
