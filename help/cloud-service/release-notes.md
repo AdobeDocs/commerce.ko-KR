@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c1bd52e33427ed9222ef72aadf791d424fff20bb
+source-git-commit: 986d8fdf946b57e2dddef3d11cde569e7c57beb2
 workflow-type: tm+mt
-source-wordcount: '10913'
+source-wordcount: '10925'
 ht-degree: 0%
 ---
 # 릴리스 정보
@@ -84,11 +84,11 @@ ht-degree: 0%
 
 ## 2026년 12월 - 릴리스 #1 {#latest}
 
-[!BADGE 샌드박스]{type=Caution tooltip="나열된 항목은 현재 샌드박스 환경에서만 사용할 수 있습니다. Adobe은 프로덕션 환경에서 릴리스를 사용하기 전에 예정된 변경 사항을 테스트할 시간을 제공하기 위해 먼저 샌드박스 환경에서 새 릴리스를 사용할 수 있도록 합니다."}
+<!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
-<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+[!BADGE 프로덕션]{type=Neutral tooltip="나열된 항목은 현재 프로덕션 환경에서 사용할 수 있습니다."}
 
-다음 항목은 2026년 12월 2일에 프로덕션 환경에 릴리스됩니다.
+다음 항목은 2026년 12월 2일에 프로덕션 환경에 릴리스되었습니다.
 
 >[!BEGINSHADEBOX]
 
@@ -98,7 +98,7 @@ ht-degree: 0%
 
 ### REST를 통해 재고 출처 지정
 
-다음 새 관리 REST 끝점은 소스 지정 및 가용성 기능을 제공합니다. <!-- ACCS-1884 -->
+다음 새 관리 REST 끝점은 [소스 지정](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/inventory-source-nomination) 및 가용성 기능을 제공합니다. <!-- ACCS-1884 -->
 
 * `GET /V1/carts/:cartId/nominated-sources` 및 `PUT /V1/carts/:cartId/nominated-sources`이(가) 각 장바구니 항목에 대해 지정된 인벤토리 원본을 읽고 설정합니다.
 * `GET /V1/inventory/source-availability`이(가) 저장소에 대한 소스당 가용성을 반환합니다.
@@ -126,7 +126,7 @@ ht-degree: 0%
 
 ### 고객 위시리스트 가져오기
 
-다음 새 REST 끝점을 사용하면 고객 희망 목록을 검색할 수 있습니다. <!-- ACCS-2330 -->
+다음 새 REST 끝점을 사용하면 [고객 희망 목록](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/customer-wishlists)을 검색할 수 있습니다. <!-- ACCS-2330 -->
 
 * `GET /V1/customers/:customerId/wishlists`이(가) 고객의 위시리스트를 반환합니다.
 * `GET /V1/customers/:customerId/wishlists/:wishlistId/items`이(가) 저장된 제품 옵션과 함께 위시리스트에 있는 항목을 반환합니다.
@@ -139,9 +139,9 @@ ht-degree: 0%
 
 [!DNL Commerce Admin]의 **[!UICONTROL Events List]**([!UICONTROL System] > [!UICONTROL Events] > [!UICONTROL Events List]) 및 **[!UICONTROL Webhooks List]**([!UICONTROL System] > [!UICONTROL Webhooks] > [!UICONTROL Webhooks List]) 페이지에 다시 디자인되고 검색 가능한 레이아웃이 있습니다. 모듈, 이벤트 또는 웹후크 이름으로 검색하고 목록 옆에 있는 창에서 페이로드 스키마(필드 이름 및 유형)를 볼 항목을 선택하고 해당 스키마를 JSON으로 복사할 수 있습니다. <!-- CEXT-6999 -->
 
-### 상점 등록 중 회사 설정 적용
+### 상점 등록 중 회사 주소록 설정 적용
 
-`createCompany` GraphQL 돌연변이는 이제 회사를 만들 때 회사 주소록 설정(`address_book_enabled` 및 `custom_shipping_address_enabled`)을 적용하는 선택적 `config` 입력을 허용합니다. <!-- USF-4527 -->
+[`createCompany` GraphQL 돌연변이](https://developer.adobe.com/commerce/webapi/graphql/schema/b2b/company/mutations/create#create-a-company-with-address-book-settings)이(가) 이제 회사를 만들 때 회사 주소록 설정(`address_book_enabled` 및 `custom_shipping_address_enabled`)을 적용하는 선택적 `config` 입력을 허용합니다. <!-- USF-4527 -->
 
 이 옵션은 기본적으로 비활성화되어 있습니다. 활성화하려면 [!UICONTROL Stores] > [!UICONTROL Settings] > [!UICONTROL Configuration] > [!UICONTROL Customers] > [!UICONTROL Company Configuration] > [!UICONTROL General]&#x200B;(으)로 이동하고 **[!UICONTROL Allow Company Configuration on Storefront Registration]**&#x200B;을(를) **예**(으)로 설정합니다. 이 필드는 **[!UICONTROL Allow Company Registration from the Storefront]**&#x200B;이(가) **예**(으)로 설정된 경우에만 나타납니다.
 
