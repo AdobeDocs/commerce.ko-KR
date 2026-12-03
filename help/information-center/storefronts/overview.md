@@ -30,9 +30,9 @@ subfeature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: ca6bb3543583c865c42b8f4d84f01e27a04f9223
+source-git-commit: ce5dee21a44fa9ef4c40256b3b60f0bbbfe24743
 workflow-type: tm+mt
-source-wordcount: '349'
+source-wordcount: '354'
 ht-degree: 0%
 ---
 
@@ -69,3 +69,4 @@ ht-degree: 0%
 
 - [아키텍처 개요](../architecture-options/overview.md)
 - [API](../apis/commerce-apis.md)
+- [구매자 MCP 서버에 연결](/help/shopper-mcp/connect.md)

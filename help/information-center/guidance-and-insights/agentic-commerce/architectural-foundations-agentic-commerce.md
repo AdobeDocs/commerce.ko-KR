@@ -48,9 +48,9 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 0b8e355a8131e5b7e2f2e6b83e825cc06f245e9c
+source-git-commit: 572624a9d5d86c93dd4ccca846df6f204d5e482d
 workflow-type: tm+mt
-source-wordcount: '1323'
+source-wordcount: '1330'
 ht-degree: 0%
 ---
 
@@ -133,4 +133,6 @@ Ecommerce는 더 이상 상점 및 검색 결과에 제한되지 않습니다. L
 * [정책](/help/optimizer/setup/policies.md)
 * [Adobe Commerce App Builder용 AI 코딩 개발자 도구](/help/cloud-service/migration/coding-tools.md)
 * [COMMERCE API](../../apis/commerce-apis.md)
+* [구매자 MCP 서버에 연결](/help/shopper-mcp/connect.md)
+* [[!DNL Adobe Brand Concierge] 통합 개요](/help/comm-bc-integration/overview.md)
 * [Commerce 개발자 에이전트 재생 목록](https://experienceleague.adobe.com/ko/playlists/commerce-developer-agent) - Commerce 개발자 에이전트 설정 및 사용에 대한 기술 비디오를 시청합니다.
