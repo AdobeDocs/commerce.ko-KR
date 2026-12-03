@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: fd87417a494987f33009d386019d870b306dcf73
+source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
 workflow-type: tm+mt
 source-wordcount: '1493'
 ht-degree: 0%
@@ -128,7 +128,7 @@ Catalog Service는 서비스로 작동하므로 통합자는 Commerce의 기본 
 <!--
 >[!NOTE]
 >
->Custom product types introduced by third-party extensions are not covered by this mapping. For [!DNL Commerce Storefront MCP] deployments (Early Access), a catalog enablement module can represent these custom types as simple products in the catalog data sent to [!DNL Catalog Service]. See [Support for custom product types in SaaS catalog data export](../data-export/custom-product-types.md).
+>Custom product types introduced by third-party extensions are not covered by this mapping. For [!DNL Commerce Shopper MCP Server] deployments (Early Access), a catalog enablement module can represent these custom types as simple products in the catalog data sent to the [!DNL Catalog Service]. See [Support for custom product types in SaaS catalog data export](../data-export/custom-product-types.md).
 -->
 
 #### 제품 보기 속성
@@ -155,7 +155,7 @@ Catalog Service는 서비스로 작동하므로 통합자는 Commerce의 기본 
 
 구현 프로세스에는 다음이 포함됩니다.
 
-1. [!BADGE PaaS만 해당]{type=Informative url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."} **[카탈로그 서비스 설치 및 구성](installation.md)**—카탈로그 서비스 확장을 설치 및 구성하고 [!DNL Commerce Services Connector]을(를) 사용하여 SaaS 연결을 설정합니다.
+1. [!BADGE PaaS만 해당]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."} **[카탈로그 서비스 설치 및 구성](installation.md)**—카탈로그 서비스 확장을 설치 및 구성하고 [!DNL Commerce Services Connector]을(를) 사용하여 SaaS 연결을 설정합니다.
 1. **상점 코드 업데이트**: Catalog Service GraphQL 쿼리를 프론트엔드에 통합합니다.
 1. **쿼리 라우팅**: 모든 카탈로그 서비스 쿼리는 GraphQL 게이트웨이(온보딩 중에 제공된 URL)를 통해 이동합니다.
 1. **데이터 동기화 모니터링 및 문제 해결**: 향상된 성능을 확인하고 결과를 모니터링합니다.

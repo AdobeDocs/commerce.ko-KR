@@ -34,9 +34,9 @@ feature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: eaffbfd6845ab15100e2c4a8350c0dfa1f363668
+source-git-commit: 572624a9d5d86c93dd4ccca846df6f204d5e482d
 workflow-type: tm+mt
-source-wordcount: '90'
+source-wordcount: '96'
 ht-degree: 0%
 ---
 
@@ -45,6 +45,8 @@ ht-degree: 0%
 이 안내서에서는 여러 Adobe Commerce 제품 및 서비스를 포괄하는 일반적인 구현 여정을 안내합니다. 각 안내서는 문제를 설명하고 자세한 단계에 대한 신뢰할 수 있는 설명서를 가리킵니다.
 
 - [새 상점 만들기](build-new-storefront.md)
+- [구매자 MCP 서버 개요](shopper-mcp-overview.md)
+- [[!DNL Brand Concierge] 통합 개요](brand-concierge-integration-overview.md)
 - [[!DNL Adobe Brand Visibility] 통합 개요](comm-abv-integration-overview.md)
 - [기존 상점 현대화](modernize-storefront.md)
 - [결제 구성](configure-payments.md)
