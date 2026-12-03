@@ -1,7 +1,7 @@
 ---
-source-git-commit: cc890d8ee9715cfa2ce24979d57626eb5504deb3
+source-git-commit: 2323cf448bd5e25f369efa4cad723b2c87aaa61a
 workflow-type: tm+mt
-source-wordcount: '1995'
+source-wordcount: '1825'
 ht-degree: 1%
 ---
 # 새로운 기능 템플릿
@@ -12,7 +12,9 @@ ht-degree: 1%
 
 | 설명 | 유형 | 날짜/소스 |
 | --- | --- | --- |
-| REST 및 GraphQL API에 대한 시작 링크가 포함된 [머천다이징 API 지침](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/merchandising-services)이 추가되었습니다. | 기술 | [2026년 11월 25일](https://github.com/AdobeDocs/commerce.en/commit/f35140dc239c7a8682e4aa6533fd952016371b6c) |
+| [!DNL Adobe Brand Visibility]에서 카탈로그 기회를 검토하고 AI 검색을 위해 제품 카탈로그 및 제품 세부 정보 페이지 강화를 배포하기 위해 [!DNL Adobe Commerce Optimizer]에 수집된 클라우드 인프라 또는 온-프레미스 카탈로그, [!DNL Adobe Commerce as a Cloud Service] 카탈로그, [!DNL Adobe Commerce Optimizer] 카탈로그 또는 서드파티 카탈로그에 [!DNL Adobe Commerce]을(를) 연결하는 방법을 설명하는 [Adobe Brand Visibility 통합 안내서](https://experienceleague.adobe.com/ko/docs/commerce/abv-integration/overview)을(를) 추가했습니다. | 새 주제 | [2026년 12월 1일](https://github.com/AdobeDocs/commerce.en/commit/17227300e6bae6d21fc3f16b9f7c5b51860063a2) |
+| AI 시스템에서 제품 팩트에 액세스할 수 있도록 하고 구매자 의도에 따라 카탈로그 콘텐츠를 정렬하는 방법에 대한 지침과 함께 [AI 표면에 대한 제품 검색](https://experienceleague.adobe.com/ko/docs/commerce/information-center/insights-and-guidance/product-discovery-ai-surfaces)을 추가했습니다. | 새 주제 | [2026년 12월 1일](https://github.com/AdobeDocs/commerce.en/commit/648228f2a530dc5fd9ea161f145381c5bd0efca4) |
+| REST 및 GraphQL API에 대한 시작 링크가 포함된 [머천다이징 API 지침](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/merchandising-services)이 추가되었습니다. | 피드백, 기술 | [2026년 11월 25일](https://github.com/AdobeDocs/commerce.en/commit/f35140dc239c7a8682e4aa6533fd952016371b6c) |
 | Adobe Commerce as a Cloud Service에 대한 샌드박스 [릴리스 노트](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/release-notes)를 추가했습니다. | 릴리스 정보 | [2026년 11월 23일](https://github.com/AdobeDocs/commerce.en/commit/6cc38f7099ab33ba06677e804dc42034995a8935) |
 | 2026년 11월 18일 이후에 온보딩되는 고객에 대한 프로젝트가 이제 구성 가능한 카탈로그 데이터 모델과 함께 머천다이징 서비스를 사용하도록 프로비저닝되었음을 고객에게 알리도록 _Adobe Commerce as a Cloud Service 안내서_&#x200B;를 업데이트했습니다. | 기술 | [2026년 11월 23일](https://github.com/AdobeDocs/commerce.en/commit/a3c7e121397281fae0b8e9fd05697d71243eeb9d) |
 | Adobe Commerce as a Cloud Service에 대한 프로덕션 [릴리스 노트](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/release-notes)를 추가했습니다. | 릴리스 정보 | [2026년 11월 20일](https://github.com/AdobeDocs/commerce.en/commit/740feb6b01d0acc7c99fcbef5d91029d1a3cb15a) |
@@ -46,6 +48,3 @@ ht-degree: 1%
 | Adobe Commerce as a Cloud Service에 대한 프로덕션 [릴리스 노트](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/release-notes)를 추가했습니다. | 주요 업데이트 | [2026년 10월 8일](https://github.com/AdobeDocs/commerce.en/commit/a1aed1cc8a66473e936836aef6a2dee4085c8b3f) |
 | [제품 특성](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/merchandising/recommendations/filters#attributes)을 기반으로 권장 사항을 필터링하는 방법에 대한 새 섹션을 추가했습니다. | 피드백 | [2026년 10월 7일](https://github.com/AdobeDocs/commerce.en/commit/16e5c6a7caf2e541bace72b3eb4898eabb13e24a) |
 | 최신 [소스 log-codes.md](https://github.com/magento/commerce-data-export/blob/main/dev/tests/log-codes.md)에서 [데이터 내보내기 로그 코드 참조](https://experienceleague.adobe.com/ko/docs/commerce/saas-data-export/logs-troubleshooting/log-codes-reference)을(를) 업데이트했습니다. | 기술 | [2026년 10월 5일](https://github.com/AdobeDocs/commerce.en/commit/1c4e1f93d81397b7fe9e4667203448866076a475) |
-| Adobe Commerce Optimizer 커넥터 안내서<br/>B2B용 Adobe Commerce Optimizer 커넥터에 대한 설명서를 추가했습니다.<br/>- B2B Commerce의 커넥터 설정에 대한 상호 참조 정보를 위해 [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/ko/docs/commerce/aco-optimizer-connector/overview) 및 [Adobe Commerce용 커넥터 설정](https://experienceleague.adobe.com/ko/docs/commerce/aco-optimizer-connector/get-started/get-started).<br/>- Adobe B2B Commerce 공유 카탈로그가 [!DNL Adobe Commerce Optimizer]에 동기화되는 방법을 설명하기 위해 [B2B 공유 카탈로그 프로젝션](https://experienceleague.adobe.com/ko/docs/commerce/aco-optimizer-connector/b2b-shared-catalog-projection) 항목을 추가했습니다.<br/>- 확장 설치 및 동기화 유효성 검사에 대해 설명하기 위해 [B2B Commerce용 커넥터를 설정합니다](https://experienceleague.adobe.com/ko/docs/commerce/aco-optimizer-connector/get-started/get-started-b2b-shared-catalogs).<br/>- [카탈로그 보기 동기화 모니터링](https://experienceleague.adobe.com/ko/docs/commerce/aco-optimizer-connector/manage-sync/catalog-view-sync/catalog-view-sync-status) 및 Adobe B2B용 [제한된 액세스 키 관리](https://experienceleague.adobe.com/ko/docs/commerce/aco-optimizer-connector/manage-sync/catalog-view-sync/restricted-access-keys)에 대한 새 주제를 추가했습니다.&lbrace;18 사용 안내서<br/>- 기존 수동 흐름과 함께 B2B 공유 카탈로그에 대한 자동 키 및 카탈로그 보기 프로비저닝을 설명하기 위해 [개인 카탈로그 보기](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/setup/private-catalog-view) 및 [제한된 액세스 키](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/setup/restricted-access-keys)를 업데이트했습니다.<br/> | 주요 업데이트, 새 주제 | [2026년 10월 1일](https://github.com/AdobeDocs/commerce.en/commit/479c14c5f7da567510e344364b0b721ad73eba6f) |
-| [사용자 지정 제품 유형](https://experienceleague.adobe.com/ko/docs/commerce/saas-data-export/data-synchronization/custom-product-types)을(를) 내보내는 방법에 대한 정보가 추가되었습니다. | 새 주제 | [2026년 9월 30일](https://github.com/AdobeDocs/commerce.en/commit/2564e6acca899868795e73346d66964c59b0a56c) |
-| Adobe Commerce as a Cloud Service에 대한 샌드박스 [릴리스 노트](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/release-notes)를 추가했습니다. | 주요 업데이트 | [2026년 9월 29일](https://github.com/AdobeDocs/commerce.en/commit/b1524825387c1d5fe061bdadf76f27b2f614879d) |
