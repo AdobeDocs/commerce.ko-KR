@@ -183,7 +183,7 @@ Adobe Commerce은 PDP(Product Detail Page) 데이터 보강 및 카탈로그 데
 
 ### PDP 보강: 제품 특성을 검색 가능하게 만들기
 
-[제품 세부 정보 페이지 보강](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment)을 통해 AI 웹 크롤러는 상거래 카탈로그에서 사용할 수 있는 정보를 보다 완벽하게 표현할 수 있습니다.
+[제품 세부 정보 페이지 보강](https://experienceleague.adobe.com/ko/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment)을 통해 AI 웹 크롤러는 상거래 카탈로그에서 사용할 수 있는 정보를 보다 완벽하게 표현할 수 있습니다.
 
 Adobe Commerce은 제품 속성, 사양, 변형, 옵션 및 카테고리 관계와 같은 정보를 포함하는 구조화된 제품 데이터 페이로드를 생성합니다.
 
@@ -205,7 +205,7 @@ PDP Enrichment는 개별 변형 선택기와 상호 작용하기 위해 AI 웹 �
 
 ### 카탈로그 보강: 제품 특성을 구매자 의도에 연결
 
-[카탈로그 보강](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment)은(는) 기존 제품 정보를 구매자 중심의 이름과 설명으로 변환하여 판매자가 제품을 이해하는 방식을 개선하는 데 도움이 됩니다.
+[카탈로그 보강](https://experienceleague.adobe.com/ko/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment)은(는) 기존 제품 정보를 구매자 중심의 이름과 설명으로 변환하여 판매자가 제품을 이해하는 방식을 개선하는 데 도움이 됩니다.
 
 이 기능은 카탈로그 정보를 사용하여 제품의 이점, 기능 및 실제 애플리케이션을 전달하는 컨텐츠를 생성합니다.
 
@@ -229,7 +229,7 @@ PDP 보강과 달리 승인된 카탈로그 보강 변경 사항은 Adobe Commer
 
 개학 시즌을 준비하는 가구 상인은 학생 숙소에 적합한 소형 책상과 좌석을 우선적으로 고려할 수 있다. 겨울을 준비하는 신발 상인은 내후성이 검증된 제품에 집중할 수 있다.
 
-[브랜드 거버넌스](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/brand-governance)를 통해 판매자는 색조, 용어, 대문자화 및 캠페인별 규칙을 포함하여 생성된 카탈로그 콘텐츠에 대한 요구 사항을 정의할 수 있습니다. Adobe Commerce을 사용하면 판매자가 에이전트 트래픽 신호를 통해 데이터 보강 우선 순위를 지정하거나 특정 비즈니스 이니셔티브에 대한 제품을 수동으로 선택할 수 있습니다.
+[브랜드 거버넌스](https://experienceleague.adobe.com/ko/docs/commerce-admin/ai-product-discovery/catalog-enrichment/brand-governance)를 통해 판매자는 색조, 용어, 대문자화 및 캠페인별 규칙을 포함하여 생성된 카탈로그 콘텐츠에 대한 요구 사항을 정의할 수 있습니다. Adobe Commerce을 사용하면 판매자가 에이전트 트래픽 신호를 통해 데이터 보강 우선 순위를 지정하거나 특정 비즈니스 이니셔티브에 대한 제품을 수동으로 선택할 수 있습니다.
 
 따라서 제품 보강은 일회성 콘텐츠 최적화 활동이 아니라 판매자가 관리하는 지속적인 활동입니다.
 
@@ -239,10 +239,10 @@ PDP 보강과 달리 승인된 카탈로그 보강 변경 사항은 Adobe Commer
 
 ## AI 기반 제품 검색을 위한 상점 준비 시작
 
-시작하려면 Adobe Commerce의 [기능](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview)을 살펴보세요.
+시작하려면 Adobe Commerce의 [기능](https://experienceleague.adobe.com/ko/docs/commerce-admin/ai-product-discovery/guide-overview)을 살펴보세요.
 
-- [제품 세부 정보 페이지 보강](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment): 구조화된 제품 특성을 AI 웹 크롤러가 액세스할 수 있도록 합니다.
-- [카탈로그 보강](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment): 구매자 의도에 맞게 제품 이름과 설명을 개선합니다.
+- [제품 세부 정보 페이지 보강](https://experienceleague.adobe.com/ko/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment): 구조화된 제품 특성을 AI 웹 크롤러가 액세스할 수 있도록 합니다.
+- [카탈로그 보강](https://experienceleague.adobe.com/ko/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment): 구매자 의도에 맞게 제품 이름과 설명을 개선합니다.
 
 Commerce 비즈니스는 다음과 같은 세 가지 기본 질문에 대한 카탈로그를 평가함으로써 시작할 수 있습니다.
 
