@@ -22,7 +22,7 @@ ht-degree: 1%
 
 >[!NOTE]
 >
->이 안내서에서는 통합의 Commerce 측면을 다룹니다. [!DNL Adobe Brand Visibility]에 대한 일반적인 정보는 [[!DNL Adobe Brand Visibility] 설명서](https://experienceleague.adobe.com/en/docs/brand-visibility/using/home)를 참조하세요.
+>이 안내서에서는 통합의 Commerce 측면을 다룹니다. [!DNL Adobe Brand Visibility]에 대한 일반적인 정보는 [[!DNL Adobe Brand Visibility] 설명서](https://experienceleague.adobe.com/ko/docs/brand-visibility/using/home)를 참조하세요.
 
 
 ![통합 개요](./assets/data-flow-overview.png)
@@ -41,7 +41,7 @@ ht-degree: 1%
 | --- | --- | --- |
 | 변경 사항 | 제품 이름 및 설명 | 구조화된 제품 데이터가 있는 AI 기반 제품 페이지 버전 |
 | 보는 사람 | 모든 사용자, 카탈로그를 사용하는 모든 채널에서 | AI 에이전트만 쇼핑객은 페이지 변경 사항을 볼 수 없습니다. |
-| 게재 방법 | 카탈로그에 작성되었습니다(아래 표 참조). | CDN(Content Delivery Network) 에지의 [Edge에서 최적화](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview) |
+| 게재 방법 | 카탈로그에 작성되었습니다(아래 표 참조). | CDN(Content Delivery Network) 에지의 [Edge에서 최적화](https://experienceleague.adobe.com/ko/docs/brand-visibility/using/resources/optimize-at-edge/overview) |
 
 ## 지원되는 카탈로그 소스 {#supported-sources}
 
