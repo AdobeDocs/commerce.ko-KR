@@ -32,16 +32,16 @@ ht-degree: 3%
 
 - 배포가 [필수 구성 요소](prerequisites.md)를 충족하는지 확인하십시오.
 - 상점 및 [!DNL Adobe Commerce] 인스턴스가 HTTPS를 통해 제공되는지 확인하십시오.
-- [!BADGE Paa만 해당]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."} [구매자 MCP 인증 지원 모듈 설치](authentication/install-module.md).
+- [!BADGE Paa만 해당]{type=Informative url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."} [구매자 MCP 인증 지원 모듈 설치](authentication/install-module.md).
 - 관리자 역할이 구매자 MCP 페이지에 액세스할 수 있는지 확인합니다. **[!UICONTROL Administrators]**&#x200B;과(와) 같은 모든 리소스에 대한 액세스 권한이 있는 역할에 이미 액세스 권한이 있습니다. 사용자 정의 역할은 새 리소스를 자동으로 수신하지 않습니다. [관리자 권한](#admin-permissions)을 참조하세요.
 
 ## 관리자 권한 {#admin-permissions}
 
-구매자 MCP가 역할 리소스 트리의 최상위 수준에서 **[!UICONTROL Agentic Commerce]** 리소스를 추가합니다. 사용자 지정 역할에 부여하려면 **[!UICONTROL System]** > _[!UICONTROL Permissions]_>**[!UICONTROL User Roles]**(으)로 이동하여 역할을 열고&#x200B;**[!UICONTROL Role Resources]**&#x200B;탭에서 리소스를 선택합니다. [사용자 역할](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/user-accounts/permissions-user-roles)을 참조하세요.
+구매자 MCP가 역할 리소스 트리의 최상위 수준에서 **[!UICONTROL Agentic Commerce]** 리소스를 추가합니다. 사용자 지정 역할에 부여하려면 **[!UICONTROL System]** > _[!UICONTROL Permissions]_>**[!UICONTROL User Roles]**(으)로 이동하여 역할을 열고&#x200B;**[!UICONTROL Role Resources]**&#x200B;탭에서 리소스를 선택합니다. [사용자 역할](https://experienceleague.adobe.com/ko/docs/commerce-admin/systems/user-accounts/permissions-user-roles)을 참조하세요.
 
 >[!NOTE]
 >
->[!BADGE SaaS만]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce as a Cloud Service 프로젝트에만 적용됩니다(Adobe 관리 SaaS 인프라)."} 각 인스턴스에는 기본 역할이 포함됩니다. **[!UICONTROL Administrators (Default)]** 및 **[!UICONTROL Integrations (Default)]**&#x200B;은(는) **[!UICONTROL Agentic Commerce]**&#x200B;을(를) 포함한 모든 리소스에 액세스할 수 있습니다. **[!UICONTROL Developers (Default)]** 및 **[!UICONTROL Users (Default)]**&#x200B;에 **[!UICONTROL Agentic Commerce]** 리소스가 포함되어 있지 않습니다. 기본 역할의 이름을 바꾸거나 삭제할 수는 없지만 동일한 방법으로 해당 리소스를 편집할 수는 있습니다. **[!UICONTROL Save Role]**&#x200B;을(를) 클릭하기 전에 **[!UICONTROL Role Info]** 탭을 열고 **[!UICONTROL Verify Identity with Adobe IMS]** 옆에 있는 **[!UICONTROL Confirm Identity]**&#x200B;을(를) 클릭합니다. Adobe ID가 확인될 때까지 역할이 저장되지 않습니다.
+>[!BADGE SaaS만]{type=Positive url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce as a Cloud Service 프로젝트에만 적용됩니다(Adobe 관리 SaaS 인프라)."} 각 인스턴스에는 기본 역할이 포함됩니다. **[!UICONTROL Administrators (Default)]** 및 **[!UICONTROL Integrations (Default)]**&#x200B;은(는) **[!UICONTROL Agentic Commerce]**&#x200B;을(를) 포함한 모든 리소스에 액세스할 수 있습니다. **[!UICONTROL Developers (Default)]** 및 **[!UICONTROL Users (Default)]**&#x200B;에 **[!UICONTROL Agentic Commerce]** 리소스가 포함되어 있지 않습니다. 기본 역할의 이름을 바꾸거나 삭제할 수는 없지만 동일한 방법으로 해당 리소스를 편집할 수는 있습니다. **[!UICONTROL Save Role]**&#x200B;을(를) 클릭하기 전에 **[!UICONTROL Role Info]** 탭을 열고 **[!UICONTROL Verify Identity with Adobe IMS]** 옆에 있는 **[!UICONTROL Confirm Identity]**&#x200B;을(를) 클릭합니다. Adobe ID가 확인될 때까지 역할이 저장되지 않습니다.
 
 | 리소스 | 에 대한 액세스 권한 부여 | 리소스 ID |
 | --- | --- | --- |
@@ -118,7 +118,7 @@ OAuth 2.0 클라이언트는 구매자에 대한 액세스를 요청하는 애�
    | 필드 | 설명 |
    | --- | --- |
    | **[!UICONTROL Storefront URL]** | 쇼핑객이 장바구니를 계속하는 상점 홈페이지입니다. |
-   | **[!UICONTROL Sign-in URL]** | 쇼핑객이 AI 에이전트와 계정을 연결하기 위해 로그인하는 상점 첫 페이지입니다. [3단계](#sign-in-page)를 참조하세요. [!BADGE PaaS 전용]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."} [!DNL Fastly] CDN 모듈이 서비스 ID 및 API 토큰으로 구성되어 있고 [!DNL Fastly] 서비스가 [!DNL Edge Delivery Services]&#x200B;(으)로 라우팅되는 경우 제안된 값은 기본 로그인 페이지(`customer/account/login`) 또는 `customer/login`입니다. |
+   | **[!UICONTROL Sign-in URL]** | 쇼핑객이 AI 에이전트와 계정을 연결하기 위해 로그인하는 상점 첫 페이지입니다. [3단계](#sign-in-page)를 참조하세요. [!BADGE PaaS 전용]{type=Informative url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."} [!DNL Fastly] CDN 모듈이 서비스 ID 및 API 토큰으로 구성되어 있고 [!DNL Fastly] 서비스가 [!DNL Edge Delivery Services]&#x200B;(으)로 라우팅되는 경우 제안된 값은 기본 로그인 페이지(`customer/account/login`) 또는 `customer/login`입니다. |
    | **[!UICONTROL Privacy Policy URL]** | 상점 첫 화면의 개인정보 처리방침 페이지입니다. |
    | **[!UICONTROL Terms of Service URL]** | 상점 첫 화면의 서비스 약관 페이지입니다. |
 
@@ -140,11 +140,11 @@ OAuth 2.0 클라이언트는 구매자에 대한 액세스를 요청하는 애�
 | --- | --- |
 | [!DNL Edge Delivery Services]에서 제공하는 Commerce Storefront | [Commerce Storefront 로그인 페이지 준비](authentication/eds-storefront.md) |
 | 기타 헤드리스 상점 | [Headless Storefront 로그인 페이지 준비](authentication/headless-storefront.md) |
-| Luma 상점 첫 화면 [!BADGE PaaS 전용]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."} | [Luma Storefront 로그인 페이지 준비](authentication/luma-storefront.md) |
+| Luma 상점 첫 화면 [!BADGE PaaS 전용]{type=Informative url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."} | [Luma Storefront 로그인 페이지 준비](authentication/luma-storefront.md) |
 
 ### [!DNL Fastly]에서 OAuth 2.0 경로 라우팅 {#fastly}
 
-[!BADGE PaaS만]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."}
+[!BADGE PaaS만]{type=Informative url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."}
 
 인증 서버의 발급자를 **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** > **[!UICONTROL Issuer]**&#x200B;에서 설정할 수 있습니다. 필드를 비워 두면 서버는 스토어 뷰의 보안 기본 URL을 사용합니다.
 
@@ -183,8 +183,8 @@ Commerce Services Connector 환경은 프로덕션 키는 프로덕션에, 샌�
 
    | 배포 | 메타데이터 URL |
    | --- | --- |
-   | 클라우드 인프라 또는 온프레미스 [!BADGE PaaS의 [!DNL Adobe Commerce]]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."} | `https://<store-domain>/.well-known/oauth-authorization-server` |
-   | [!DNL Adobe Commerce as a Cloud Service] [!BADGE SaaS만 해당]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce as a Cloud Service 프로젝트에만 적용됩니다(Adobe 관리 SaaS 인프라)."} | `https://<tenant-base-url>/public/oauth2ac/metadata` |
+   | 클라우드 인프라 또는 온프레미스 [!BADGE PaaS의 [!DNL Adobe Commerce]]{type=Informative url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."} | `https://<store-domain>/.well-known/oauth-authorization-server` |
+   | [!DNL Adobe Commerce as a Cloud Service] [!BADGE SaaS만 해당]{type=Positive url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce as a Cloud Service 프로젝트에만 적용됩니다(Adobe 관리 SaaS 인프라)."} | `https://<tenant-base-url>/public/oauth2ac/metadata` |
 
    <!-- TBD (SME): Confirm the production public endpoint pattern for Adobe Commerce as a Cloud Service. -->
 
