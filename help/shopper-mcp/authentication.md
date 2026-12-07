@@ -37,7 +37,7 @@ ht-degree: 3%
 
 ## 관리자 권한 {#admin-permissions}
 
-구매자 MCP가 역할 리소스 트리의 최상위 수준에서 **[!UICONTROL Agentic Commerce]** 리소스를 추가합니다. 사용자 지정 역할에 부여하려면 **[!UICONTROL System]** > _[!UICONTROL Permissions]_>**[!UICONTROL User Roles]**(으)로 이동하여 역할을 열고&#x200B;**[!UICONTROL Role Resources]**탭에서 리소스를 선택합니다. [사용자 역할](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/user-accounts/permissions-user-roles)을 참조하세요.
+구매자 MCP가 역할 리소스 트리의 최상위 수준에서 **[!UICONTROL Agentic Commerce]** 리소스를 추가합니다. 사용자 지정 역할에 부여하려면 **[!UICONTROL System]** > _[!UICONTROL Permissions]_>**[!UICONTROL User Roles]**(으)로 이동하여 역할을 열고&#x200B;**[!UICONTROL Role Resources]**&#x200B;탭에서 리소스를 선택합니다. [사용자 역할](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/user-accounts/permissions-user-roles)을 참조하세요.
 
 >[!NOTE]
 >
