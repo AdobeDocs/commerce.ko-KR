@@ -1,7 +1,7 @@
 ---
-source-git-commit: e3be9274ca8db80d3559b24a5c8be36f5d61b2ba
+source-git-commit: ff83b664230fa36678279aca122f82b2dbbc7f2d
 workflow-type: tm+mt
-source-wordcount: '1154'
+source-wordcount: '1388'
 ht-degree: 0%
 ---
 <!--
@@ -27,6 +27,18 @@ This includes related images in help/assets/ccdm-shared/.
 작업 공간에는 **[검색 비표시 규칙](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules)**&#x200B;도 포함됩니다. 동일한 규칙 관리 컨트롤을 사용하여 이러한 규칙을 편집, 예약, 활성화 또는 비활성화합니다. 쿼리 조건을 구성하고 변경 내용을 게시하려면 [검색 비표시 규칙 만들기 및 관리](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules)를 참조하십시오. 검색 비표시 규칙에 대한 미리보기가 표시되지 않습니다.
 
 ![머천다이징 규칙 Workspace](/help/assets/ccdm-shared/rules/rules-workspace.png)
+
+## 기본 범주 규칙 관리 {#default-category-rule}
+
+**기본 범주 규칙**&#x200B;은(는) **범주 규칙** 및 **기본 검색 규칙**&#x200B;과(와) 별도의 규칙 유형입니다. 특정 카테고리 규칙 없이 모든 카테고리에 대한 순위 및 머천다이징 논리를 제공합니다. 단일 기본 카테고리 규칙을 정의할 수 있습니다. 카테고리 또는 Adobe Commerce 루트 카테고리를 선택할 필요가 없습니다.
+
+작업 영역에서 **조건** 열에서 **기본 범주**&#x200B;을 찾아 기본 범주 규칙을 식별합니다. 범주별 규칙은 **범주**&#x200B;을 표시하지만 기본 검색 규칙은 **기본값**&#x200B;을 표시합니다.
+
+1. 규칙을 만들려면 **[!UICONTROL Create rule]**&#x200B;을(를) 클릭하고 **[!UICONTROL Rule type & conditions]**&#x200B;에서 **기본 범주 규칙**&#x200B;을(를) 선택하십시오. [기본 범주 규칙 만들기 및 관리](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/merchandising/rules/add#default-category-rule)를 따르십시오.
+1. 기존 기본값을 업데이트하려면 **기본 범주**&#x200B;로 표시된 행을 찾은 다음 **자세히**(...)을 선택합니다. > **편집**. 순위, 머천다이징 작업 및 세부 정보를 검토한 다음 **저장 및 게시**&#x200B;를 클릭합니다.
+1. 게시 후 특정 규칙 없이 카테고리 페이지를 확인하여 기본 동작을 확인합니다. 또한 범주를 자체 규칙으로 검사하여 기존 머천다이징이 변경되지 않았는지 확인합니다.
+
+카테고리별 규칙이 기본 카테고리 규칙보다 우선합니다. 각 카테고리에 하나의 규칙만 적용됩니다. 규칙은 스택되지 않습니다. 대체 동작은 [기본 범주 규칙](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule)을 참조하십시오.
 
 ## 열 표시/숨기기
 
@@ -76,6 +88,7 @@ This includes related images in help/assets/ccdm-shared/.
 | 열 | 설명 |
 |--- |--- |
 | 이름 | 규칙의 이름입니다. |
+| 조건 | 규칙 유형 **기본 범주**, **범주**, **검색**, **기본**(기본 검색 규칙) 또는 **제외**(검색 제외 규칙)을 식별합니다. |
 | 마지막으로 업데이트됨 | 규칙이 마지막으로 업데이트된 날짜입니다. |
 | 시작 일자 | 예약된 규칙의 시작 날짜입니다. |
 | 종료 일자 | 예약된 규칙의 종료 날짜입니다. |

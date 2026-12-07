@@ -4,10 +4,10 @@ description: 쇼핑객이 AI 에이전트에서 [!DNL Adobe Commerce] 계정에 
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: 101782635db0c8b041b212ff5d6ad561b5a8e932
 workflow-type: tm+mt
-source-wordcount: '1212'
-ht-degree: 0%
+source-wordcount: '1527'
+ht-degree: 3%
 ---
 
 # 쇼핑객 인증 설정
@@ -33,12 +33,36 @@ ht-degree: 0%
 - 배포가 [필수 구성 요소](prerequisites.md)를 충족하는지 확인하십시오.
 - 상점 및 [!DNL Adobe Commerce] 인스턴스가 HTTPS를 통해 제공되는지 확인하십시오.
 - [!BADGE Paa만 해당]{type=Informative url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."} [구매자 MCP 인증 지원 모듈 설치](authentication/install-module.md).
+- 관리자 역할이 구매자 MCP 페이지에 액세스할 수 있는지 확인합니다. **[!UICONTROL Administrators]**&#x200B;과(와) 같은 모든 리소스에 대한 액세스 권한이 있는 역할에 이미 액세스 권한이 있습니다. 사용자 정의 역할은 새 리소스를 자동으로 수신하지 않습니다. [관리자 권한](#admin-permissions)을 참조하세요.
+
+## 관리자 권한 {#admin-permissions}
+
+구매자 MCP가 역할 리소스 트리의 최상위 수준에서 **[!UICONTROL Agentic Commerce]** 리소스를 추가합니다. 사용자 지정 역할에 부여하려면 **[!UICONTROL System]** > _[!UICONTROL Permissions]_>**[!UICONTROL User Roles]**(으)로 이동하여 역할을 열고&#x200B;**[!UICONTROL Role Resources]**&#x200B;탭에서 리소스를 선택합니다. [사용자 역할](https://experienceleague.adobe.com/ko/docs/commerce-admin/systems/user-accounts/permissions-user-roles)을 참조하세요.
+
+>[!NOTE]
+>
+>[!BADGE SaaS만]{type=Positive url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce as a Cloud Service 프로젝트에만 적용됩니다(Adobe 관리 SaaS 인프라)."} 각 인스턴스에는 기본 역할이 포함됩니다. **[!UICONTROL Administrators (Default)]** 및 **[!UICONTROL Integrations (Default)]**&#x200B;은(는) **[!UICONTROL Agentic Commerce]**&#x200B;을(를) 포함한 모든 리소스에 액세스할 수 있습니다. **[!UICONTROL Developers (Default)]** 및 **[!UICONTROL Users (Default)]**&#x200B;에 **[!UICONTROL Agentic Commerce]** 리소스가 포함되어 있지 않습니다. 기본 역할의 이름을 바꾸거나 삭제할 수는 없지만 동일한 방법으로 해당 리소스를 편집할 수는 있습니다. **[!UICONTROL Save Role]**&#x200B;을(를) 클릭하기 전에 **[!UICONTROL Role Info]** 탭을 열고 **[!UICONTROL Verify Identity with Adobe IMS]** 옆에 있는 **[!UICONTROL Confirm Identity]**&#x200B;을(를) 클릭합니다. Adobe ID가 확인될 때까지 역할이 저장되지 않습니다.
+
+| 리소스 | 에 대한 액세스 권한 부여 | 리소스 ID |
+| --- | --- | --- |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL OAuth 2.0 Clients]** | **[!UICONTROL OAuth 2.0 Clients]** 페이지 | `AdobeCommerce_Oauth2Server::clients` |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** | **[!UICONTROL Shopper MCP]** 페이지와 **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL Shopper MCP]** | `AdobeCommerce_ShopperMcpEnablement::shopper_mcp` |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Configuration]** | **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** | `AdobeCommerce_Oauth2Server::config` |
+
+구성 페이지를 열려면 역할에 **[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]**&#x200B;도 필요합니다. 역할을 변경한 후 해당 사용자가 로그아웃했다가 다시 로그인해야 합니다.
+
+페이지는 관리 UI에 따라 다른 메뉴에 있습니다.
+
+| 관리자 UI | OAuth 2.0 클라이언트 | 구매자 MCP |
+| --- | --- | --- |
+| 통합 셸 UI [!BADGE SaaS만 해당]{type=Positive tooltip="Adobe Commerce as a Cloud Service 및 Adobe Commerce Optimizer 프로젝트에만 적용됩니다(Adobe 관리 SaaS 인프라)."} | **[!UICONTROL System]** > **[!UICONTROL OAuth 2.0 Clients]** | **[!UICONTROL System]** > **[!UICONTROL Shopper MCP]** |
+| 클래식 UI | **[!UICONTROL System]** > **[!UICONTROL Agentic Commerce]** > **[!UICONTROL OAuth 2.0 Clients]** | **[!UICONTROL System]** > **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** |
 
 ## 1단계: OAuth 2.0 클라이언트 등록 {#register-client}
 
 OAuth 2.0 클라이언트는 구매자에 대한 액세스를 요청하는 애플리케이션을 식별합니다.
 
-1. Commerce 관리에서 **[!UICONTROL System]** > **[!UICONTROL Agentic Commerce]** > **[!UICONTROL OAuth 2.0 Clients]**(으)로 이동합니다.
+1. Commerce 관리자에서 **[!UICONTROL OAuth 2.0 Clients]** 페이지를 엽니다. 메뉴 경로는 [관리자 권한](#admin-permissions)을 참조하십시오.
 
 1. **[!UICONTROL New Client]**&#x200B;을(를) 클릭합니다.
 
@@ -139,7 +163,7 @@ OAuth 2.0 클라이언트는 구매자에 대한 액세스를 요청하는 애�
 
 활성화는 AI 에이전트가 스토어를 찾아 쇼핑객에게 로그인할 수 있도록 쇼핑객 MCP 서버에 스토어를 등록합니다.
 
-1. Commerce 관리에서 **[!UICONTROL System]** > **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]**(으)로 이동합니다.
+1. Commerce 관리자에서 **[!UICONTROL Shopper MCP]** 페이지를 엽니다. 메뉴 경로는 [관리자 권한](#admin-permissions)을 참조하십시오.
 
 1. **[!UICONTROL Activate]**&#x200B;을(를) 클릭합니다.
 

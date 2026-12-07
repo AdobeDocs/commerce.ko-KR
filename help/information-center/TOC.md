@@ -18,9 +18,9 @@ feature_v2:
   - id: f08fa0de-a550-4acd-b570-f81cf1d03aaf
     internal-label: Commerce ecosystem
 nudge: true
-source-git-commit: 312036f70c4caea47bcdaf89339a2ee3998aa6d3
+source-git-commit: 4843469482596c95806bc1d7da74183c2935967a
 workflow-type: tm+mt
-source-wordcount: '142'
+source-wordcount: '148'
 ht-degree: 2%
 ---
 
@@ -61,3 +61,4 @@ ht-degree: 2%
   - [Adobe Commerce Optimizer 활성화](implementation-guides/enable-aco.md)
   - [샌드박스 환경 프로비저닝](implementation-guides/provision-sandbox.md)
   - [Adobe Experience Platform과 통합](implementation-guides/integrate-aep.md)
+  - [고급 보안을 사용하여 원하지 않는 트래픽 중지](implementation-guides/advanced-security-overview.md)

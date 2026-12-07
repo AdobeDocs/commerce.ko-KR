@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 0361b1e5a37dc34cedd49d78c3efe196d6b0d3ca
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '608'
 ht-degree: 0%
 ---
 # Adobe Commerce 제품 솔루션
@@ -41,7 +41,7 @@ Adobe은 전자 상거래 비즈니스의 요구 사항을 충족하는 몇 가�
 
 ## 배지
 
-배지를 사용하면 기존 사이트 탐색 또는 인터넷 검색을 통해 찾은 Commerce 설명서가 사용 중인 Commerce 제품 솔루션과 관련이 있는지 여부를 신속하게 식별할 수 있습니다. 이는 콘텐츠가 하나의 솔루션에만 적용되는 경우 특히 중요합니다.
+배지를 사용하면 Commerce 설명서와 특정 제품 솔루션의 관련성을 빠르게 식별할 수 있습니다. 이 배지 시스템은 콘텐츠가 하나의 솔루션에만 적용되는 경우 특히 유용합니다.
 
 배지가 표시되면 이는 콘텐츠가 지정된 솔루션에만 적용됨을 의미합니다. 배지가 표시되지 않으면 컨텐츠가 모든 Adobe Commerce 솔루션에 적용됨을 의미합니다.
 
@@ -59,7 +59,7 @@ Adobe은 전자 상거래 비즈니스의 요구 사항을 충족하는 몇 가�
 
 #### [!BADGE SaaS만]{type=Positive tooltip="Adobe Commerce as a Cloud Service 및 Adobe Commerce Optimizer 프로젝트에만 적용됩니다(Adobe 관리 SaaS 인프라)."}
 
-이 배지는 [Adobe Commerce as a Cloud Service](../cloud-service/overview.md) 및 [Adobe Commerce Optimizer](../optimizer/overview.md) 프로젝트에 대한 설명서만 식별합니다. 이러한 프로젝트는 클라우드 기반의 완전 관리 SaaS(Software-as-a-Service) 솔루션에서 호스팅되며, Adobe은 지속적인 업데이트, 보안 모니터링 및 확장성과 같은 대부분의 운영 측면을 담당하므로 고객은 인프라가 아닌 상거래에 집중할 수 있습니다.
+이 배지는 [Adobe Commerce as a Cloud Service](../cloud-service/overview.md) 및 [Adobe Commerce Optimizer](../optimizer/overview.md) 프로젝트에 대한 설명서만 식별합니다. 이러한 프로젝트는 완전히 관리되는 SaaS 플랫폼에서 실행되며 Adobe은 업데이트, 보안 및 확장성을 처리하여 고객이 자신의 비즈니스에 집중할 수 있도록 합니다.
 
 #### [!BADGE PaaS만]{type=Informative tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."}
 
@@ -67,17 +67,21 @@ Adobe은 전자 상거래 비즈니스의 요구 사항을 충족하는 몇 가�
 
 >[!NOTE]
 >
->별도로 언급되지 않는 한, 여기에는 Magento Open Source 코드 베이스에 기반한 자체 호스팅 프로젝트도 포함됩니다.
+>별도로 언급되지 않는 한, 이 정의에는 Magento Open Source 코드 베이스에 기반한 자체 호스팅 프로젝트도 포함됩니다.
+
+#### [!BADGE 로드맵]{type=Neutral tooltip="곧 출시 예정"}
+
+이 배지는 향후 릴리스로 예정되는 기능에 대한 설명서를 식별합니다. 이러한 기능은 현재 개발 또는 계획 단계에 있으며 아직 일반적인 용도로는 사용할 수 없습니다. 로드맵 배지는 고객이 어떤 기능이 제공될 지 이해하고 향후 구현을 위해 그에 따라 계획을 수립하는 데 도움이 됩니다.
 
 ### 규칙
 
 다음 규칙을 사용하여 각 Adobe Commerce 솔루션에 적용되는 콘텐츠를 이해합니다.
 
-- **페이지 수준 배지**: 페이지 맨 위(페이지 제목 위)에 표시됩니다. 페이지의 _모두_ 콘텐츠가 지정된 솔루션에만 적용됨을 나타냅니다.
+- **페이지 수준 배지**: 이러한 배지는 페이지 상단(페이지 제목 위)에 표시됩니다. 페이지의 _모두_ 콘텐츠가 지정된 솔루션에만 적용됨을 나타냅니다.
 
-- **섹션 수준 배지**: 페이지의 다른 모든 머리글 바로 아래에 표시됩니다(페이지 제목 제외). 해당 섹션의 콘텐츠가 지정된 솔루션에만 적용됨을 나타냅니다.
+- **섹션 수준 배지**: 이 배지는 페이지의 다른 모든 머리글 바로 아래에 표시됩니다(페이지 제목 제외). 해당 섹션의 콘텐츠는 지정된 솔루션에만 적용됨을 나타냅니다.
 
-- **인라인 배지**: 표, 단락, 목록 등 머리글이 아닌 모든 페이지 요소에 표시됩니다. 해당 요소의 콘텐츠가 지정된 솔루션에만 적용됨을 나타냅니다.
+- **인라인 배지**: 이러한 배지는 표, 단락 및 목록과 같은 모든 비머리글 페이지 요소에 표시됩니다. 해당 요소의 콘텐츠가 지정된 솔루션에만 적용됨을 나타냅니다.
 
 >[!NOTE]
 >
