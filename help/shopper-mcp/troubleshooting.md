@@ -4,9 +4,9 @@ description: 일반적인 구매자 MCP 서버 연결, 도구 및 사용자 지�
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: ce5dee21a44fa9ef4c40256b3b60f0bbbfe24743
+source-git-commit: 8327f2d45cd404f4421e66a48fa8b05d74e328d4
 workflow-type: tm+mt
-source-wordcount: '301'
+source-wordcount: '324'
 ht-degree: 0%
 ---
 
@@ -24,6 +24,7 @@ ht-degree: 0%
 | 권장 사항 도구 누락 | 테넌트에 대해 [!DNL Product Recommendations]을(를) 사용하도록 설정했는지 확인하십시오. |
 | 잘못된 제품 또는 스토어 데이터 | 환경 ID와 웹 사이트, 스토어 및 스토어 보기 코드를 확인합니다. |
 | 장바구니 또는 체크아웃 호출 실패 | 배포에서 도구를 지원하고 필요한 장바구니 또는 주소 값이 있는지, 해당되는 경우 `X-Magento-Admin-Endpoint`이(가) 설정되어 있는지 확인하십시오. |
+| 관리 메뉴에 **[!UICONTROL OAuth 2.0 Clients]** 또는 **[!UICONTROL Shopper MCP]**&#x200B;이(가) 없습니다. | 사용자의 역할에 **[!UICONTROL Agentic Commerce]** 리소스를 부여합니다. 사용자 정의 역할은 자동으로 수신되지 않습니다. [관리자 권한](authentication.md#admin-permissions)을 참조하세요. |
 | `tools/list`에 사용자 지정 도구가 없습니다. | 등록을 확인하려면 `php bin/onboard-custom-tools get`을(를) 실행하고 도구 변경 내용을 배포한 후에는 `refresh`을(를) 실행하십시오. [사용자 지정 도구 등록](custom-tools/register.md)을 참조하세요. |
 
 전체 머리글 목록은 [구매자 MCP 서버에 연결](connect.md#headers)을 참조하십시오.
