@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 4f45ba5b177dfb826c49ae3ddc41cb453c6bb93b
+source-git-commit: d5196ad9e89d07f203b04e5a376c57ba7b18ce77
 workflow-type: tm+mt
-source-wordcount: '647'
+source-wordcount: '672'
 ht-degree: 0%
 ---
 # Adobe Commerce Optimizer Connector 릴리스 노트
@@ -52,6 +52,12 @@ ht-degree: 0%
 ![알려진 문제](../assets/bug.svg)알려진 문제
 
 ## 2026 릴리스
+
+### 1.2.2 릴리스
+
+_2026년 12월 4일_
+
+![수정](../assets/fix.svg) **API 요청에 대한 URL 유효성 검사를 개선했습니다.** 이 수정 사항은 자격 증명이 의도하지 않은 대상에 노출될 위험을 줄입니다. <!--MDEE-1495-->
 
 ### 1.2.1 릴리스
 

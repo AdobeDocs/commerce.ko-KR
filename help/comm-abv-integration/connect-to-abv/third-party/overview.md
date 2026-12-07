@@ -3,9 +3,9 @@ title: 서드파티 Commerce 통합 작동 방식
 description: 서드파티 상거래 카탈로그가 수집에서 다시 동기화까지 [!DNL Adobe Commerce Optimizer]을(를) 통해 [!DNL Adobe Brand Visibility]에 연결하는 방법을 알아봅니다.
 role: Admin, User, Developer
 recommendations: noCatalog
-source-git-commit: 512a368e915faf181ec6d40fecc43a8564d6cde3
+source-git-commit: 0eda6a850438207767f280787a4295806f946405
 workflow-type: tm+mt
-source-wordcount: '877'
+source-wordcount: '969'
 ht-degree: 1%
 ---
 # 서드파티 상거래 통합 작동 방식
@@ -15,6 +15,21 @@ ht-degree: 1%
 >[!NOTE]
 >
 >이 기능은 [!DNL Adobe Commerce Optimizer] 및 Headless [!DNL Adobe Commerce Optimizer] 모두에서 사용할 수 있습니다. 이 안내서에서는 [!DNL Adobe Commerce Optimizer]을(를) 사용하여 두 항목을 모두 참조합니다.
+
+## 데이터 흐름 방식 {#data-flow}
+
+다음 이미지는 서드파티 상거래 카탈로그를 [!DNL Adobe Commerce Optimizer]을(를) 통해 [!DNL Adobe Brand Visibility]&#x200B;(으)로 보내는 방법을 보여 줍니다.
+
+![타사 통합 개요](../../assets/abv-integration-overview.png)
+
+| 방향 | 움직이는 항목 |
+| --- | --- |
+| [!DNL Adobe Brand Visibility]&#x200B;**에 대한**&#x200B;외부 카탈로그 | 연결된 카탈로그에서 [!DNL Adobe Brand Visibility]이(가) 기회와 제안을 생성하는 데 사용하는 제품 및 URL 데이터를 제공합니다. |
+| 카탈로그 및 상점 **[!DNL Adobe Brand Visibility]** | 승인된 카탈로그 보강은 [지원되는 카탈로그 원본](../../overview.md#supported-catalog-sources)에 설명된 대로 작성되었습니다. 승인된 PDP 보강은 Edge에서 최적화를 통해 상점의 AI 에이전트에게 제공됩니다. |
+
+다음 비디오에서는 Salesforce Commerce Cloud 상점 첫 페이지를 사용하여 Adobe Brand Visibility과 Adobe Commerce Optimizer을 통합하는 방법을 보여 줍니다.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3509188?captions=kor)
 
 ## 이점 {#benefits}
 
