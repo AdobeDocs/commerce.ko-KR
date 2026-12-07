@@ -49,8 +49,8 @@ ht-degree: 1%
 
 | 카탈로그 소스 | 승인된 카탈로그 보강이 수행되는 위치 | 연결 안내서 |
 | --- | --- | --- |
-| 클라우드 인프라 또는 온-프레미스의 [!DNL Adobe Commerce] 또는 [!DNL Adobe Commerce as a Cloud Service] | [!DNL Adobe Commerce] 카탈로그의 제품 필드에 적용됩니다. 관리자 사용자는 보강된 값을 재정의할 수 있습니다. | [카탈로그 연결 [!DNL Adobe Commerce] 2}](connect-to-abv/cloud-on-prem.md) |
-| [!DNL Adobe Commerce Optimizer]&#x200B;(Headless 포함) | [!DNL Adobe Commerce Optimizer]에 [!DNL Adobe Brand Visibility]&#x200B;(이)라는 카탈로그 레이어로 저장되었습니다. 기본 카탈로그가 변경되지 않았습니다. | [카탈로그 연결 [!DNL Adobe Commerce Optimizer] 2}](connect-to-abv/optimizer.md) |
+| 클라우드 인프라 또는 온-프레미스의 [!DNL Adobe Commerce] 또는 [!DNL Adobe Commerce as a Cloud Service] | [!DNL Adobe Commerce] 카탈로그의 제품 필드에 적용됩니다. 관리자 사용자는 보강된 값을 재정의할 수 있습니다. | [카탈로그 연결 [!DNL Adobe Commerce] 2&rbrace;](connect-to-abv/cloud-on-prem.md) |
+| [!DNL Adobe Commerce Optimizer]&#x200B;(Headless 포함) | [!DNL Adobe Commerce Optimizer]에 [!DNL Adobe Brand Visibility]&#x200B;(이)라는 카탈로그 레이어로 저장되었습니다. 기본 카탈로그가 변경되지 않았습니다. | [카탈로그 연결 [!DNL Adobe Commerce Optimizer] 2&rbrace;](connect-to-abv/optimizer.md) |
 | [!DNL Salesforce B2C Commerce] 또는 [!DNL SAP Commerce]과(와) 같은 서드파티 상거래 플랫폼 | [!DNL Adobe Commerce Optimizer]에 레이어로 저장됩니다. 싱크백 통합은 값을 검색하고 플랫폼에 기록합니다. | [타사 통합 작동 방식](connect-to-abv/third-party/overview.md) |
 
 ## 시작하기 {#get-started}

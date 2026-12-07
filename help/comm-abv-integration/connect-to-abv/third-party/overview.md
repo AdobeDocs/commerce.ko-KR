@@ -24,7 +24,7 @@ ht-degree: 1%
 
 | 방향 | 움직이는 항목 |
 | --- | --- |
-| [!DNL Adobe Brand Visibility]**에 대한**&#x200B;외부 카탈로그 | 연결된 카탈로그에서 [!DNL Adobe Brand Visibility]이(가) 기회와 제안을 생성하는 데 사용하는 제품 및 URL 데이터를 제공합니다. |
+| [!DNL Adobe Brand Visibility]&#x200B;**에 대한**&#x200B;외부 카탈로그 | 연결된 카탈로그에서 [!DNL Adobe Brand Visibility]이(가) 기회와 제안을 생성하는 데 사용하는 제품 및 URL 데이터를 제공합니다. |
 | 카탈로그 및 상점 **[!DNL Adobe Brand Visibility]** | 승인된 카탈로그 보강은 [지원되는 카탈로그 원본](../../overview.md#supported-catalog-sources)에 설명된 대로 작성되었습니다. 승인된 PDP 보강은 Edge에서 최적화를 통해 상점의 AI 에이전트에게 제공됩니다. |
 
 다음 비디오에서는 Salesforce Commerce Cloud 상점 첫 페이지를 사용하여 Adobe Brand Visibility과 Adobe Commerce Optimizer을 통합하는 방법을 보여 줍니다.
