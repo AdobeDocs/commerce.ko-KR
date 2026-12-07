@@ -4,7 +4,7 @@ description: 클라우드 인프라에서 Adobe Commerce을 위한 고급 보안
 role: Leader, Admin
 feature: Cloud, Security
 recommendations: noCatalog
-badgePaas: label="PaaS만" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud 프로젝트(Adobe 관리 PaaS 인프라)에만 적용됩니다."
+badgePaas: label="PaaS만" type="Informative" url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce on Cloud 프로젝트(Adobe 관리 PaaS 인프라)에만 적용됩니다."
 product_v2:
   - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
     internal-label: Commerce on Cloud
@@ -31,7 +31,7 @@ ht-degree: 0%
 
 Adobe Commerce 고급 보안은 자동화된 대량 트래픽으로부터 Adobe Commerce on Cloud Infrastructure 스토어를 보호하는 데 도움이 되는 선택적 추가 기능입니다. 이 트래픽은 판매를 방해하고 사이트를 느리게 하며 고객과 고객의 데이터를 위험에 빠뜨릴 수 있습니다. 고급 보안은 트래픽이 스토어에 도달하기 전에 네트워크 에지에서 보트 관리, 고급 속도 제한 및 레이어 7(애플리케이션 레이어) DDoS 보호의 세 가지 보호를 추가합니다. 고급 보안은 Cloud 상점 첫 화면에서 Commerce을 이미 제공하고 있는 CDN(콘텐츠 전달 네트워크)인 Fastly를 기반으로 합니다.
 
-이 페이지에서는 비즈니스 수준에서 고급 보안이 수행하는 작업, 수행할 수 없는 작업 및 이를 최대한 활용하기 위해 수행해야 하는 작업에 대해 설명합니다. 자세한 내용은 [Adobe Commerce 고급 보안](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/advanced-security) 안내서를 참조하십시오.
+이 페이지에서는 비즈니스 수준에서 고급 보안이 수행하는 작업, 수행할 수 없는 작업 및 이를 최대한 활용하기 위해 수행해야 하는 작업에 대해 설명합니다. 자세한 내용은 [Adobe Commerce 고급 보안](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/cdn/advanced-security) 안내서를 참조하십시오.
 
 >[!BEGINSHADEBOX]
 
@@ -75,11 +75,11 @@ Layer 7 DDoS 보호 기능은 자동으로 작동하며 구성이 필요하지 �
 
 >[!NOTE]
 >
->**현재 구성이 작동하는 방식과 계획된 항목입니다.** 현재 [Adobe Commerce 지원 티켓](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket)을 통해 구성 변경을 요청하고 지원 팀에서 이를 구현합니다. 2027년 초에 Adobe은 Adobe Commerce용 Fastly 모듈에 셀프 서비스 인터페이스를 출시하여 보트 규칙을 직접 관리할 수 있습니다.
+>**현재 구성이 작동하는 방식과 계획된 항목입니다.** 현재 [Adobe Commerce 지원 티켓](https://experienceleague.adobe.com/ko/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket)을 통해 구성 변경을 요청하고 지원 팀에서 이를 구현합니다. 2027년 초에 Adobe은 Adobe Commerce용 Fastly 모듈에 셀프 서비스 인터페이스를 출시하여 보트 규칙을 직접 관리할 수 있습니다.
 
 ## 고급 보안 작업
 
-1. **요구 사항 평가** New Relic의 [Adobe Commerce 트래픽 인사이트](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/monitor/new-relic/traffic-insights/overview) 앱을 사용하여 트래픽 및 보트 패턴을 검토하고 고급 보안이 적합한지 Adobe 계정 팀에 문의하십시오.
+1. **요구 사항 평가** New Relic의 [Adobe Commerce 트래픽 인사이트](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/monitor/new-relic/traffic-insights/overview) 앱을 사용하여 트래픽 및 보트 패턴을 검토하고 고급 보안이 적합한지 Adobe 계정 팀에 문의하십시오.
 
 1. **구매.** Adobe 계정 팀이나 Adobe 영업 담당자에게 문의하십시오.
 
@@ -87,7 +87,7 @@ Layer 7 DDoS 보호 기능은 자동으로 작동하며 구성이 필요하지 �
 
 1. **사용 사례에 대한 구성을 요청합니다.** 표시되는 항목과 보호하려는 항목(영향을 받는 페이지 또는 API, 활동 유형 및 처리 방법)을 설명하는 지원 티켓을 제출합니다. 지원에서 사용자와 함께 규칙을 구성합니다.
 
-1. **모니터링 및 세분화** 보안 이벤트가 [New Relic 계정](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/monitor/new-relic/log-management)&#x200B;(으)로 전달된 CDN 로그에 표시됩니다. 규칙적으로 복습하고 규칙을 조정할 때마다 티켓을 제출합니다. 셀프서비스 인터페이스를 사용할 수 있게 되면 직접 이러한 변경 작업을 수행할 수 있습니다.
+1. **모니터링 및 세분화** 보안 이벤트가 [New Relic 계정](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/monitor/new-relic/log-management)&#x200B;(으)로 전달된 CDN 로그에 표시됩니다. 규칙적으로 복습하고 규칙을 조정할 때마다 티켓을 제출합니다. 셀프서비스 인터페이스를 사용할 수 있게 되면 직접 이러한 변경 작업을 수행할 수 있습니다.
 
 >[!TIP]
 >
@@ -125,7 +125,7 @@ Layer 7 DDoS 보호 기능은 자동으로 작동하며 구성이 필요하지 �
 
 >[!NOTE]
 >
->단일 보안 제품이 모든 위협을 중단하지는 않습니다. 고급 보안은 자동 및 대량 트래픽이 상점 전선에 미치는 영향을 줄이도록 설계되었습니다. 완전한 보안 프로그램을 대체하는 것은 아닙니다. Adobe과 고객이 각각 담당하는 사항에 대한 전체 개요는 [공유 권한 모델](https://experienceleague.adobe.com/en/docs/commerce-operations/security-and-compliance/shared-responsibility)을 참조하세요.
+>단일 보안 제품이 모든 위협을 중단하지는 않습니다. 고급 보안은 자동 및 대량 트래픽이 상점 전선에 미치는 영향을 줄이도록 설계되었습니다. 완전한 보안 프로그램을 대체하는 것은 아닙니다. Adobe과 고객이 각각 담당하는 사항에 대한 전체 개요는 [공유 권한 모델](https://experienceleague.adobe.com/ko/docs/commerce-operations/security-and-compliance/shared-responsibility)을 참조하세요.
 
 ## 보트 트래픽 및 조정 옵션의 예
 
@@ -174,16 +174,16 @@ Layer 7 DDoS 보호 기능은 자동으로 작동하며 구성이 필요하지 �
 
 ### 고급 보안
 
-- [Adobe Commerce 고급 보안](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/advanced-security)
-- [고급 보안 요청](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/advanced-security#request-advanced-security)
-- [Adobe Commerce 트래픽 인사이트](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/monitor/new-relic/traffic-insights/overview)
+- [Adobe Commerce 고급 보안](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/cdn/advanced-security)
+- [고급 보안 요청](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/cdn/advanced-security#request-advanced-security)
+- [Adobe Commerce 트래픽 인사이트](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/monitor/new-relic/traffic-insights/overview)
 
 ### 관련 보안 지침
 
-- [웹 응용 프로그램 방화벽(WAF) 서비스](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/fastly-waf-service)
-- [레이어 3 및 4 DDoS 보호](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/fastly#ddos-protection)
-- [공유 책임 모델](https://experienceleague.adobe.com/en/docs/commerce-operations/security-and-compliance/shared-responsibility)
+- [웹 응용 프로그램 방화벽(WAF) 서비스](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/cdn/fastly-waf-service)
+- [레이어 3 및 4 DDoS 보호](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/cdn/fastly#ddos-protection)
+- [공유 책임 모델](https://experienceleague.adobe.com/ko/docs/commerce-operations/security-and-compliance/shared-responsibility)
 
 ### 지원
 
-- [Adobe Commerce 지원 티켓 제출](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket)
+- [Adobe Commerce 지원 티켓 제출](https://experienceleague.adobe.com/ko/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket)
