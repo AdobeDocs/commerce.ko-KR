@@ -3,9 +3,9 @@ title: '[!DNL Adobe Brand Visibility]과(와) Commerce 카탈로그 통합'
 description: Adobe Commerce, Adobe Commerce Optimizer 또는 서드파티 상거래 카탈로그를 [!DNL Adobe Brand Visibility]에 연결하면 AI 도우미가 제품을 찾고, 이해하고, 추천하는 데 어떻게 도움이 되는지에 대해 알아봅니다.
 role: Admin, User, Leader, Developer
 recommendations: noCatalog
-source-git-commit: 804a514d75227867c7f7b25fda62e8b67a35e732
+source-git-commit: 4f9e1817ded5ba83f55510996f1c05cfe5d2f3bd
 workflow-type: tm+mt
-source-wordcount: '536'
+source-wordcount: '482'
 ht-degree: 1%
 ---
 # 상거래 카탈로그를 [!DNL Adobe Brand Visibility]과(와) 통합
@@ -22,7 +22,10 @@ ht-degree: 1%
 
 >[!NOTE]
 >
->이 안내서에서는 통합의 Commerce 측면을 다룹니다. [!DNL Adobe Brand Visibility]에 대한 일반적인 정보는 [[!DNL Adobe Brand Visibility] 설명서](https://experienceleague.adobe.com/ko/docs/brand-visibility/using/home)를 참조하세요.
+>이 안내서에서는 통합의 Commerce 측면을 다룹니다. [!DNL Adobe Brand Visibility]에 대한 일반적인 정보는 [[!DNL Adobe Brand Visibility] 설명서](https://experienceleague.adobe.com/en/docs/brand-visibility/using/home)를 참조하세요.
+
+
+![통합 개요](./assets/data-flow-overview.png)
 
 ## 이 가이드의 대상 {#who-this-is-for}
 
@@ -38,7 +41,7 @@ ht-degree: 1%
 | --- | --- | --- |
 | 변경 사항 | 제품 이름 및 설명 | 구조화된 제품 데이터가 있는 AI 기반 제품 페이지 버전 |
 | 보는 사람 | 모든 사용자, 카탈로그를 사용하는 모든 채널에서 | AI 에이전트만 쇼핑객은 페이지 변경 사항을 볼 수 없습니다. |
-| 게재 방법 | 카탈로그에 작성되었습니다(아래 표 참조). | CDN(Content Delivery Network) 에지의 [Edge에서 최적화](https://experienceleague.adobe.com/ko/docs/brand-visibility/using/resources/optimize-at-edge/overview) |
+| 게재 방법 | 카탈로그에 작성되었습니다(아래 표 참조). | CDN(Content Delivery Network) 에지의 [Edge에서 최적화](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview) |
 
 ## 지원되는 카탈로그 소스 {#supported-sources}
 
@@ -46,18 +49,9 @@ ht-degree: 1%
 
 | 카탈로그 소스 | 승인된 카탈로그 보강이 수행되는 위치 | 연결 안내서 |
 | --- | --- | --- |
-| 클라우드 인프라 또는 온-프레미스의 [!DNL Adobe Commerce] 또는 [!DNL Adobe Commerce as a Cloud Service] | [!DNL Adobe Commerce] 카탈로그의 제품 필드에 적용됩니다. 관리자 사용자는 보강된 값을 재정의할 수 있습니다. | [카탈로그 연결 [!DNL Adobe Commerce] 2&rbrace;](connect-to-abv/cloud-on-prem.md) |
-| [!DNL Adobe Commerce Optimizer]&#x200B;(Headless 포함) | [!DNL Adobe Commerce Optimizer]에 [!DNL Adobe Brand Visibility]&#x200B;(이)라는 카탈로그 레이어로 저장되었습니다. 기본 카탈로그가 변경되지 않았습니다. | [카탈로그 연결 [!DNL Adobe Commerce Optimizer] 2&rbrace;](connect-to-abv/optimizer.md) |
+| 클라우드 인프라 또는 온-프레미스의 [!DNL Adobe Commerce] 또는 [!DNL Adobe Commerce as a Cloud Service] | [!DNL Adobe Commerce] 카탈로그의 제품 필드에 적용됩니다. 관리자 사용자는 보강된 값을 재정의할 수 있습니다. | [카탈로그 연결 [!DNL Adobe Commerce] 2}](connect-to-abv/cloud-on-prem.md) |
+| [!DNL Adobe Commerce Optimizer]&#x200B;(Headless 포함) | [!DNL Adobe Commerce Optimizer]에 [!DNL Adobe Brand Visibility]&#x200B;(이)라는 카탈로그 레이어로 저장되었습니다. 기본 카탈로그가 변경되지 않았습니다. | [카탈로그 연결 [!DNL Adobe Commerce Optimizer] 2}](connect-to-abv/optimizer.md) |
 | [!DNL Salesforce B2C Commerce] 또는 [!DNL SAP Commerce]과(와) 같은 서드파티 상거래 플랫폼 | [!DNL Adobe Commerce Optimizer]에 레이어로 저장됩니다. 싱크백 통합은 값을 검색하고 플랫폼에 기록합니다. | [타사 통합 작동 방식](connect-to-abv/third-party/overview.md) |
-
-## 데이터 흐름 방식 {#data-flow}
-
-![통합 개요](./assets/abv-integration-overview.png)
-
-| 방향 | 움직이는 항목 |
-| --- | --- |
-| [!DNL Adobe Brand Visibility]&#x200B;**에 대한**&#x200B;외부 카탈로그 | 연결된 카탈로그에서 [!DNL Adobe Brand Visibility]이(가) 기회와 제안을 생성하는 데 사용하는 제품 및 URL 데이터를 제공합니다. |
-| 카탈로그 및 상점 **[!DNL Adobe Brand Visibility]** | 승인된 카탈로그 보강은 [지원되는 카탈로그 원본](#supported-sources)에 설명된 대로 작성되었습니다. 승인된 PDP 보강은 Edge에서 최적화를 통해 상점의 AI 에이전트에게 제공됩니다. |
 
 ## 시작하기 {#get-started}
 
