@@ -29,7 +29,7 @@ ht-degree: 1%
 
 다음 비디오에서는 Salesforce Commerce Cloud 상점 첫 페이지를 사용하여 Adobe Brand Visibility과 Adobe Commerce Optimizer을 통합하는 방법을 보여 줍니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509183)
+>[!VIDEO](https://video.tv.adobe.com/v/3509188?captions=kor)
 
 ## 이점 {#benefits}
 
