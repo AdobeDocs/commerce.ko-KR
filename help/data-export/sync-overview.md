@@ -1,6 +1,6 @@
 ---
 title: SaaS 데이터 내보내기와 데이터 동기화
-description: ' [!DNL SaaS Data Export] 이(가) Adobe Commerce 인스턴스와 연결된 Commerce 서비스 간에 데이터를 수집하고 동기화하는 방법에 대해 알아봅니다.'
+description: '[!DNL SaaS Data Export]에서 Adobe Commerce 인스턴스와 연결된 Commerce 서비스 간에 데이터를 수집하고 동기화하는 방법에 대해 알아봅니다.'
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 exl-id: 2ca7c92a-fb52-4055-ae16-11e99b38d161
@@ -37,11 +37,9 @@ topic_v2:
     internal-label: Data management
 source-git-commit: c09c161ca293b14918bd1ea3248978c12190584c
 workflow-type: tm+mt
-source-wordcount: 921
+source-wordcount: '922'
 ht-degree: 0%
-
 ---
-
 # SaaS 데이터 내보내기와 데이터 동기화
 
 카탈로그 서비스, 라이브 검색 또는 제품 권장 사항과 같은 데이터 내보내기가 필요한 [!DNL Adobe Commerce] 서비스를 설치하면 데이터 수집 및 동기화 프로세스를 관리하기 위해 SaaS 데이터 내보내기 모듈 컬렉션이 설치됩니다.
