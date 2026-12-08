@@ -48,4 +48,4 @@ ht-degree: 7%
   - [설정](settings.md)
   - [의미 체계 검색](semantic-search.md)
 - [Storefront 이벤트 개발자 설명서](developer-documentation.md)
-- [Commerce 서비스 홈으로 돌아가기](https://experienceleague.adobe.com/en/docs/commerce/user-guides/home)
+- [Commerce 서비스 홈으로 돌아가기](https://experienceleague.adobe.com/ko/docs/commerce/user-guides/home)
