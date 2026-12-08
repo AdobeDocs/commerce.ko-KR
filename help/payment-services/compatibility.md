@@ -9,6 +9,12 @@ TQID: 'https://experienceleague.adobe.com/UUD0IiEiwh0sZKMkclOJtoC2bKYcmDN3WAWD16
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: dac87252-6066-4d6e-a9d2-f6d84c323de7
     internal-label: Configuration
@@ -26,14 +32,14 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '499'
+source-wordcount: '533'
 ht-degree: 0%
 ---
 # [!DNL Payment Services]에 대한 호환성
 
-[!DNL Payment Services]은(는) [!DNL Adobe Commerce as a Cloud Service], 지원되는 모든 버전의 [!DNL Adobe Commerce on Cloud]과(와) 온-프레미스 및 Magento Open Source에서 사용할 수 있습니다. 버전별 정보는 [라이프사이클 정책](https://experienceleague.adobe.com/ko/docs/commerce-operations/release/planning/lifecycle-policy) 페이지를 참조하세요.
+[!DNL Payment Services]은(는) [!DNL Adobe Commerce as a Cloud Service], 지원되는 모든 버전의 [!DNL Adobe Commerce on Cloud]과(와) 온-프레미스 및 Magento Open Source에서 사용할 수 있습니다. 버전별 정보는 [라이프사이클 정책](https://experienceleague.adobe.com/en/docs/commerce-operations/release/planning/lifecycle-policy) 페이지를 참조하세요.
 
 ## 사전 요구 사항
 
@@ -45,7 +51,7 @@ ht-degree: 0%
 
    >[!TIP]
    >
-   > 자세한 내용은 [Adobe Commerce 서비스 커넥터](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/admin/adobe-commerce-services/configure-adobe-commerce-services-connector) 튜토리얼 비디오를 참조하십시오.
+   > 자세한 내용은 [Adobe Commerce 서비스 커넥터](https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-commerce-services-connector) 튜토리얼 비디오를 참조하십시오.
 
 1. 인스턴스를 이미 연결한 경우 다음 단계를 위해 [온보딩](onboard.md) 페이지로 이동하십시오.
 
@@ -53,17 +59,21 @@ ht-degree: 0%
 >
 > [!DNL Payment Services]의 권한이 있는 모든 판매자는 **하나의 프로덕션 데이터 공간** 및 **두 개의 테스트 데이터 공간**&#x200B;을 사용할 수 있습니다.
 
-## 표준 및 고급 [!DNL Payment Services] 경험 비교
+## Hyvä 호환성
+
+호환성 모듈은 [!DNL Adobe Commerce] 및 [!DNL Magento Open Source]에서 Hyvä 테마 및 Hyvä Checkout에 사용할 수 있습니다. 지원되는 버전 및 필수 구성 요소는 [Hyvä 테마 요구 사항](hyva-themes.md#requirements) 및 [Hyvä 체크아웃 요구 사항](hyva-checkout.md#requirements)을 참조하십시오.
+
+## 표준 및 고급 [!DNL Payment Services] 경험
 
 [!DNL Payment Services]은(는) 운영하는 국가에 따라 **표준**(빠른 체크아웃) 및 **고급**(전체 지원) 결제 옵션 및 온보딩 흐름을 제공합니다.
 
 >[!NOTE]
 >
-> [!DNL Payment Services]은(는) 온보딩 중 [&#128279;](../payment-services/production.md#complete-merchant-onboarding)사용 가능한 다른 국가에 대해 [빠른 체크아웃 기능](../payment-services/payments-options.md)(결제 옵션 하위 집합)을 제공합니다.
+> [!DNL Payment Services]은(는) 온보딩 중 [사용 가능한 다른 국가에 대해 [빠른 체크아웃 기능](../payment-services/payments-options.md)(결제 옵션 하위 집합)을 제공합니다](../payment-services/production.md#complete-merchant-onboarding).
 
 ### 어떤 [!DNL Payment Services] 옵션이 적합합니까?
 
->[!VIDEO](https://video.tv.adobe.com/v/3447925?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/3447811)
 
 [!DNL Payment Services] 확장 설정에 대한 자세한 내용은 [연결](connect.md)을 참조하세요.
 
@@ -109,19 +119,19 @@ ht-degree: 0%
 
 ![확인](assets/icon-check.png)(L2/L3 가격 기능 - 미국만 해당)
 
-![확인](assets/icon-check.png) 37개국에서 사용 가능합니다. 호주, 오스트리아, 벨기에, 불가리아, 캐나다, 중국, 사이프러스, 체코 공화국, 덴마크, 에스토니아, 핀란드, 프랑스, 독일, 그리스, 홍콩, 헝가리, 아일랜드, 이탈리아, 일본, 라트비아, 리히텐슈타인, 리투아니아, 룩셈부르크, 몰타, 멕시코, 네덜란드, 노르웨이, 폴란드, 포르투갈, 루마니아, 싱가포르, 슬로바키아, 슬로베니아, 스페인, 스웨덴, 영국, 미국. **미국(미국), 캐나다(CA), 호주(AU), 프랑스(FR), 영국(GB), 이탈리아(IT), 네덜란드(NL), 독일(DE)에서 협상 가능 요금**
+![확인](assets/icon-check.png) 호주, 오스트리아, 벨기에, 불가리아, 캐나다, 중국, 키프로스, 체코, 덴마크, 에스토니아, 핀란드, 프랑스, 독일, 그리스, 홍콩, 헝가리, 아일랜드, 이탈리아, 일본, 라트비아, 리히텐슈타인, 리투아니아, 룩셈부르크, 몰타, 멕시코, 네덜란드, 노르웨이, 폴란드, 포르투갈, 루마니아, 싱가포르, 슬로바키아, 슬로베니아, 스페인, 스웨덴, 영국, 미국 등 37개국에서 사용 가능합니다. **미국(미국), 캐나다(CA), 호주(AU), 프랑스(FR), 영국(GB), 이탈리아(IT), 네덜란드(NL), 독일(DE)에서 협상 가능 요금**
 
 [![자세히 알아보기](assets/learn-more-button.svg)](onboard.md)
 
 >[!ENDTABS]
 
-릴리스 및 버전별 정보는 [라이프사이클 정책](https://experienceleague.adobe.com/ko/docs/commerce-operations/release/planning/lifecycle-policy) 및 [[!DNL Payment Services] 릴리스 정보](release-notes.md) 페이지를 참조하세요.
+릴리스 및 버전별 정보는 [라이프사이클 정책](https://experienceleague.adobe.com/en/docs/commerce-operations/release/planning/lifecycle-policy) 및 [[!DNL Payment Services] 릴리스 정보](release-notes.md) 페이지를 참조하세요.
 
 전체 지침을 받고 온보딩 프로세스를 시작하려면 [시작하기 [!DNL Payment Services]](onboard.md)를 참조하세요.
 
 ### 허용된 신용 카드 및 통화
 
-[!DNL Payment Services]은(는) 사용 가능한 국가의 통화를 수락합니다. 환율 설정에 대한 자세한 내용은 [통화 구성](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/site-store/currency/currency-configuration)을 참조하십시오.
+[!DNL Payment Services]은(는) 사용 가능한 국가의 통화를 수락합니다. 환율 설정에 대한 자세한 내용은 [통화 구성](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/site-store/currency/currency-configuration)을 참조하십시오.
 
 PayPal 제품 및 서비스에서 사용할 수 있는 통화 및 결제 방법에 대한 자세한 내용은 다음 페이지를 참조하십시오.
 

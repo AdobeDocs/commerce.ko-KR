@@ -6,6 +6,12 @@ exl-id: 17aede1f-56ae-441a-b723-3193e865e469
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -20,7 +26,7 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
 source-wordcount: '228'
 ht-degree: 0%
@@ -29,7 +35,7 @@ ht-degree: 0%
 
 [!DNL Payment Services]을(를) 통해 판매자는 PayPal 판매자 대시보드에서 배송에 대한 추적 정보를 볼 수 있습니다.
 
-Adobe Commerce의 배송 표에 대한 자세한 내용은 [배송](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/order-management/shipments){target=_blank} 항목을 참조하십시오.
+Adobe Commerce의 배송 표에 대한 자세한 내용은 [배송](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/shipments){target=_blank} 항목을 참조하십시오.
 
 ## 배송 추적이 작동하는 방식
 
@@ -63,4 +69,4 @@ PayPal은 추적 정보를 처리하기 위해 `capture_id`을(를) 받아야 �
 
 ### 서드파티와의 호환성
 
-모든 타사 확장은 [Commerce API](https://developer.adobe.com/commerce/webapi/rest/attributes/#ShipmentRepositoryInterface){target=_blank}를 통해 배송 엔터티를 만들 때 기능과 호환됩니다.
+모든 타사 확장은 [Commerce API](https://developer.adobe.com/commerce/webapi/rest/attributes#magentosalesapishipmentrepositoryinterface){target=_blank}를 통해 배송 엔터티를 만들 때 기능과 호환됩니다.

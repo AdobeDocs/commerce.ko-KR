@@ -7,6 +7,12 @@ exl-id: f690ff94-f83d-4525-9d52-1dea25a71060
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -17,9 +23,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '690'
+source-wordcount: '685'
 ht-degree: 0%
 ---
 # [!DNL Payment Services]에 대한 라인 항목
@@ -34,15 +40,15 @@ ht-degree: 0%
 
 ## 라인 항목 구성
 
-줄 항목은 [!DNL Payment Services]에 대해 기본적으로 활성화되어 있습니다. 구성하려면:
+[!DNL Payment Services]에서는 기본적으로 라인 항목을 사용할 수 있습니다. 다음 단계에 따라 설정을 구성합니다.
 
 1. _관리자_ 사이드바에서 **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**(으)로 이동합니다.
 
 1. **[!UICONTROL Sales]**(으)로 이동하여 **[!UICONTROL Payment Methods]**&#x200B;을(를) 선택합니다.
 
-1. _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;섹션을 확장합니다.
+1. _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_섹션을 확장합니다.
 
-1. _[!UICONTROL Payment Services]_&#x200B;섹션에서&#x200B;_[!UICONTROL Line Items]_ 섹션을 확장합니다.
+1. _[!UICONTROL Payment Services]_섹션에서_[!UICONTROL Line Items]_ 섹션을 확장합니다.
 
 1. **[!UICONTROL Line Items Enabled]**&#x200B;의 경우 `Yes`을(를) 선택하여 활성화하거나(기본값) `No`을(를) 선택하여 라인 항목을 비활성화하십시오.
 
@@ -88,7 +94,7 @@ ht-degree: 0%
 
 | 속성 | 데이터 유형 | 설명 |
 | --- | --- | --- |
-| `currency_code` | 문자열! | 통화를 식별하는 [3자리 ISO-4217 통화 코드](https://developer.paypal.com/api/rest/reference/currency-codes/). |
+| `currency_code` | 문자열! | 통화를 식별하는 [3자리 ISO-4217 통화 코드](https://developer.paypal.com/api/codes/currency). |
 | `value` | 문자열! | 항목의 값을 나타냅니다. `currency_code`은(는) 필요한 소수 자릿수를 결정합니다. |
 
 ### `tax` 특성
@@ -97,7 +103,7 @@ ht-degree: 0%
 
 | 속성 | 데이터 유형 | 설명 |
 | --- | --- | --- |
-| `currency_code` | 문자열! | 통화를 식별하는 [3자리 ISO-4217 통화 코드](https://developer.paypal.com/api/rest/reference/currency-codes/). |
+| `currency_code` | 문자열! | 통화를 식별하는 [3자리 ISO-4217 통화 코드](https://developer.paypal.com/api/codes/currency). |
 | `value` | 문자열! | 항목의 값을 나타냅니다. 필요한 소수 자릿수에 대해 각 `currency_code`에 따라 다릅니다. |
 
 ### `upc` 특성
@@ -156,11 +162,11 @@ ht-degree: 0%
 
 +++
 
-이러한 필드 및 제한 사항에 대한 자세한 내용은 [라인 항목에 대한 PayPal 개발자 설명서](https://developer.paypal.com/docs/api/orders/v2/#definition-line_item){target=_blank}를 참조하십시오.
+이러한 필드 및 제한 사항에 대한 자세한 내용은 [라인 항목에 대한 PayPal 개발자 설명서](https://developer.paypal.com/api/orders/v2/definitions/line_item){target=_blank}를 참조하십시오.
 
 ## 라인 항목 관리
 
-Adobe Commerce [각 행의 총액을 기반으로 세금을 계산합니다](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/site-store/taxes/taxes#warning-messages){target=_blank}. 동일한 항목의 여러 수량을 주문하거나 세금 포함 가격이 카탈로그에 표시되는 경우 반올림 문제가 발생할 수 있습니다. 이 경우, 총 수량은 두 줄로 나눌 수 있지만, 수량은 주문한 총 품목과 같습니다.
+Adobe Commerce [각 행의 총액을 기반으로 세금을 계산합니다](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/site-store/taxes/taxes#warning-messages){target=_blank}. 동일한 항목의 여러 수량을 주문하거나 세금 포함 가격이 카탈로그에 표시되는 경우 반올림 문제가 발생할 수 있습니다. 이 경우, 총 수량은 두 줄로 나눌 수 있지만, 수량은 주문한 총 품목과 같습니다.
 
 > 판매자 대시보드 뷰에 반올림 문제가 있는 라인 항목의 예
 
@@ -168,9 +174,9 @@ Adobe Commerce [각 행의 총액을 기반으로 세금을 계산합니다](htt
 
 +++Adobe Commerce이 라인 항목에서 반올림 문제를 계산하는 방법
 
-[!DNL Payment Services]에 대한 라인 항목은 `unit_amount` 또는 `unit_tax` 값이 주문의 총 금액과 일치하도록 이 반올림 문제의 균형을 유지합니다. 이 반올림 문제를 해결하기 위해 품목을 두 줄로 분할할 수 있습니다.
+[!DNL Payment Services]에 대한 라인 항목은 `unit_amount` 또는 `unit_tax` 값이 주문 총 금액과 일치하도록 이 반올림 문제를 해결합니다. 이 반올림 문제를 해결하기 위해 품목을 두 줄로 분할할 수 있습니다.
 
-* `unit_amount`에 반올림 문제가 나타나면 판매자는 이 추가 라인에 대한 가격 차이를 확인해야 합니다.
+* `unit_amount`에 반올림 문제가 표시되면 판매자는 이 추가 라인에 대한 가격 차이를 확인합니다.
 * `unit_tax`에 반올림 문제가 표시되면 `tax`이(가) 그리드에 표시되지 않고 맨 아래의 합계로만 표시되기 때문에 개별 라인 항목에는 차이가 표시되지 않습니다.
 
 +++

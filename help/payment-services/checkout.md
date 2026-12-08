@@ -6,6 +6,12 @@ exl-id: 47df165f-2145-4e0e-b272-54b8e768cf19
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -22,15 +28,17 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '343'
+source-wordcount: '359'
 ht-degree: 0%
 ---
 
 # [!DNL Payment Services]에서 체크아웃
 
 쇼핑객에게 가장 적합한 Adobe Commerce [!DNL Payment Services]에 대한 체크아웃을 구성할 수 있습니다. [주문 자동 무효화](#order-auto-voided-if-error) 및 [신용 카드 보관](#credit-card-vaulting)과 같은 기능을 통해 쇼핑객이 원활한 사용자 경험을 할 수 있습니다.
+
+스토어에서 Hyvä Checkout을 사용하는 경우 호환성 모듈 요구 사항 및 설정을 보려면 [Hyvä Checkout용 설치 [!DNL Payment Services] 설치](hyva-checkout.md)를 참조하십시오.
 
 ## 오류 발생 시 자동 무효화된 주문
 
@@ -40,7 +48,7 @@ ht-degree: 0%
 
 ![확인하는 동안 오류 발생](assets/user-checkout-error.png "체크 아웃하는 동안 오류 발생"){width="600" zoomable="yes"}
 
-취소된 주문과 관련된 댓글도 특정 [주문](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/order-management/orders/orders?lang=en)의 관리자에 표시됩니다.
+취소된 주문과 관련된 댓글도 특정 [주문](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/orders?lang=en)의 관리자에 표시됩니다.
 
 ![주문 관리에서 주문 주석을 취소함](assets/admin-checkout-error.png "주문 관리에서 주문 주석을 취소함"){width="600" zoomable="yes"}
 

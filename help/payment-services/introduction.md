@@ -9,6 +9,12 @@ TQID: 'https://experienceleague.adobe.com/0jiNXLUWzekxm4ajhgs0VLUCmVDMdn6OE1m07T
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: c1256247-af4b-46d8-9dca-0c654ecfa157
     internal-label: Order Management System
@@ -31,16 +37,16 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '338'
+source-wordcount: '323'
 ht-degree: 0%
 ---
 # [!DNL Payment Services] 소개
 
 Adobe Commerce 및 Magento Open Source용 [!DNL Payment Services]은(는) Commerce 웹 사이트에 강력하고 안전한 결제 처리를 제공하기 위한 샌드박스 테스트 및 간단한 설정을 포함한 턴키 셀프 서비스 솔루션입니다.
 
-중소기업, 미드마켓 경쟁사, 대기업 등 어디에 있든 이 결제 솔루션을 사용하면 운영 비용을 절감하고 수익을 증대할 수 있을 뿐만 아니라 전체 구매자 경험을 향상시킬 수 있는 유용한 도구를 제공할 수 있습니다. [!DNL Payment Services]은(는) 버전 2.4.7 이후 [!DNL Adobe Commerce]에서 기본적으로 사용할 수 있습니다.
+이 결제 솔루션은 규모에 관계없이 모든 기업이 운영 부담을 줄이고, 매출을 증대하며, 고객 경험을 개선할 수 있도록 지원합니다. [!DNL Payment Services]은(는) [!DNL Adobe Commerce] 2.4.7 이상에서 미리 설치된 상태로 사용할 수 있습니다.
 
 >[!BEGINSHADEBOX]
 
@@ -60,15 +66,17 @@ Adobe Commerce 및 Magento Open Source용 [!DNL Payment Services]은(는) Commer
 
 ## 기능
 
-양질의 Commerce 경험에 대한 수요가 높으며 이를 달성하려면 통합 결제 프로세스가 필수적입니다. [!DNL Payment Services]은(는) 결제 및 환불부터 결제까지 모든 것을 포함하는 온라인 체크아웃을 위한 원스톱 샵입니다. 구매자에게 최상의 여정을 제공하는 데 필요한 insight 및 제어 기능을 제공하는 강력한 도구를 제공합니다.
+양질의 Commerce 경험에 대한 수요가 높으며 이를 달성하려면 통합 결제 프로세스가 필수적입니다. [!DNL Payment Services]은(는) 결제 및 환불부터 결제까지 모든 것을 포괄하는 온라인 체크아웃을 위한 포괄적인 솔루션입니다. 구매자에게 최상의 여정을 제공하는 데 필요한 insight 및 제어 기능을 제공하는 강력한 도구를 제공합니다.
 
 [!DNL Payment Services]개 오퍼:
 
-1. **[결제 옵션](payments-options.md)**—직불 카드 및 신용 카드 필드, 디지털 지갑, PayPal 제품 및 서비스와 같은 여러 결제 옵션을 사용하여 매장(또는 여러 매장) 고객이 사용할 수 있는 방법을 사용자 지정할 수 있습니다.
+1. **[결제 옵션](payments-options.md)**—고객이 사용할 수 있는 결제 방법을 사용자 지정하기 위해 직불 카드와 신용 카드, 디지털 지갑, PayPal을 포함한 여러 결제 옵션.
 
 1. **효율적인 체크아웃 환경**—빠르고 간단한 체크아웃 장벽을 제거하고 [카드 보관](vaulting.md)을 통해 단골 고객을 만드십시오.
 
 1. **사용자 지정된 체크아웃 흐름** - 구매 프로세스 중 마찰을 줄이고 전환율을 높이기 위해 상거래 여정의 다양한 단계에서 체크아웃 옵션을 제공합니다.
+
+1. **Hyvä 호환성**—전용 호환성 모듈을 통해 [Hyvä 테마](hyva-themes.md) 및 [Hyvä 체크아웃](hyva-checkout.md)을 사용할 수 있습니다.[!DNL Payment Services]
 
 1. **[GraphQL과의 Headless 호환성](https://developer.adobe.com/commerce/webapi/graphql/payment-services-extension/)**—판매자는 프론트엔드 개발을 위해 REST 및 SOAP 웹 API에 대한 대안을 가지고 있습니다.
 
@@ -76,4 +84,4 @@ Adobe Commerce 및 Magento Open Source용 [!DNL Payment Services]은(는) Commer
 
 >[!NOTE]
 >
-> 여기에 언급된 기능 중 일부는 아직 시장에서 제공되지 않을 수 있습니다. 자세한 내용은 [호환성](compatibility.md#standard-vs-advanced-payment-services-experience)을 참조하십시오.
+> 여기에 언급된 일부 기능은 아직 해당 시장에서 제공되지 않을 수 있습니다. 자세한 내용은 [호환성](compatibility.md#standard-vs-advanced-payment-services-experience)을 참조하십시오.

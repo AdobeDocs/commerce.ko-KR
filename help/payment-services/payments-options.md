@@ -8,6 +8,12 @@ feature: Payments, Checkout, Configuration, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -27,9 +33,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '2458'
+source-wordcount: '2455'
 ht-degree: 0%
 ---
 # 결제 옵션
@@ -49,7 +55,7 @@ ht-degree: 0%
 >
 >결제를 처리하려면 [!DNL Payment Services] 온보딩을 완료해야 합니다.
 
-## 표준 및 고급 결제 경험 비교
+## 표준 및 고급 결제 경험
 
 [!DNL Payment Services]은(는) 운영하는 국가에 따라 **고급**(전체 지원) 및 **표준**(빠른 체크아웃) 결제 옵션과 온보딩 흐름을 제공합니다.
 
@@ -61,7 +67,7 @@ ht-degree: 0%
 
 ## [!UICONTROL Credit Card Fields]
 
-[!UICONTROL Credit Card Fields]에서 신용 카드 또는 직불 카드 결제 방법을 간단하고 안전하게 체크아웃할 수 있습니다. 쇼핑객이 신용 카드 필드를 사용하여 체크아웃할 때 구매자의 이름, 청구 주소 및 신용 또는 직불 카드 정보를 입력하여 주문합니다. 고객 정보는 구매 세션 중에 안전하게 사용되어 체크아웃 흐름을 원활하게 안내합니다.
+[!UICONTROL Credit Card Fields]에서 신용 카드 또는 직불 카드 결제 방법을 간단하고 안전하게 체크아웃할 수 있습니다. 쇼핑객이 신용 카드 필드를 사용하여 체크아웃할 때 구매자의 이름, 청구 주소 및 신용 또는 직불 카드 정보를 입력하여 주문합니다. 고객 정보는 구매 세션 중에 안전하게 사용되어 체크아웃 과정을 원활하게 안내합니다.
 
 ![체크아웃 중인 신용 카드 필드](assets/credit-card-fields.png){width="500" zoomable="yes"}
 
@@ -71,9 +77,13 @@ ht-degree: 0%
 
 [!DNL Fastlane]은(는) 빠르고 안전하며 번거롭지 않은 온라인 결제 방법을 제공합니다. **게스트 체크아웃**&#x200B;을 수행하는 동안 향후에 더욱 빠른 구매를 위해 카드와 배송 세부 정보를 안전하게 저장할 수 있습니다.
 
+>[!NOTE]
+>
+> [Hyvä 테마](hyva-themes.md#availability-and-limitations) 또는 [Hyvä 체크아웃](hyva-checkout.md#availability-and-limitations) 호환성 모듈은 Fastlane을 지원하지 않습니다.
+
 * **인증된 쇼핑객을 즉시 액세스**: 수백만 명의 재방문 고객을 인식하여 몇 초 만에 원활한 결제를 수행할 수 있습니다.
 * **매출 증대**: 더 완료된 구매를 통해 전환율과 인증률을 향상시킵니다.
-* **체크아웃 가속화**: 암호가 없는 보안 로그인 경험과의 마찰을 줄이십시오.
+* **체크아웃 가속화**: 안전하고 암호가 없는 로그인 환경을 통해 체크아웃 프로세스를 간소화합니다.
 
 [!DNL Fastlane]이(가) 활성화되면 기본적으로 [!UICONTROL Credit Card Fields] 옵션이 비활성화됩니다.
 
@@ -100,7 +110,9 @@ ht-degree: 0%
 
 >[!NOTE]
 >
-> Apple Pay 도메인 인증 인증서가 이미 [!DNL Payment Services] 코드에 포함되어 있습니다. `/.well-known/apple-developer-merchantid-domain-association` 경로가 200 응답 코드를 반환하는지 확인하십시오. **Apple Pay 도메인 확인** 인증서에 대한 자세한 내용은 [Apple Pay와 통합에 대한 PayPal 개발자 설명서](https://developer.paypal.com/docs/checkout/apm/apple-pay/#download-and-host-sandbox-domain-association-file)를 참조하십시오.
+> Apple Pay 도메인 인증 인증서가 이미 [!DNL Payment Services] 코드에 포함되어 있습니다. `/.well-known/apple-developer-merchantid-domain-association` 경로가 200 응답 코드를 반환하는지 확인하십시오. Apple Pay와 통합하려면 [PayPal 개발자 설명서](https://developer.paypal.com/v5/apple-pay/integrate#download-and-host-sandbox-domain-association-file)를 참조하세요.
+
+**Apple Pay 도메인 확인** 인증서에 대한 자세한 내용을 보려면 여기를 클릭하십시오.
 
 자세한 내용은 [설정](configure-admin.md#apple-pay)을 참조하세요.
 
@@ -122,7 +134,7 @@ ht-degree: 0%
 
 [!DNL Google Pay]을(를) 체크아웃 환경에 통합하면 판매자는 구매자의 Google 계정에서 저장된 결제, 연락처 및 배송 정보를 수집하여 지원되는 브라우저와 앱 전반에서 편리하고 능률적인 체크아웃을 제공할 수 있습니다.
 
-[!DNL Google Pay]은(는) 특정 국가 또는 지역 및 특정 장치에서만 사용할 수 있습니다. 자세한 내용은 [[!DNL Google Pay] 설명서](https://developer.paypal.com/docs/checkout/apm/google-pay/#link-googlepayintegration)를 참조하세요.
+[!DNL Google Pay]은(는) 특정 국가 또는 지역 및 특정 장치에서만 사용할 수 있습니다. 자세한 내용은 [[!DNL Google Pay] 설명서](https://developer.paypal.com/v5/google-pay/integrate#link-googlepayintegration)를 참조하세요.
 
 ![체크아웃의 Google 결제 단추](assets/google-pay-button.png){width="500" zoomable="yes"}
 
@@ -149,29 +161,29 @@ ht-degree: 0%
 * [!DNL Google Pay] 페이시트에 추가된 코드는 Commerce 장바구니 페이지가 아닌 페이시트에서만 제거할 수 있습니다.
 * Adobe Commerce 2.4.4-2.4.6에서 플랫폼 제한으로 인해 [!DNL Google Pay] 급여 시트의 할인 라인에 값이 표시되지 않을 수 있습니다.
 * Adobe Commerce 2.4.7에서는 GraphQL 응답의 플랫폼 제한으로 인해 할인 값이 일부 제품(주로 다운로드 가능한 제품)의 [!DNL Google Pay] 페이시트에 표시되지 않을 수 있습니다.
-* 자동 [장바구니 가격 규칙](https://experienceleague.adobe.com/ko/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart)이 적용되는 경우(예: &quot;$50 off when spending us $200&quot;), 이 규칙은 쇼핑객이 급여시트에서 적용하는 모든 코드와 결합됩니다. [!DNL Google Pay] 지불 시트에 표시되는 합계는 주문 요약과 다를 수 있습니다.
+* 자동 [장바구니 가격 규칙](https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart)이 적용되는 경우(예: &quot;$50 off when spending us $200&quot;), 이 규칙은 쇼핑객이 급여시트에서 적용하는 모든 코드와 결합됩니다. [!DNL Google Pay] 지불 시트에 표시되는 합계는 주문 요약과 다를 수 있습니다.
 
 ### [!DNL PayPal Payment Buttons]
 
-[!DNL PayPal payment buttons]: PayPal을 사용하여 구매를 완료하고 나중에 사용할 수 있도록 구매자의 배송 주소, 청구 주소 및 결제 세부 정보를 저장합니다. 쇼핑객은 PayPal에서 이전에 저장하거나 제공하는 결제 방법을 사용할 수 있습니다.
+[!DNL PayPal payment buttons]을(를) 사용하면 쇼핑객이 저장된 결제 방법 또는 PayPal 오퍼를 사용하여 체크아웃할 수 있습니다. PayPal은 향후 구매를 위해 배송 및 청구 주소와 결제 세부 정보를 저장할 수 있습니다.
 
 ![PayPal 단추](assets/paypal-button.png){width="350" zoomable="yes"}
 
 저장소 구성 또는 [!DNL Payment Services] 홈에서 [!UICONTROL PayPal payment buttons]을(를) 구성할 수 있습니다.
 
-PayPal의 [결제 방법 설명서](https://developer.paypal.com/docs/checkout/payment-methods/)에서 국가별 결제 방법의 사용 가능 여부에 대해 알아보세요.
+PayPal의 [결제 방법 설명서](https://developer.paypal.com/payment-methods)에서 국가별 결제 방법의 사용 가능 여부에 대해 알아보세요.
 
 #### [!DNL PayPal] 단추
 
-고객은 PayPal 버튼을 사용하여 쉽고 안전하게 체크아웃할 수 있습니다.
+고객은 PayPal 버튼을 사용하여 쉽고 안전하게 체크아웃할 수 있습니다
 
 제품 페이지, 미니 장바구니, 장바구니 및 체크아웃 보기에서 [!DNL PayPal] 단추를 볼 수 있습니다.
 
 #### PayPal Express 검토 페이지
 
-[!DNL Payment Services] 2.17.0 이상에서는 가맹점이 PayPal Express 체크아웃을 위한 선택적 가맹점 리뷰 페이지를 구성할 수 있습니다. 이 페이지는 PayPal 결제 모달과 별개이며 고객이 주문을 하기 전에 최종 주문 총액과 해당 약관을 검토할 수 있습니다.
+[!DNL Payment Services] 2.17.0 이상에서는 상인이 PayPal Express 체크아웃에 대한 선택적 상인의 검토 페이지를 구성할 수 있습니다. 이 페이지는 PayPal 결제 모달과 별개이며 고객이 주문을 하기 전에 최종 주문 총액과 해당 약관을 검토할 수 있습니다.
 
-[PayPal 결제 단추 구성](configure-admin.md#paypal-payment-buttons)에서 **[!UICONTROL Skip Review]**&#x200B;을(를) 사용하여 이 단계를 제어하십시오.
+이 단계를 제어하려면 [PayPal 결제 단추 구성](configure-admin.md#paypal-payment-buttons)에서 **[!UICONTROL Skip Review]**&#x200B;을(를) 사용합니다.
 
 * `No` - 구매자가 PayPal 결제 양식을 완료한 후 가맹점 리뷰 페이지로 돌아가서 주문을 확인하기 전에 주문을 확인합니다.
 * `Yes`—판매자 검토 페이지를 건너뛰었습니다.
@@ -180,9 +192,7 @@ PayPal의 [결제 방법 설명서](https://developer.paypal.com/docs/checkout/p
 
 #### [!DNL Venmo] 단추
 
-고객은 [Venmo](https://venmo.com/) 버튼을 사용하여 체크아웃할 수 있습니다.
-
-제품 페이지, 미니 장바구니, 장바구니 및 체크아웃 보기에서 [!DNL Venmo] 단추를 볼 수 있습니다.
+고객은 제품 페이지, 미니 장바구니, 장바구니 및 체크아웃 보기에서 볼 수 있는 [Venmo](https://venmo.com/) 단추를 사용하여 체크아웃할 수 있습니다.
 
 #### PayPal 직불 또는 신용카드 단추
 
@@ -198,7 +208,7 @@ PayPal 직불 또는 신용 카드 버튼은 체크아웃 페이지에서 볼 �
 
 제품 페이지, 미니 장바구니, 장바구니 및 체크아웃 보기에서 [!DNL Pay Later] 단추를 볼 수 있습니다.
 
-PayPal 개발자 설명서에서 [나중에 결제 오퍼](https://developer.paypal.com/docs/checkout/pay-later/us/)에 대한 정보를 참조하십시오. **국가 또는 지역** 드롭다운을 사용하여 관심 지역을 선택하십시오.
+PayPal 개발자 설명서에서 [나중에 결제 오퍼](https://developer.paypal.com/pay-later/overview#us)에 대한 정보를 참조하십시오. **국가 또는 지역** 드롭다운을 사용하여 관심 지역을 선택하십시오.
 
 [설정](configure-admin.md#paypal-payment-buttons) 구성을 업데이트하여 [!DNL Pay Later] 메시지를 사용하지 않도록 설정하거나 사용하도록 설정하는 방법에 대해 알아봅니다.
 
@@ -210,9 +220,9 @@ PayPal 개발자 설명서에서 [나중에 결제 오퍼](https://developer.pay
 
 ### PayPal 결제 버튼에 대한 서버측 배송 콜백
 
-PayPal, Pay Later 및 Venmo 결제 방법에서는 PayPal이 Commerce 인스턴스와 직접 통신하여 배송 옵션을 검색하고 합계를 실시간으로 계산할 수 있는 [서버측 배송 콜백](https://developer.paypal.com/docs/multiparty/checkout/standard/customize/shipping-module/)을 사용합니다.
+PayPal, Pay Later 및 Venmo 결제 방법에서는 PayPal이 Commerce 인스턴스와 직접 통신하여 배송 옵션을 검색하고 합계를 실시간으로 계산할 수 있는 [서버측 배송 콜백](https://developer.paypal.com/platforms/checkout/standard/customize/shipping-module)을 사용합니다.
 
-배송비와 세금은 콜백을 통해 동적으로 계산되기 때문에 구매자는 업데이트된 배송 옵션과 합계를 PayPal 또는 Venmo 결제 모달에서 직접 볼 수 있습니다. PayPal Express 체크아웃의 경우 선택적 [가맹점 리뷰 페이지](#paypal-express-review-page)는 **[!UICONTROL Skip Review]**&#x200B;에서 제어하는 PayPal 결제 양식 뒤에 별도의 단계입니다.
+배송비와 세금은 콜백을 통해 동적으로 계산되기 때문에 구매자는 업데이트된 배송 옵션과 합계를 PayPal 또는 Venmo 결제 모달에서 직접 볼 수 있습니다. PayPal Express Checkout의 경우 선택적 [가맹점 리뷰 페이지](#paypal-express-review-page)는 **[!UICONTROL Skip Review]**&#x200B;에서 제어하는 PayPal 결제 양식 뒤에 별도의 단계입니다.
 
 >[!NOTE]
 >
@@ -224,7 +234,7 @@ PayPal, Pay Later 및 Venmo 결제 방법에서는 PayPal이 Commerce 인스턴�
 
 이를 통해 다음을 수행할 수 있습니다.
 
-* Venmo 및 PayPal 결제 버튼을 포함하여 고객을 위한 다양한 결제 옵션을 제공하고, PayPal 호스팅 카드 필드를 끄고 기존 신용카드 제공업체를 사용할 수 있는 옵션을 제공합니다.
+* Venmo 및 PayPal 버튼을 포함한 다양한 결제 옵션을 제공하여 PayPal 호스팅 카드 필드를 비활성화하고 기존 신용카드 제공업체를 사용할 수 있습니다.
 * PayPal의 기타 결제 옵션을 사용하면서 신용 카드 결제를 위해 기존 신용카드 제공업체를 이용하십시오.
 * PayPal이 신용 카드를 지원하지 않는 지역의 PayPal 결제 버튼을 결제 옵션으로 사용합니다.
 
@@ -232,14 +242,14 @@ PayPal, Pay Later 및 Venmo 결제 방법에서는 PayPal이 Commerce 인스턴�
 
 1. 스토어가 [프로덕션 모드](configure-admin.md#general-configuration)에 있는지 확인하십시오.
 1. 설정에서 [원하는 PayPal 결제 단추를 구성하십시오](configure-admin.md#paypal-payment-buttons).
-1. _[!UICONTROL Payment buttons]_&#x200B;섹션에서&#x200B;**[[!UICONTROL Show PayPal Credit and Debit card button]](configure-admin.md#paypal-payment-buttons)**&#x200B;옵션을_&#x200B;끄기&#x200B;_합니다.
+1. _[!UICONTROL Payment buttons]_섹션에서&#x200B;**[[!UICONTROL Show PayPal Credit and Debit card button]](configure-admin.md#paypal-payment-buttons)**옵션을_&#x200B;끄기&#x200B;_합니다.
 
 **기존 신용 카드 공급자 _및_ PayPal 결제 단추**&#x200B;로 결제를 캡처하려면:
 
 1. 스토어가 [프로덕션 모드](configure-admin.md#general-configuration)에 있는지 확인하십시오.
 1. [원하는 PayPal 결제 단추를 구성하십시오](configure-admin.md#paypal-payment-buttons).
-1. _[!UICONTROL Payment buttons]_&#x200B;섹션에서&#x200B;**[[!UICONTROL PayPal Show Credit and Debit card button]](configure-admin.md#paypal-payment-buttons)**&#x200B;옵션을_&#x200B;끄기&#x200B;_합니다.
-1. _[!UICONTROL Credit card fields]_&#x200B;섹션에서&#x200B;**[[!UICONTROL Show on checkout page]](configure-admin.md#credit-card-fields)**&#x200B;옵션을_&#x200B;해제&#x200B;_하고 [기존 신용 카드 공급자 계정](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/payments/payments#payments)을 사용하세요.
+1. _[!UICONTROL Payment buttons]_섹션에서&#x200B;**[[!UICONTROL PayPal Show Credit and Debit card button]](configure-admin.md#paypal-payment-buttons)**옵션을_&#x200B;끄기&#x200B;_합니다.
+1. _[!UICONTROL Credit card fields]_섹션에서&#x200B;**[[!UICONTROL Show on checkout page]](configure-admin.md#credit-card-fields)**옵션을_&#x200B;해제&#x200B;_하고 [기존 신용 카드 공급자 계정](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/payments/payments#payments)을 사용하세요.
 
 ## 로컬 결제 방법
 
@@ -276,28 +286,28 @@ LPM은 청구 주소 및 웹 사이트의 기본 통화에 따라 고객에게 �
 
 >[!NOTE]
 >
->결제 방법 사용 가능 여부는 구매자의 위치에 따라 다릅니다. 샌드박스 테스트의 경우 [구매자의 국가](sandbox.md#buyers-country) 구성을 사용하여 다른 지역을 시뮬레이션하십시오. 예를 들어 벤모는 미국에서만 사용할 수 있습니다. 후불 결제는 미국과 영국에서 이용 가능합니다.
+>결제 방법 사용 가능 여부는 구매자의 위치에 따라 다릅니다. 샌드박스 테스트를 위해 다른 지역을 시뮬레이션하려면 [구매자의 국가](sandbox.md#buyers-country) 구성을 사용합니다. 예를 들어 벤모는 미국에서만 사용할 수 있습니다. 후불 결제는 미국과 영국에서 이용 가능합니다.
 
 ## 체크아웃 옵션
 
-[!DNL Payment Services]을(를) 사용하면 구매자의 선호도와 행동에 가장 적합하게 Adobe Commerce의 체크아웃 환경을 구성할 수 있습니다. 신용 카드 [보관](vaulting.md) 및 주문 자동 무효화와 같은 기능을 통해 고객을 위한 원활하고 번거로운 트랜잭션을 수행할 수 있습니다.
+구매자의 결제 방식을 일치시키려면 [!DNL Payment Services]&#x200B;(으)로 Adobe Commerce 체크아웃 환경을 구성하십시오. 신용 카드 [보관](vaulting.md) 및 주문 자동 무효화와 같은 기능을 통해 고객을 위한 원활하고 번거로운 트랜잭션을 수행할 수 있습니다.
 
 Adobe Commerce 및 Magento Open Source [!DNL Payment Services]을(를) 사용하면 여러 체크아웃 경험을 사용할 수 있습니다. 체크아웃 프로세스의 위치에 따라 각 결제 방법마다 다른 동작이 있습니다.
 
-* 제품 페이지——항목에 대한 제품 페이지입니다.
+* 제품 페이지 - 항목에 대한 제품 페이지
 
-* 미니 장바구니——제품을 장바구니에 추가한 경우 장바구니 아이콘을 클릭하면 사용할 수 있습니다.
+* 미니 장바구니 - 제품이 장바구니에 추가되었을 때 장바구니 아이콘을 클릭하면 사용할 수 있습니다.
 
-* 장바구니——미니 장바구니에서 보기를 클릭하고 장바구니를 편집할 때 사용할 수 있습니다
+* 장바구니 - 미니 장바구니에서 보기를 클릭하고 장바구니를 편집할 때 사용할 수 있습니다
 
-* 체크아웃 보기——미니 카트 또는 장바구니에서 체크아웃 진행 을 클릭하면 사용할 수 있습니다.
+* 체크아웃 보기 - 미니 카트 또는 장바구니에서 체크아웃 진행 을 클릭하면 사용할 수 있습니다.
 
 ### 주문 다시 계산
 
-고객이 미니 장바구니, 장바구니 또는 제품 페이지에서 PayPal 체크아웃 플로우를 입력하면 PayPal 결제 모달에서 선택한 배송 주소를 검토할 수 있습니다. 고객이 배송 방법을 선택한 후 주문 금액이 다시 계산되고 고객은 배송 비용과 세금을 볼 수 있습니다. PayPal Express 체크아웃의 경우, 선택 사항인 [가맹점 리뷰 페이지](#paypal-express-review-page)를 통해 고객은 주문을 하기 전에 최종 총계 및 적용 가능한 약관을 검토할 수 있습니다.
+고객이 미니 장바구니, 장바구니 또는 제품 페이지에서 PayPal 체크아웃 플로우를 입력하면 PayPal 결제 모달에서 선택한 배송 주소를 검토할 수 있습니다. 고객이 배송 방법을 선택한 후 주문 금액이 다시 계산되고 고객은 배송 비용과 세금을 볼 수 있습니다. PayPal Express Checkout의 경우 선택적 [가맹점 리뷰 페이지](#paypal-express-review-page)를 사용하면 고객이 주문을 하기 전에 최종 총계 및 적용 가능한 약관을 검토할 수 있습니다.
 
 고객이 체크아웃 페이지에서 체크아웃 플로우를 입력하면 시스템에서 배송 주소와 최종 계산된 금액을 이미 알고 있으며 합계가 적절히 표시됩니다.
 
-납세의무자, 운송비, 판매세는 장소마다 매우 다양할 수 있다. [!DNL Payment Services]이(가) 배송 주소와 요금을 받은 후 적용 가능한 모든 비용을 빠르게 다시 계산하고 마지막 체크아웃 단계에서 적절하게 표시합니다.
+납세의무자, 운송비, 판매세는 장소마다 매우 다양할 수 있다. [!DNL Payment Services]이(가) 배송 주소 및 요금을 받은 후 적용 가능한 모든 비용을 빠르게 다시 계산하고 마지막 체크아웃 단계에서 적절하게 표시합니다.
 
-[PayPal의 결제 방법](https://developer.paypal.com/docs/checkout/payment-methods/){target=_blank} 설명서에서 국가별 결제 방법을 사용할 수 있는지 알아보세요.
+[PayPal의 결제 방법](https://developer.paypal.com/payment-methods){target=_blank} 설명서에서 국가별 결제 방법을 사용할 수 있는지 알아보세요.

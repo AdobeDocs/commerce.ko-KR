@@ -7,6 +7,12 @@ exl-id: db8993fe-dd6f-48b5-9e7b-69a0f2e08552
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -17,7 +23,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
 source-wordcount: '363'
 ht-degree: 0%
@@ -40,7 +46,7 @@ ht-degree: 0%
 
 ![카드 세부 정보](assets/cards-details-level-processing.png){width="500" zoomable="yes"}
 
-자세한 내용은 PayPal 개발자 설명서에서 [결제 처리](https://developer.paypal.com/docs/checkout/advanced/processing/){target=_blank}를 참조하십시오.
+자세한 내용은 PayPal 개발자 설명서에서 [결제 처리](https://developer.paypal.com/expanded/level2-level3-processing){target=_blank}를 참조하십시오.
 
 ### 레벨 1
 

@@ -1,6 +1,6 @@
 ---
 title: 보고
-description: 관리자의  [!DNL Payment Services] 트랜잭션 보고서를 사용하여 Adobe Commerce on cloud, 온-프레미스 및 SaaS 배포에 대한 인증 비율, 트랜잭션 결과, 응답 코드 및 트렌드를 검토합니다.
+description: 관리자의 [!DNL Payment Services] 트랜잭션 보고서를 사용하여 Adobe Commerce on cloud, 온-프레미스 및 SaaS 배포에 대한 권한 부여 비율, 트랜잭션 결과, 응답 코드 및 트렌드를 검토합니다.
 role: User
 level: Intermediate
 exl-id: dd1d80f9-5983-4181-91aa-971522eb56fa
@@ -8,6 +8,12 @@ TQID: https://experienceleague.adobe.com/G4EOSDBdBepDJG0HyuCcQlq3-megOqpOGzSbEEn
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: ba9e5be9-7de1-4f71-a5d2-baead0e425ee
     internal-label: Security
@@ -30,13 +36,11 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: d0d0634283493f61faae94bebb9da1c8bd177e55
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: 1439
+source-wordcount: '1435'
 ht-degree: 0%
-
 ---
-
 # 보고
 
 [!DNL Adobe Commerce] 및 [!DNL Magento Open Source]에 대한 [!DNL Payment Services]은(는) 스토어의 거래, 주문 및 결제를 명확하게 볼 수 있도록 포괄적인 보고를 제공합니다.
@@ -59,7 +63,7 @@ ht-degree: 0%
 
 거래 보고서 보기는 결제 서비스의 거래 보기에서 사용할 수 있습니다. 여기에는 스토어의 거래에 대해 사용 가능한 모든 정보가 포함됩니다.
 
-_관리자_ 사이드바에서 **[!UICONTROL Sales]** > **[!UICONTROL [!DNL Payment Services]]** > _[!UICONTROL Transactions]_>**[!UICONTROL View Report]**(으)로 이동하여 자세한 테이블 형식 트랜잭션 보고서 보기를 확인합니다.**[!UICONTROL Home]**&#x200B;에서 [!DNL Adobe Commerce as a Cloud Service] 및 [!DNL Adobe Commerce Optimizer]의&#x200B;**[!UICONTROL Transactions]**&#x200B;에서&#x200B;**[!UICONTROL View Report]**&#x200B;을(를) 선택할 수도 있습니다.
+_관리자_ 사이드바에서 **[!UICONTROL Sales]** > **[!UICONTROL [!DNL Payment Services]]** > _[!UICONTROL Transactions]_>**[!UICONTROL View Report]**(으)로 이동하여 자세한 테이블 형식 트랜잭션 보고서 보기를 확인합니다.**[!UICONTROL Home]**에서 [!DNL Adobe Commerce as a Cloud Service] 및 [!DNL Adobe Commerce Optimizer]의&#x200B;**[!UICONTROL Transactions]**에서&#x200B;**[!UICONTROL View Report]**을(를) 선택할 수도 있습니다.
 
 >[!BEGINTABS]
 
@@ -97,12 +101,12 @@ _관리자_ 사이드바에서 **[!UICONTROL Sales]** > **[!UICONTROL [!DNL Paym
 
 ![데이터 원본 선택](assets/datasource.png){width="300" zoomable="yes"}
 
-_[!UICONTROL Live]_&#x200B;이(가) 선택한 데이터 소스인 경우 프로덕션 모드에서 [!DNL Payment Services]을(를) 사용하는 스토어에 대한 보고서 정보를 볼 수 있습니다._[!UICONTROL Sandbox]_&#x200B;이(가) 선택한 데이터 소스인 경우 샌드박스 모드에 대한 보고서 정보를 볼 수 있습니다.
+_[!UICONTROL Live]_이(가) 선택한 데이터 소스인 경우 프로덕션 모드에서 [!DNL Payment Services]을(를) 사용하는 스토어에 대한 보고서 정보를 볼 수 있습니다._[!UICONTROL Sandbox]_&#x200B;이(가) 선택한 데이터 소스인 경우 샌드박스 모드에 대한 보고서 정보를 볼 수 있습니다.
 
 데이터 소스 선택은 다음과 같이 작동합니다.
 
-* 프로덕션 모드에서 [!DNL Payment Services]을(를) 사용하는 저장소가 없는 경우 데이터 원본 선택 기본값은 _[!UICONTROL Sandbox]_&#x200B;입니다.
-* 프로덕션 모드에서 [!DNL Payment Services]을(를) 사용하는 저장소(하나 또는 여러 개)가 있는 경우 데이터 원본 선택 기본값은 _[!UICONTROL Live]_&#x200B;입니다.
+* 프로덕션 모드에서 [!DNL Payment Services]을(를) 사용하는 저장소가 없는 경우 데이터 원본 선택 기본값은 _[!UICONTROL Sandbox]_입니다.
+* 프로덕션 모드에서 [!DNL Payment Services]을(를) 사용하는 저장소(하나 또는 여러 개)가 있는 경우 데이터 원본 선택 기본값은 _[!UICONTROL Live]_입니다.
 * 보고서 내보내기는 항상 데이터 소스 선택을 따릅니다.
 
 [!UICONTROL Transactions] 보고서의 데이터 원본을 선택하려면 다음을 수행하십시오.
@@ -127,14 +131,14 @@ _[!UICONTROL Live]_&#x200B;이(가) 선택한 데이터 소스인 경우 프로�
 
 1. _관리자_ 사이드바에서 **[!UICONTROL Sales]** > **[!UICONTROL [!DNL Payment Services]]** > _[!UICONTROL Transactions]_>**[!UICONTROL View Report]**(으)로 이동합니다.
 1. **[!UICONTROL Filter]** 선택기를 클릭합니다.
-1. 선택한 주문 트랜잭션에 대한 보고서 결과를 보려면 _[!UICONTROL Transaction Result]_&#x200B;옵션을 전환하십시오.
-1. 거래에 사용된 결제 유형에 대한 보고서 결과를 보려면 _[!UICONTROL Payment Method]_&#x200B;옵션을 전환하십시오.
-1. 사용 가능한 경우 사용된 결제 유형에 대한 추가 정보를 보려면 _[!UICONTROL Payment Detail]_&#x200B;옵션을 전환하십시오.
+1. 선택한 주문 트랜잭션에 대한 보고서 결과를 보려면 _[!UICONTROL Transaction Result]_옵션을 전환하십시오.
+1. 거래에 사용된 결제 유형에 대한 보고서 결과를 보려면 _[!UICONTROL Payment Method]_옵션을 전환하십시오.
+1. 사용 가능한 경우 사용된 결제 유형에 대한 추가 정보를 보려면 _[!UICONTROL Payment Detail]_옵션을 전환하십시오.
 1. 해당 주문 금액 범위 내에서 보고서 결과를 보려면 _최소 주문 금액_ 또는 _최대 주문 금액_&#x200B;을 입력하십시오.
-1. 특정 트랜잭션을 검색하려면 _[!UICONTROL Order ID]_&#x200B;을(를) 입력하십시오.
-1. 특정 신용 카드 또는 직불 카드를 검색하려면 _[!UICONTROL Card Last Four]_&#x200B;을(를) 도입하십시오.
-1. 특정 고객의 모든 트랜잭션을 표시하려면 _[!UICONTROL Customer ID]_&#x200B;을(를) 입력하십시오.
-1. 해당 전자 메일에 대한 트랜잭션을 필터링하려면 _[!UICONTROL Customer Email]_&#x200B;을(를) 입력하십시오.
+1. 특정 트랜잭션을 검색하려면 _[!UICONTROL Order ID]_을(를) 입력하십시오.
+1. 특정 신용 카드 또는 직불 카드를 검색하려면 _[!UICONTROL Card Last Four]_을(를) 도입하십시오.
+1. 특정 고객의 모든 트랜잭션을 표시하려면 _[!UICONTROL Customer ID]_을(를) 입력하십시오.
+1. 해당 전자 메일에 대한 트랜잭션을 필터링하려면 _[!UICONTROL Customer Email]_을(를) 입력하십시오.
 1. 필터를 숨기려면 **[!UICONTROL Hide filters]**&#x200B;을(를) 클릭합니다.
 
 ### 열 표시 및 숨기기
@@ -149,7 +153,7 @@ _[!UICONTROL Live]_&#x200B;이(가) 선택한 데이터 소스인 경우 프로�
 
 ### 보고서 데이터 업데이트
 
-트랜잭션 보고서 보기에는 보고서 정보가 마지막으로 업데이트된 시간을 보여 주는 _[!UICONTROL Last updated]_&#x200B;타임스탬프가 표시됩니다. 기본적으로 거래 보고서 데이터는 3시간마다 자동으로 새로 고쳐집니다.
+트랜잭션 보고서 보기에는 보고서 정보가 마지막으로 업데이트된 시간을 보여 주는 _[!UICONTROL Last updated]_타임스탬프가 표시됩니다. 기본적으로 거래 보고서 데이터는 3시간마다 자동으로 새로 고쳐집니다.
 
 보고서 데이터를 수동으로 새로 고쳐 최신 보고서 정보를 볼 수도 있습니다.
 
@@ -174,17 +178,17 @@ _[!UICONTROL Live]_&#x200B;이(가) 선택한 데이터 소스인 경우 프로�
 
 | 열 | 설명 |
 | ------------ | -------------------- |
-| [!UICONTROL Order ID] | Commerce 주문 ID(성공적인 트랜잭션에 대한 값만 포함하며 거부된 트랜잭션에 대해서는 비어 있음)<br> <br>관련 [주문 정보](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/order-management/orders/orders){target="_blank"}를 보려면 ID를 클릭하십시오. |
+| [!UICONTROL Order ID] | Commerce 주문 ID(성공적인 트랜잭션에 대한 값만 포함하며 거부된 트랜잭션에 대해서는 비어 있음)<br> <br>관련 [주문 정보](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/orders){target="_blank"}를 보려면 ID를 클릭하십시오. |
 | [!UICONTROL PayPal Transaction ID] | 결제 제공자가 제공한 거래 ID. 성공적인 거래에 대한 값만 포함되고 거부된 거래에 대한 대시가 포함됩니다. 이 ID를 클릭하여 PayPal 거래 세부 사항 페이지에 액세스할 수 있습니다. |
-| [!UICONTROL Customer ID] | 주문의 Commerce 고객 ID<br> <br>자세한 내용은 [고객 정보](https://experienceleague.adobe.com/ko/docs/commerce-admin/customers/customer-accounts/account-create){target="_blank"} 항목을 참조하십시오. |
+| [!UICONTROL Customer ID] | 주문의 Commerce 고객 ID<br> <br>자세한 내용은 [고객 정보](https://experienceleague.adobe.com/en/docs/commerce-admin/customers/customer-accounts/account-create){target="_blank"} 항목을 참조하십시오. |
 | [!UICONTROL Transaction Date] | 트랜잭션 날짜 타임스탬프 |
-| [!UICONTROL Payment Method] | 브랜드 및 카드 유형에 대한 정보로 거래에 사용되는 결제 유형. 자세한 내용은 [카드 유형](https://developer.paypal.com/docs/api/orders/v2/#definition-card_type)을 참조하십시오. 결제 서비스 버전 1.6.0 이상에서 사용할 수 있습니다 |
+| [!UICONTROL Payment Method] | 브랜드 및 카드 유형에 대한 정보로 거래에 사용되는 결제 유형. 자세한 내용은 [카드 유형](https://developer.paypal.com/api/orders/v2/definitions/card_type)을 참조하십시오. 결제 서비스 버전 1.6.0 이상에서 사용할 수 있습니다 |
 | [!UICONTROL Payment Detail] | 거래에 사용된 결제 유형에 대한 추가 정보를 제공합니다(사용 가능한 경우). |
 | [!UICONTROL Card Last Four] | 거래에 사용된 신용 카드 또는 직불 카드의 마지막 4자리 |
 | [!UICONTROL Result] | 거래 결과—*[!UICONTROL OK]*(거래 성공), *[!UICONTROL Rejected by Payment Provider]*(PayPal에서 거부), *[!UICONTROL Rejected by Bank]*(카드를 발급한 은행에서 거부) |
-| [!UICONTROL Response Code] | 결제 공급자 또는 은행에서 거부 이유를 제공하는 오류 코드. [`Rejected by Bank` 상태](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response) 및 [`Rejected by Payment Provider` 상태](https://developer.paypal.com/api/rest/reference/orders/v2/errors/)에 대해 가능한 응답 코드 목록 및 설명을 참조하십시오. |
-| [!UICONTROL AVS Code] | 주소 확인 서비스 코드, 결제 요청에 대한 프로세서 응답 정보. 자세한 내용은 [가능한 코드 및 설명 목록](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response)을 참조하세요. |
-| [!UICONTROL CVV Code] | 신용 카드 및 직불 카드의 카드 인증 값 코드입니다. 자세한 내용은 [가능한 코드 및 설명 목록](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response)을 참조하세요. |
+| [!UICONTROL Response Code] | 결제 공급자 또는 은행에서 거부 이유를 제공하는 오류 코드. [`Rejected by Bank` 상태](https://developer.paypal.com/api/orders/v2/definitions/processor_response) 및 [`Rejected by Payment Provider` 상태](https://developer.paypal.com/api/orders/v2/error-messages)에 대해 가능한 응답 코드 목록 및 설명을 참조하십시오. |
+| [!UICONTROL AVS Code] | 주소 확인 서비스 코드, 결제 요청에 대한 프로세서 응답 정보. 자세한 내용은 [가능한 코드 및 설명 목록](https://developer.paypal.com/api/orders/v2/definitions/processor_response)을 참조하세요. |
+| [!UICONTROL CVV Code] | 신용 카드 및 직불 카드의 카드 인증 값 코드입니다. 자세한 내용은 [가능한 코드 및 설명 목록](https://developer.paypal.com/api/orders/v2/definitions/processor_response)을 참조하세요. |
 | [!UICONTROL Amount] | 거래 주문 금액 |
 | [!UICONTROL Currency] | 거래에서 주문에 사용된 통화 |
 | [!UICONTROL Type] | [거래에 대한 결제 작업](../payment-services/production.md#set-payment-services-as-payment-method)—`Authorize` 또는 `Authorize and Capture` |
