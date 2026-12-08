@@ -1,6 +1,6 @@
 ---
-title: '[!DNL Live Search] 시작'
-description: Adobe Commerce에서 [!DNL Live Search]에 대한 시스템 요구 사항 및 설치 단계를 알아봅니다.
+title: '[!DNL Live Search] 설치 또는 업데이트'
+description: Adobe Commerce에서 [!DNL Live Search]을(를) 설치하거나 업데이트하는 시스템 요구 사항과 단계를 알아봅니다.
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 exl-id: 45b985f1-9afb-4a07-93e8-f2fe231c5400
@@ -41,16 +41,16 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 last-update: 2026-09-16
-source-git-commit: f6d90c3e1f57fbae87c87645c6914c19c4b731b7
+source-git-commit: 70a28237d3c5b35e70f47002b7c1f3066f9c125d
 workflow-type: tm+mt
-source-wordcount: '2978'
+source-wordcount: '2987'
 ht-degree: 0%
 ---
-# [!DNL Live Search]&#x200B;(으)로 성공을 위한 설정
+# [!DNL Live Search] 설치 또는 업데이트
 
 Adobe Commerce [!DNL Live Search] 및 [[!DNL Catalog Service]](../catalog-service/guide-overview.md)이(가) 함께 작동하여 성능이 뛰어나고 관련성이 있으며 직관적인 검색 솔루션을 제공합니다. 이 솔루션을 사용하면 고객이 필요한 것을 신속하게 찾을 수 있습니다. 특히 [!DNL Catalog Service]은(는) 사용할 [!DNL Live Search]과(와) 같은 SaaS 서비스를 위한 카탈로그 데이터를 표시합니다.
 
-이 문서에서는 [!DNL Catalog Service]을(를) 사용하여 [!DNL Live Search]을(를) 구현하기 위한 단계별 지침을 제공합니다.
+이 문서에서는 [!DNL Catalog Service]을(를) 사용하여 [!DNL Live Search]을(를) 구현하기 위한 단계별 지침을 제공합니다. 기존 설치를 업데이트하려면 [실시간 검색 업데이트](#updating-live-search)를 참조하십시오.
 
 ## 대상자
 
@@ -348,7 +348,7 @@ bin/magento saas:resync --feed categoryPermissions
 - [PLP 위젯 저장소](https://github.com/adobe/storefront-product-listing-page)
 - [검색창 저장소](https://github.com/adobe/storefront-search-as-you-type)
 
-## [!DNL Live Search] 업데이트 중
+## [!DNL Live Search] 업데이트 중 {#updating-live-search}
 
 [!DNL Live Search]을(를) 업데이트하기 전에 작성기를 사용하여 설치된 [!DNL Live Search]의 버전을 확인하세요.
 
