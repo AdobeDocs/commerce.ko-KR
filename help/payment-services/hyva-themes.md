@@ -54,7 +54,7 @@ ht-degree: 1%
 
 Commerce 프로젝트 루트에서 다음 명령을 실행합니다.
 
-클라우드 인프라의 [!DNL Adobe Commerce]에 대해 이러한 변경 내용을 프로젝트의 빌드 및 배포 워크플로우에 통합합니다. 클라우드 및 온-프레미스 설치 규칙용 [확장 설치 [!DNL Payment Services] 2}를 참조하세요.](install.md)
+클라우드 인프라의 [!DNL Adobe Commerce]에 대해 이러한 변경 내용을 프로젝트의 빌드 및 배포 워크플로우에 통합합니다. 클라우드 및 온-프레미스 설치 규칙용 [확장 설치 [!DNL Payment Services] 2&rbrace;를 참조하세요.](install.md)
 
 1. 패키지를 설치합니다.
 
