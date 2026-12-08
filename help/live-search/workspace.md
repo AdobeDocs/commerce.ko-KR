@@ -1,6 +1,6 @@
 ---
 title: 라이브 검색 설정
-description: ' [!DNL Live Search] 작업 영역은 검색 성능을 구성, 관리 및 모니터링하는 데 사용됩니다.'
+description: '[!DNL Live Search] 작업 영역은 검색 성능을 구성, 관리 및 모니터링하는 데 사용됩니다.'
 exl-id: 07c32b26-3fa4-4fae-afba-8a10866857c3
 TQID: https://experienceleague.adobe.com/RQ6BKo7AknERkwrXylYHNAuD-FDxLvG74nU1YvuVgwE
 product_v2:
@@ -19,13 +19,11 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 127067a1ef47c7d9e51c5792e03b568dd818fe8e
+source-git-commit: 95022b175b70240714e2fee79f08c149907beabf
 workflow-type: tm+mt
-source-wordcount: 2360
+source-wordcount: '2389'
 ht-degree: 0%
-
 ---
-
 # 라이브 검색 설정
 
 작업 영역에서는 [!DNL Live Search]의 성능을 구성, 관리 및 모니터링합니다. 맨 위에 있는 메뉴를 통해 각 기능 영역의 도구에 액세스할 수 있습니다. 사용 가능한 기능은 현재 메뉴 선택을 반영합니다.
@@ -39,6 +37,8 @@ ht-degree: 0%
 1. Luma - 기본적으로 데이터 수집을 사용할 수 있습니다.
 1. Headless - 데이터 수집은 상점 구현에 따라 수동으로 구성해야 합니다.
 
+연결된 개발자 리소스에 대한 소개는 Adobe Developer 설명서의 [Adobe Commerce Storefront 이벤트 안내서](./developer-documentation.md)를 참조하십시오. 이 안내서에서는 상점 이벤트, 이벤트 컬렉션 및 구성에 대해 설명합니다.
+
 Headless 상점 앞에 추가해야 하는 필수 이벤트에 대한 자세한 내용은 다음 설명서를 참조하십시오.
 
 - Live Search 대시보드에 대한 [필수 이벤트](https://developer.adobe.com/commerce/services/shared-services/storefront-events/#live-search).
@@ -47,11 +47,11 @@ Headless 상점 앞에 추가해야 하는 필수 이벤트에 대한 자세한 
 
 ### 의료 서비스 고객
 
-의료 서비스 고객이고 [데이터 연결](../data-connection/overview.md) 확장의 일부인 [데이터 서비스 HIPAA 확장](../data-connection/hipaa-readiness.md#installation)을 설치한 경우 [!DNL Live Search]은(는) 더 이상 상점 이벤트 데이터를 캡처하지 않습니다. 이는 storefront 이벤트 데이터가 클라이언트측에서 생성되기 때문입니다. 상점 이벤트 데이터를 계속 캡처하고 보내려면 [!DNL Live Search]에 대한 이벤트 컬렉션을 다시 사용하도록 설정하십시오. 자세한 내용은 [일반 구성](https://experienceleague.adobe.com/ko/docs/commerce-admin/config/general/general#data-services)을 참조하세요.
+의료 서비스 고객이고 [데이터 연결](../data-connection/overview.md) 확장의 일부인 [데이터 서비스 HIPAA 확장](../data-connection/hipaa-readiness.md#installation)을 설치한 경우 [!DNL Live Search]은(는) 더 이상 상점 이벤트 데이터를 캡처하지 않습니다. 이는 storefront 이벤트 데이터가 클라이언트측에서 생성되기 때문입니다. 상점 이벤트 데이터를 계속 캡처하고 보내려면 [!DNL Live Search]에 대한 이벤트 컬렉션을 다시 사용하도록 설정하십시오. 자세한 내용은 [일반 구성](https://experienceleague.adobe.com/en/docs/commerce-admin/config/general/general#data-services)을 참조하세요.
 
 ## 범위 설정
 
-처음에는 모든 [!DNL Live Search] 설정의 [범위](https://experienceleague.adobe.com/ko/docs/commerce-admin/start/setup/websites-stores-views#scope-settings)이(가) `Default Store View`(으)로 설정되어 있습니다. [!DNL Commerce] 설치에 여러 저장소 보기가 포함된 경우 Facet 설정이 적용되는 [저장소 보기](https://experienceleague.adobe.com/ko/docs/commerce-admin/start/setup/websites-stores-views)&#x200B;(으)로 **범위**&#x200B;를 설정합니다.
+처음에는 모든 [!DNL Live Search] 설정의 [범위](https://experienceleague.adobe.com/en/docs/commerce-admin/start/setup/websites-stores-views#scope-settings)이(가) `Default Store View`(으)로 설정되어 있습니다. [!DNL Commerce] 설치에 여러 저장소 보기가 포함된 경우 Facet 설정이 적용되는 [저장소 보기](https://experienceleague.adobe.com/en/docs/commerce-admin/start/setup/websites-stores-views)&#x200B;(으)로 **범위**&#x200B;를 설정합니다.
 
 ## 메뉴 옵션
 
@@ -67,7 +67,7 @@ Headless 상점 앞에 추가해야 하는 필수 이벤트에 대한 자세한 
 
 ## 속성을 검색 가능한 것으로 설정
 
-고도로 타깃팅된 결과를 만들려면 [검색 가능](https://experienceleague.adobe.com/ko/docs/commerce-admin/catalog/product-attributes/product-attributes)&#x200B;(`searchable=true`) 제품 특성 집합을 검토하십시오. 관련성을 보장하려면 명확하고 간결한 의미가 있는 콘텐츠가 포함된 경우에만 속성을 검색할 수 있도록 하십시오. 기본적으로 검색을 사용할 수 있지만 검색 결과의 정밀도를 낮출 수 있는 `description`과(와) 같이 정확도가 낮고 긴 텍스트가 포함된 특성은 사용하지 마십시오. 예를 들어, &quot;반바지&quot;를 검색하는 사람이 &quot;반팔&quot;이라는 용어가 포함된 설명이 있는 셔츠가 있을 경우 해당 셔츠가 검색 결과에 나타납니다.
+고도로 타깃팅된 결과를 만들려면 [검색 가능](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/product-attributes/product-attributes)&#x200B;(`searchable=true`) 제품 특성 집합을 검토하십시오. 관련성을 보장하려면 명확하고 간결한 의미가 있는 콘텐츠가 포함된 경우에만 속성을 검색할 수 있도록 하십시오. 기본적으로 검색을 사용할 수 있지만 검색 결과의 정밀도를 낮출 수 있는 `description`과(와) 같이 정확도가 낮고 긴 텍스트가 포함된 특성은 사용하지 마십시오. 예를 들어, &quot;반바지&quot;를 검색하는 사람이 &quot;반팔&quot;이라는 용어가 포함된 설명이 있는 셔츠가 있을 경우 해당 셔츠가 검색 결과에 나타납니다.
 
 속성을 검색할 수 있도록 허용하려면 다음 단계를 완료하십시오.
 
@@ -75,7 +75,7 @@ Headless 상점 앞에 추가해야 하는 필수 이벤트에 대한 자세한 
 1. 검색할 특성을 선택하십시오(예: `color`).
 1. **Storefront 속성**&#x200B;을(를) 선택하고 **검색에 사용**&#x200B;을(를) `yes`(으)로 설정합니다.
 
-[!DNL Live Search]은(는) Adobe Commerce 내에 설정된 제품 특성의 [weight](https://experienceleague.adobe.com/ko/docs/commerce-admin/catalog/catalog/search/search-results#weighted-search)도 준수합니다. 가중치가 높은 속성이 검색 결과 내에서 더 높게 나타납니다.
+[!DNL Live Search]은(는) Adobe Commerce 내에 설정된 제품 특성의 [weight](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/catalog/search/search-results#weighted-search)도 준수합니다. 가중치가 높은 속성이 검색 결과 내에서 더 높게 나타납니다.
 
 다음 속성은 항상 검색할 수 있습니다.
 
@@ -134,9 +134,9 @@ Headless 상점 앞에 추가해야 하는 필수 이벤트에 대한 자세한 
 
 #### 구현
 
-1. 제품 특성을 검색할 수 있도록 하려면 관리자로 이동하여 [제품 특성을 설정](https://experienceleague.adobe.com/ko/docs/commerce-admin/catalog/product-attributes/product-attributes-add#step-5-describe-the-storefront-properties)하십시오.
+1. 제품 특성을 검색할 수 있도록 하려면 관리자로 이동하여 [제품 특성을 설정](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/product-attributes/product-attributes-add#step-5-describe-the-storefront-properties)하십시오.
 
-   검색 가능한 [특성](https://experienceleague.adobe.com/ko/docs/commerce-admin/catalog/product-attributes/attributes-input-types) 목록을 확인하세요.
+   검색 가능한 [특성](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/product-attributes/attributes-input-types) 목록을 확인하세요.
 
 1. **포함**(기본값) 또는 **다음으로 시작**&#x200B;과 같이 해당 특성에 대한 검색 기능을 지정하십시오. **포함**&#x200B;에 대해 최대 6개의 특성을 사용할 수 있도록 지정하고 **다음으로 시작**&#x200B;에 대해 최대 6개의 특성을 사용할 수 있도록 지정할 수 있습니다. 또한 **Contains** 인덱싱의 경우 문자열 길이는 50자 이하로 제한됩니다.
 
@@ -213,7 +213,7 @@ Headless 상점 앞에 추가해야 하는 필수 이벤트에 대한 자세한 
 
 ## 기본 속성 값
 
-다음 제품 특성에는 [!DNL Live Search]이(가) 사용하고 기본적으로 활성화하는 [storefront 속성](https://experienceleague.adobe.com/ko/docs/commerce-admin/catalog/product-attributes/product-attributes)이(가) 있습니다.
+다음 제품 특성에는 [!DNL Live Search]이(가) 사용하고 기본적으로 활성화하는 [storefront 속성](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/product-attributes/product-attributes)이(가) 있습니다.
 
 | 속성 | Storefront 속성 | 속성 |
 |---|---|---|
