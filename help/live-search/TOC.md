@@ -11,7 +11,7 @@ ht-degree: 7%
 ---
 # Commerce용 [!DNL Live Search] {#live-search}
 
-- [ [!DNL Live Search]이란?](overview.md)
+- [&#x200B; [!DNL Live Search]이란?](overview.md)
 - [Live Search 설치 또는 업데이트](install.md)
 - [라이브 검색 설정](workspace.md)
 - [경계 및 제한](boundaries-limits.md)
