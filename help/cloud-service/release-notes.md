@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 986d8fdf946b57e2dddef3d11cde569e7c57beb2
+source-git-commit: 51684cdeb0f1e9f82c3dc5eee935510ddcf169f1
 workflow-type: tm+mt
-source-wordcount: '10925'
+source-wordcount: '11751'
 ht-degree: 0%
 ---
 # 릴리스 정보
@@ -82,7 +82,104 @@ ht-degree: 0%
 
 자세한 내용은 Adobe 통합 환경의 [Commerce 관리자](https://experienceleague.adobe.com/ko/docs/commerce-admin/start/admin/admin-unified-experience)를 참조하세요.
 
-## 2026년 12월 - 릴리스 #1 {#latest}
+## 2026년 12월 - 릴리스 #2 {#latest}
+
+[!BADGE 샌드박스]{type=Caution tooltip="나열된 항목은 현재 샌드박스 환경에서만 사용할 수 있습니다. Adobe은 프로덕션 환경에서 릴리스를 사용하기 전에 예정된 변경 사항을 테스트할 시간을 제공하기 위해 먼저 샌드박스 환경에서 새 릴리스를 사용할 수 있도록 합니다."}
+
+<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+
+다음 항목은 2026년 12월 8일에 프로덕션 환경에 릴리스됩니다.
+
+>[!BEGINSHADEBOX]
+
+### 사용자 정의 이메일에 PDF 파일 첨부
+
+이제 [`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) REST 끝점이 선택적 `attachments` 배열을 수락하여 반환 레이블과 같은 파일을 이메일로 보낼 수 있습니다. <!-- ACCS-2224 -->
+
+1. [미리 지정된 업로드 끝점](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/s3-uploads)이(가) 있는 파일을 업로드합니다. `mediaResourceType`을(를) `CUSTOM_EMAIL_ATTACHMENT`(으)로 설정합니다.
+1. `attachments` 배열의 업로드에 의해 반환된 `key`을(를) 수신자에게 표시할 선택적 `filename`과(와) 함께 보냅니다.
+
+### 선택한 주문 항목 취소
+
+새 `POST /V1/orders/:orderId/cancel-items` REST 끝점이 나머지 주문에 영향을 주지 않고 선택한 주문 항목을 취소합니다.<!-- ACCS-2379, ACCS-2380 -->
+
+선택한 항목을 취소하면 결제가 무효화되거나 전체 주문 취소 웹후크가 트리거되지 않습니다.
+
+### 웹후크에서 저장되지 않은 장바구니 항목 식별
+
+이제 처리 중단된 합계 수집기 및 세금 징수 웹후크에서 [Adobe Commerce Webhooks 1.23.0](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes)에 추가된 장바구니 라인 키를 사용하므로 앱이 저장되기 전에 장바구니 항목에서 작업할 수 있습니다.
+
+* 합계 수집기 웹후크 페이로드(할인, 사용자 지정 수수료 및 항목 가격)에는 각 장바구니 항목의 `line_key` 및 `parent_line_key`이(가) 포함됩니다.
+* 세금 징수 웹후크 페이로드의 `oopQuote.items`에 있는 제품 줄에 일치하는 장바구니 항목의 `line_key`이(가) 포함되어 있습니다. <!-- CEXT-7102, ACCS-2275 -->
+* 항목 가격 및 할인 응답에서 해당 `line_key`(으)로 저장하지 않은 항목을 참조합니다. `price_updates` 항목에서 `item_id` 대신 `line_key`을(를) 사용하거나 `discount_item_id_array`에 줄 키를 나열하세요.
+* 이제 처리 전 합계 수집기 웹후크 페이로드의 장바구니 항목에 저장되지 않은 항목이 포함된 `is_virtual`이(가) 포함됩니다. <!-- ACCS-2383 -->
+
+### 고객의 주문 편집 체인 나열
+
+새 GraphQL `Customer.order_chains` 개체는 현재 스토어 보기에 대해 고객의 주문 편집 체인, 원래 주문 및 여기에서 편집된 모든 주문을 나열합니다. 가장 최근 활동이 있는 체인이 먼저 나열됩니다. <!-- ACCS-2226, ACCS-2248 -->
+
+이 기능을 활성화하려면 Adobe Commerce 고객 성공 관리자에게 문의하거나 지원 티켓을 만드십시오.
+
+### 배송 요금을 사용할 수 없음으로 표시
+
+이제 `plugin.magento.out_of_process_shipping_methods.api.shipping_rate_repository.get_rates` 웹후크 응답에 `error_message`이(가) 비율에 대해 포함될 수 있습니다. 상점 앞에는 통신사가 메시지와 `available: false`을(를) 포함하고 있습니다. 그 항공사의 다른 요금제는 계속 이용할 수 있다. 메시지 없이 비율을 숨기려면 `remove: true`을(를) 계속 사용합니다. <!-- ACCS-2359 -->
+
+### 온라인으로 처리 후 결제 환불
+
+이제 송장에서 대변 메모를 만들 때 처리 중지 결제 방법에 **[!UICONTROL Refund Online]** 단추가 표시됩니다. 결제 방법에 대해 표시하려면 결제 방법의 `custom_config`에 `{"key": "allow_online_refunds", "value": "true"}`을(를) 추가하십시오. <!-- ACCS-2200 -->
+
+새로운 동기 `plugin.magento.out_of_process_payment_methods.api.refund_request.execute` 웹후크는 Commerce에서 환불이 온라인인지 오프라인인지를 포함하여 대변 메모를 저장하기 전에 결제 앱으로 환불 세부 정보를 보냅니다. 앱에서 환불을 거부하거나 Commerce에서 내부 메모로 추가한 `comment`을(를) 반환할 수 있습니다. [처리되지 않은 결제 환불](https://developer.adobe.com/commerce/extensibility/webhooks/use-cases/oope-refunds)을 참조하세요.
+
+### 관리자 주문 생성을 위해 비교된 제품 검색
+
+새 관리 REST 끝점은 고객의 비교 제품을 반환하므로 [!DNL Admin UI SDK]&#x200B;(으)로 빌드된 사용자 지정 주문 만들기 페이지에서 해당 제품을 장바구니에 추가할 수 있습니다.
+
+* `GET /V1/customers/:customerId/compare-list/items`이(가) 고객의 비교 목록에 있는 제품을 반환합니다. <!-- ACCS-2331 -->
+
+* `GET /V1/customers/:customerId/recently-compared/items`은(는) 최근에 비교한 고객의 제품을 반환합니다. <!-- ACCS-2332 -->
+
+`createCompareList`, `addProductsToCompareList` 및 `assignCompareListToCustomer` GraphQL 돌연변이는 이제 로그인한 고객에 대해 최근에 비교한 제품을 기록하므로 이러한 제품은 관리자 만들기 순서에도 표시됩니다. <!-- ACCS-2333 -->
+
+이 기능을 사용하려면 [보고서를 사용](https://experienceleague.adobe.com/ko/docs/commerce-admin/config/general/reports)해야 합니다. [!UICONTROL Stores] > [!UICONTROL Configuration] > [!UICONTROL General] > [!UICONTROL Reports] > [!UICONTROL General Options]&#x200B;(으)로 이동하여 다음 설정을 확인하십시오.
+
+* **[!UICONTROL Enable Reports]**&#x200B;을(를) **[!UICONTROL Yes]**(으)로 설정
+* **[!UICONTROL Enable "Add Product To Compare List" Report]**&#x200B;을(를) **[!UICONTROL Yes]**(으)로 설정
+
+### 개별 쿠폰에 대한 만료 날짜 설정
+
+특정 쿠폰을 사용하는 장바구니 가격 규칙은 이제 각 쿠폰 코드에 대한 만료 날짜를 설정할 수 있습니다. <!-- CCSAAS-5883 -->
+
+쿠폰 만료 날짜를 사용하려면 장바구니 가격 규칙에서 **[!UICONTROL Use individual coupon expiration dates]**&#x200B;을(를) 켜세요. 이 옵션은 쿠폰 코드를 자동 생성하지 않는 [!UICONTROL Specific Coupon] 규칙에 사용할 수 있습니다.
+
+### 개선 사항 및 버그 수정
+
+이 릴리스에는 다음과 같은 개선 사항, 최적화 및 버그 수정이 포함되어 있습니다.
+
+* 이제 회사 주소 REST API가 `GET`개의 응답에서 `is_default`을(를) 반환하고 주소를 만들거나 업데이트할 때 이를 수락합니다. <!-- USF-4552 -->
+
+* 이제 `addProductsToRequisitionList` GraphQL 돌연변이로 인해 제품을 추가하기 전에 요청 목록이 고객에 속해 있는지 확인합니다. <!-- CCSAAS-5854 -->
+
+* B2B 회사 REST API가 성공적인 응답을 반환하는 동안 회사 이름과 거리 주소를 잘랐던 문제를 해결했습니다. 이제 회사 이름은 최대 255자를 지원합니다. <!-- CCSAAS-5581 -->
+
+* REST API를 통해 범주를 이동하면 성공했지만 범주를 올바른 위치에 배치하지 못하는 문제가 해결되었습니다. <!-- ACCS-2203 -->
+
+* 주소 유효성 검사 웹후크에서 반환된 오류를 포함한 주소 유효성 검사 오류가 일반 &quot;주소 저장 실패&quot; 메시지로 대체되는 문제를 해결했습니다. <!-- CEXT-7068 -->
+
+* `company.addresses.items.custom_attributes`이(가) GraphQL 응답에서 빈 배열을 반환하는 문제를 해결했습니다. <!-- USF-4541 -->
+
+* 새로 생성된 회사의 기본 사용자 역할에 회사 주소를 볼 수 있는 권한이 포함되지 않던 문제를 수정했습니다. <!-- USF-4556 -->
+
+* 관리자 사용자가 판매자의 지원 구매 세션을 종료한 후 고객이 로그인할 수 없는 문제를 해결했습니다. <!-- USF-4160 -->
+
+* 재고 및 가격 경고 이메일의 제품 링크가 잘못된 URL을 사용할 수 있는 문제를 해결했습니다. <!-- ACCS-2347 -->
+
+* [!DNL Commerce Admin]에서 웹후크를 편집하거나 삭제하지 못하는 문제가 해결되었습니다. <!-- CEXT-6965 -->
+
+{{accs-release}}
+
+>[!ENDSHADEBOX]
+
+## 2026년 12월 - 릴리스 #1
 
 <!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 

@@ -4,9 +4,9 @@ description: 쇼핑객이 AI 에이전트에서 [!DNL Adobe Commerce] 계정에 
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: 101782635db0c8b041b212ff5d6ad561b5a8e932
+source-git-commit: 0a91b6c66de4d395b5fcda90166e63c2570c9304
 workflow-type: tm+mt
-source-wordcount: '1527'
+source-wordcount: '1581'
 ht-degree: 3%
 ---
 
@@ -46,10 +46,12 @@ ht-degree: 3%
 | 리소스 | 에 대한 액세스 권한 부여 | 리소스 ID |
 | --- | --- | --- |
 | **[!UICONTROL Agentic Commerce]** > **[!UICONTROL OAuth 2.0 Clients]** | **[!UICONTROL OAuth 2.0 Clients]** 페이지 | `AdobeCommerce_Oauth2Server::clients` |
-| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** | **[!UICONTROL Shopper MCP]** 페이지와 **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL Shopper MCP]** | `AdobeCommerce_ShopperMcpEnablement::shopper_mcp` |
-| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Configuration]** | **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** | `AdobeCommerce_Oauth2Server::config` |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** | **[!UICONTROL Shopper MCP]** 페이지와 **[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL Shopper MCP]** | `AdobeCommerce_ShopperMcpEnablement::shopper_mcp` |
+| **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Configuration]** | **[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** | `AdobeCommerce_Oauth2Server::config` |
 
-구성 페이지를 열려면 역할에 **[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]**&#x200B;도 필요합니다. 역할을 변경한 후 해당 사용자가 로그아웃했다가 다시 로그인해야 합니다.
+**[!UICONTROL Agentic Commerce]** > **[!UICONTROL Shopper MCP]** 및 **[!UICONTROL Agentic Commerce]** > **[!UICONTROL Configuration]** 리소스는 Commerce 구성 페이지에 Shopper MCP 및 OAuth2 섹션을 표시하지만 페이지 자체에 대한 액세스 권한을 부여하지 않습니다. 구성 페이지(**[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]**)를 열려면 역할에도 같은 이름의 핵심 리소스가 필요합니다. 역할 리소스 트리에서 둘 다 선택하십시오.
+
+역할 변경 사항은 다음에 사용자가 로그인할 때 적용됩니다. 역할을 변경한 후 해당 역할이 있는 사용자에게 로그아웃했다가 다시 로그인하도록 요청하십시오.
 
 페이지는 관리 UI에 따라 다른 메뉴에 있습니다.
 
@@ -146,7 +148,7 @@ OAuth 2.0 클라이언트는 구매자에 대한 액세스를 요청하는 애�
 
 [!BADGE PaaS만]{type=Informative url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."}
 
-인증 서버의 발급자를 **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** > **[!UICONTROL Issuer]**&#x200B;에서 설정할 수 있습니다. 필드를 비워 두면 서버는 스토어 뷰의 보안 기본 URL을 사용합니다.
+**[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Adobe Services]** > **[!UICONTROL OAuth2]** > **[!UICONTROL Issuer]**&#x200B;에서 인증 서버의 발급자를 설정할 수 있습니다. 필드를 비워 두면 서버는 저장소 보기의 보안 기본 URL을 사용합니다.
 
 [!DNL Fastly]이(가) 동일한 도메인에서 [!DNL Edge Delivery Services] 상점 및 [!DNL Adobe Commerce]을(를) 모두 제공하는 경우 Fastly를 구성하여 다음 경로에 대한 요청을 [!DNL Adobe Commerce]&#x200B;(으)로 라우팅합니다.
 
