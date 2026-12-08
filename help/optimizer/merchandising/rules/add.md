@@ -24,8 +24,8 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-last-update: 2026-11-23
-source-git-commit: d437ba8855e08e8bb0303b98bfa329b3416b2ca8
+last-update: 2026-12-07
+source-git-commit: 64d209835314bca5eac7557580a6afc710fb3656
 workflow-type: tm+mt
 source-wordcount: '52'
 ht-degree: 0%
