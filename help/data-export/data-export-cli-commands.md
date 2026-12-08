@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: a473907b3ccb585c862f395021501b5215b7be8d
+source-git-commit: 69371fbfb89e5ac26d4d75275df4ec5fb511b828
 workflow-type: tm+mt
-source-wordcount: '754'
+source-wordcount: '833'
 ht-degree: 0%
 ---
 # Commerce CLI를 사용하여 피드 동기화
@@ -42,7 +42,7 @@ ht-degree: 0%
 Adobe에서는 `saas:resync` 명령을 정기적으로 사용하지 않는 것이 좋습니다. 명령 사용에 대한 일반적인 시나리오는 다음과 같습니다.
 
 - 초기 동기화
-- [SaaS 데이터 공간 ID를 변경한 후 데이터를 새 데이터 공간에 동기화](https://experienceleague.adobe.com/ko/docs/commerce-admin/config/services/saas)
+- [SaaS 데이터 공간 ID를 변경한 후 데이터를 새 데이터 공간에 동기화](https://experienceleague.adobe.com/en/docs/commerce-admin/config/services/saas)
 - 문제 해결
 
 `var/log/saas-export.log` 파일에서 동기화 작업을 모니터링합니다.
@@ -151,6 +151,12 @@ bin/magento saas:resync --feed products --cleanup-feed
 ## `--continue-resync`
 
 중단된 재동기화 작업을 다시 시작합니다. `products`, `productAttributes` 및 `productOverrides` 피드에서만 지원됩니다.
+
+명령에 검사점이 없습니다. 피드 테이블에 이미 있는 가장 높은 엔티티 ID 이후부터 계속되므로 제한된 경우에만 신뢰할 수 있습니다.
+
+>[!WARNING]
+>
+>이 옵션은 백그라운드에서 엔티티 업데이트가 발생하지 않는 경우(예: cron 작업에 의해)에 초기 재동기화를 위한 것입니다. 더 높은 ID를 가진 업데이트된 엔티티가 피드 테이블에 추가되고 이 명령은 해당 ID 아래에 있는 동기화되지 않은 모든 엔티티를 건너뜁니다. 다른 경우에는 전체 재동기화를 다시 실행합니다.
 
 **예:**
 
