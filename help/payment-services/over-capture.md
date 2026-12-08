@@ -4,7 +4,16 @@ description: 결제 서비스 확장에 대한 오버캡처 요구 사항 및 �
 role: Admin, User
 level: Intermediate
 feature: Payments, Paas
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '550'
 ht-degree: 0%

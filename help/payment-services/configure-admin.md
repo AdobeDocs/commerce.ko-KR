@@ -4,10 +4,16 @@ description: 설치 후 저장소 구성 시 관리자에서 [!DNL Payment Servi
 role: Admin, User
 level: Intermediate
 exl-id: e1a3269d-bdf9-4b0f-972f-e8a0ef469503
-feature: Payments, Checkout, Configuration, Paas, Saas
+feature: Payments, Checkout, Configuration
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -27,46 +33,66 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '3911'
+source-wordcount: '3885'
 ht-degree: 0%
 ---
 # [!DNL Payment Services] 구성
 
 관리자의 유용한 구성 옵션을 사용하여 필요에 맞게 [!DNL Payment Services]을(를) 사용자 지정할 수 있습니다.
 
-관리자의 [!DNL Adobe Commerce] 및 [!DNL Magento Open Source]에 대해 [!DNL Payment Services]을(를) 구성할 때 해당 구성은 _[!UICONTROL General Configuration]_&#x200B;의_[!UICONTROL Method]_ 필드에 설정된 환경에만 적용됩니다. 구성 필드에서 변경한 내용은 _[!UICONTROL Method]_&#x200B;선택 항목을 전환하는 것과 관련이 없습니다. 메서드를 전환하는 경우 선택 항목이 재설정되지 않습니다.
+관리자의 [!DNL Adobe Commerce] 및 [!DNL Magento Open Source]에 대해 [!DNL Payment Services]을(를) 구성할 때 해당 구성은 _[!UICONTROL General Configuration]_&#x200B;의_[!UICONTROL Method]_ 필드에 설정된 환경에 적용됩니다. 구성 필드에서 변경한 내용은 _[!UICONTROL Method]_&#x200B;선택 항목을 전환하는 것과 관련이 없습니다. 메서드를 전환하는 경우 선택 항목이 재설정되지 않습니다.
 
-**여러 웹 사이트**(및 스토어 조회수)에서 단일 Commerce 인스턴스를 실행하는 경우 일부 웹 사이트에 대해 **다른 PayPal 판매자 계정**&#x200B;이 필요할 수 있습니다. 인스턴스를 설정하고 **전역**(기본값) 범위에서 온보딩한 후 [!DNL Payment Services]을(를) 통해 관리자의 **웹 사이트 범위** PayPal 온보딩을 완료할 수 있습니다. 필수 구성 요소를 보려면 [웹 사이트의 다른 PayPal 계정 연결](connect-website-account.md)을 참조하고 웹 사이트 범위 PayPal 계정을 온보딩하는 단계를 완료하십시오.
+여러 웹 사이트(및 스토어 조회수)와 함께 단일 Commerce 인스턴스를 실행하는 경우 일부 웹 사이트에 대해 다른 PayPal 판매자 계정이 필요할 수 있습니다. [!DNL Payment Services]은(는) 인스턴스가 설정되고 전역(기본) 범위에서 온보딩된 후 관리자에서 웹 사이트 범위 PayPal 온보딩을 지원합니다. 필수 구성 요소를 보려면 [웹 사이트의 다른 PayPal 계정 연결](connect-website-account.md)을 참조하고 웹 사이트 범위 PayPal 계정을 온보딩하는 단계를 완료하십시오.
+
+Hyvä를 사용하는 스토어의 경우 [Hyvä 테마](hyva-themes.md#configure-payment-methods) 및 [Hyvä 체크아웃](hyva-checkout.md#configure-payment-methods) 구성 지침 및 제한 사항을 참조하십시오.
 
 ## 일반 구성
 
-스토어와 _[!UICONTROL Merchant Location]_&#x200B;에 대해 [!DNL Payment Services]을(를) 사용하도록 설정하고&#x200B;_[!UICONTROL General Configuration]_ 섹션에서 샌드박스 테스트 또는 실시간 결제를 사용하도록 설정할 수 있습니다.
+_[!UICONTROL General Configuration]_&#x200B;섹션에서 판매자 국가를 구성하고 결제 서비스를 사용하도록 설정한 다음 샌드박스 테스트 또는 프로덕션 결제를 선택합니다.
 
 1. _관리자_ 사이드바에서 **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**(으)로 이동합니다.
+
 1. 왼쪽 패널에서 **[!UICONTROL Sales]**&#x200B;을(를) 확장하고 **[!UICONTROL Payment Methods]**&#x200B;을(를) 선택합니다.
+
 1. _[!UICONTROL Merchant Location]_&#x200B;에서&#x200B;_[!UICONTROL Merchant Country]_ 필드를 설정합니다. _[!UICONTROL Merchant Country]_&#x200B;을(를) 지정하지 않으면 일반 구성의&#x200B;_[!UICONTROL Default Country]_&#x200B;이(가) 사용됩니다.
-1. _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;섹션을 확장하여&#x200B;_[!UICONTROL [!DNL Payment Services]]_ 섹션에 액세스합니다.
-1. _[!UICONTROL [!DNL Payment Services]]_&#x200B;섹션에서&#x200B;_[!UICONTROL General Configuration]_ 섹션을 확장합니다.
-1. **사용**&#x200B;의 경우 스토어에 대해 [!DNL Payment Services]을(를) 사용하려면 `Yes`(으)로 설정하십시오.
+
+1. _[!UICONTROL Payment Services]_&#x200B;섹션에 액세스하려면&#x200B;_[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_ 섹션을 확장합니다.
+
+1. _[!UICONTROL Payment Services]_&#x200B;섹션에서&#x200B;_[!UICONTROL General Configuration]_ 섹션을 확장합니다.
+
+1. 스토어에 대해 [!DNL Payment Services]을(를) 사용하려면 **사용**&#x200B;을(를) `Yes`(으)로 설정하십시오.
+
 1. **메서드**&#x200B;의 경우 스토어에 대해 [!DNL Payment Services]을(를) 테스트하는 경우 `Sandbox`(으)로 설정하고, 실시간 결제를 활성화할 준비가 된 경우 `Production`(으)로 설정하십시오.
-1. [Commerce 서비스 커넥터](../landing/saas.md){target=_blank}를 설정하고 [!DNL Payment Services] 대시보드를 처음 방문하면 **[!UICONTROL Payment Services Sandbox ID]** 및 **[!UICONTROL Payment Services Production ID]** 값이 자동으로 채워집니다. 이렇게 하여 샌드박스 및/또는 프로덕션 환경에 대한 온보딩을 완료합니다. 이 값은 SaaS ID를 [!DNL Payment Services]에 연결합니다.
+
+1. [!UICONTROL Payment Services Sandbox ID] 및 [!UICONTROL Payment Services Production ID] 필드에 값이 있는지 확인하십시오.
+
+   [Commerce 서비스 커넥터](../landing/saas.md){target=_blank}를 설정하고 [!DNL Payment Services] 대시보드를 처음 열면 [!DNL Payment Services]에서 이 필드를 자동으로 채웁니다. 이 ID는 Commerce 서비스 데이터 공간을 [!DNL Payment Services]에 연결합니다.
 
    >[!WARNING]
    >
    > Commerce 서비스 커넥터에서 데이터 공간 ID를 변경해야 하는 경우 [!DNL Payment Services] ID를 재설정해야 합니다. 샌드박스 ID를 재설정하려면 **결제 서비스 ID 재설정**&#x200B;을 클릭하세요. [!DNL Payment Services] 샌드박스 ID를 재설정하는 경우 다시 온보딩해야 합니다.
 
-1. [!DNL Payment Services] 대시보드를 처음 방문하면 PayPal에서 **[!UICONTROL PayPal Merchant ID]** 및 **[!UICONTROL PayPal Merchant Status]** 값을 자동으로 제공합니다.
-1. **소프트 설명자**(스토어/브랜드/카탈로그를 구분할 고객 거래 은행 거래 명세서에 표시되는 사용자 지정 값)의 경우 텍스트 필드에 사용자 지정 텍스트(최대 22자)를 추가하여 `Soft descriptor` 또는 기존 값을 바꿉니다.
-1. [!DNL Payment Services] 2.17.0 이상을 사용하는 적격 판매자의 경우 **[!UICONTROL Over Capture Enabled]**&#x200B;을(를) `Yes`(으)로 설정하여 [overcapture](over-capture.md)을(를) 사용하도록 설정하십시오. PayPal 오버캡처 계약이 필요하며 결제 방법의 **[!UICONTROL Payment Action]**&#x200B;을(를) `Authorize`(으)로 설정해야 합니다.
-1. 변경 내용을 저장하려면 **[!UICONTROL Save Config]**&#x200B;을(를) 클릭합니다.
-1. **[!UICONTROL System]** > **[!UICONTROL Cache Management]**(으)로 이동한 다음 **[!UICONTROL Flush Cache]**&#x200B;을(를) 클릭하여 모든 잘못된 캐시를 새로 고칩니다.
+1. [!UICONTROL PayPal Merchant ID] 및 [!UICONTROL PayPal Merchant Status] 필드에 값이 있는지 확인하십시오.
+
+   [!DNL Payment Services] 대시보드를 처음 열면 PayPal에서 이 값을 자동으로 제공합니다.
+
+1. **[!UICONTROL Soft Descriptor]**&#x200B;에서 사용자 지정 텍스트(최대 22자)를 입력하여 `Soft descriptor` 또는 기존 값을 바꿉니다.
+
+   이 텍스트는 다른 상점, 브랜드 또는 카탈로그와 거래를 구분하는 데 도움이 되도록 고객 은행 거래 명세서에 나타납니다.
+
+1. [!DNL Payment Services] 2.17.0 이상을 사용하는 적격 판매자인 경우 **[!UICONTROL Over Capture Enabled]**&#x200B;을(를) `Yes`(으)로 설정하여 [overcapture](over-capture.md)을(를) 사용하도록 설정하십시오.
+
+   이 옵션을 사용하려면 PayPal 오버캡처 계약과 결제 방법에 대한 [!UICONTROL Payment Action] 값 `Authorize`이(가) 필요합니다.
+
+1. **[!UICONTROL Save Config]**&#x200B;을(를) 클릭합니다.
+1. 잘못된 모든 캐시를 새로 고치려면 **[!UICONTROL System]** > **[!UICONTROL Cache Management]**(으)로 이동하고 **[!UICONTROL Flush Cache]**&#x200B;을(를) 클릭합니다.
 
 ### 구성 옵션
 
 | 필드 | 범위 | 설명 |
-|---|---|---|
+| --- | --- | --- |
 | [!UICONTROL Enable] | 웹 사이트 | 웹 사이트에 대해 [!DNL Payment Services]을(를) 활성화하거나 비활성화합니다. 옵션: `[!UICONTROL Yes]` / `[!UICONTROL No]` |
 | [!UICONTROL Over Capture Enabled] | 웹 사이트 | PayPal 오버캡처 계약을 통해 적격 가맹점에 대해 [오버캡처](over-capture.md)를 사용하거나 사용하지 않도록 설정하십시오. [!DNL Payment Services] 2.17.0 이상 및 `Authorize`의 결제 작업이 필요합니다. 옵션: `[!UICONTROL Yes]` / `[!UICONTROL No]`. 기본값: `[!UICONTROL No]`. |
 | [!UICONTROL Method] | 스토어 뷰 | 스토어에 대한 메서드 또는 환경을 설정합니다. 옵션: [!UICONTROL Sandbox] / [!UICONTROL Production] |
@@ -92,15 +118,15 @@ ht-degree: 0%
 
 1. **[!UICONTROL Payment Services Sandbox ID]** 및 **[!UICONTROL Payment Services Production ID]**&#x200B;이(가) [일반 구성](#general-configuration)에서 채워집니다.
 
-1. **전역** PayPal 판매자 계정이 **연결**&#x200B;이고 해당 기본 범위에 대해 **PayPal 온보딩을 마쳤습니다**. [일반 구성](#general-configuration)에 설명된 대로 전역 범위에 대해 **[!UICONTROL PayPal Merchant ID]** 및 관련 필드가 채워집니다.
+1. 글로벌 PayPal 판매자 계정이 연결되어 있으며 해당 기본 범위에 대한 PayPal 온보딩을 완료했습니다([일반 구성](#general-configuration)에 설명된 대로 글로벌 범위에 대해 **[!UICONTROL PayPal Merchant ID]** 및 관련 필드가 채워짐).
 
-   전역 온보딩이 완료되지 않은 경우 구성 범위를 **[!UICONTROL Website]**(으)로 전환하고 **[!UICONTROL Payment Methods]**&#x200B;에서 **[!UICONTROL Payment Services]**&#x200B;을(를) 여십시오. **[!UICONTROL Connect different account]** 단추는 **disabled**&#x200B;입니다. 커넥터 설정 완료 및 **global** PayPal 온보딩을 먼저 완료하십시오.
+   전역 온보딩이 완료되지 않은 경우 [!UICONTROL Website] 범위의 [!UICONTROL Payment Methods] > [!UICONTROL Payment Services]에서 [!UICONTROL Connect different account] 단추가 비활성화됩니다. 다른 계정에 연결하기 전에 글로벌(기본값) 범위에서 Commerce 서비스 커넥터 설정 및 PayPal 온보딩을 완료합니다.
 
 ## [!UICONTROL Credit Card Fields]
 
 [!UICONTROL Credit Card Fields] 결제 옵션에서는 신용 카드 또는 직불 카드 결제 방법을 간단하고 안전하게 체크아웃할 수 있습니다.
 
-자세한 내용은 [결제 옵션](payments-options.md#paypal-payment-buttons)을 참조하세요.
+자세한 내용은 [결제 옵션](payments-options.md#credit-card-fields)을 참조하세요.
 
 1. _관리자_ 사이드바에서 **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**(으)로 이동합니다.
 1. 왼쪽 패널에서 **[!UICONTROL Sales]**&#x200B;을(를) 확장하고 **[!UICONTROL Payment Methods]**&#x200B;을(를) 선택합니다.
@@ -132,7 +158,7 @@ ht-degree: 0%
 
 ## [!UICONTROL Fastlane]
 
-[[!DNL Fastlane by PayPal]](https://www.paypal.com/us/cshelp/article/what-is-fastlane-by-paypal-help1096)은(는) 온라인에서 빠르고 간편하게 결제할 수 있는 방법입니다. **게스트 체크아웃**&#x200B;을 수행하는 동안 향후에 더욱 빠른 구매를 위해 카드와 배송 세부 정보를 안전하게 저장할 수 있습니다.
+[[!DNL Fastlane by PayPal]](https://www.paypal.com/us/cshelp/article/what-is-fastlane-by-paypal-help1096)을(를) 사용하면 고객이 체크아웃하는 동안 카드 및 배송 세부 정보를 저장하여 이후에 더 빠르게 구매할 수 있습니다.
 
 자세한 내용은 [결제 옵션](payments-options.md#fastlane-button)을 참조하세요.
 
@@ -212,18 +238,18 @@ ht-degree: 0%
 
 ## [!UICONTROL Apple Pay]
 
-[!DNL Apple Pay]을(를) 사용하면 가맹점은 가맹점 계정당 최대 99개의 도메인을 지원하여 안전하고 빠르고 원활한 체크아웃 경험을 제공할 수 있습니다. **Safari**(macOS 및 iOS)에서 [!DNL Apple Pay] 단추는 체크아웃(빠른 체크아웃) 시작 시 및 최종 체크아웃 페이지에서 고객의 장치에서 결제, 연락처 및 배송 정보를 자동으로 채웁니다. **Chrome, Firefox 또는 Microsoft Edge**&#x200B;에서 [!DNL Apple Pay]은(는) **빠른 체크아웃**&#x200B;과(와) **최종 체크아웃 단계** 동안 데스크톱에서 QR 코드와 **iPhone**(iOS 18 이상)을(를) 통해 구매자가 Apple 결제 시트에서 결제를 완료할 수 있습니다. 빠른 체크아웃을 원하는 위치에 **[!UICONTROL Show Apple Pay on product detail page]** 또는 다른 배치가 활성화되어 있는지 확인하십시오.
+[!DNL Apple Pay]을(를) 사용하면 가맹점은 가맹점 계정당 최대 99개의 도메인을 지원하여 안전하고 빠르고 원활한 체크아웃 경험을 제공할 수 있습니다. **Safari**(macOS 및 iOS)에서 [!DNL Apple Pay] 단추는 체크아웃(빠른 체크아웃) 시작 시 및 최종 체크아웃 페이지에서 고객의 장치에서 결제, 연락처 및 배송 정보를 자동으로 채웁니다. **Chrome, Firefox 또는 Microsoft Edge**&#x200B;에서 **빠른 체크아웃** 및 **최종 체크아웃 단계** 동안 [!DNL Apple Pay]을(를) 사용할 수 있습니다. 데스크톱에서 QR 코드와 **iPhone**(iOS 18 이상)을(를) 사용하면 쇼핑객이 Apple 결제 시트에서 결제를 완료할 수 있습니다. 빠른 체크아웃을 원하는 위치에 **[!UICONTROL Show Apple Pay on product detail page]** 또는 다른 배치가 활성화되어 있는지 확인하십시오.
 
 >[!IMPORTANT]
 >
-> Apple은 확인되지 않은 도메인의 결제를 거부합니다. 가맹점은 Apple 결제 버튼이 사용되는 모든 도메인을 확인해야 합니다. 국가 제한이 적용됩니다. 도메인 확인 요구 사항에 대한 자세한 내용은 [Apple 결제 설명서](https://developer.apple.com/documentation/apple_pay_on_the_web)를 참조하세요.
+> Apple은 확인되지 않은 도메인의 결제를 거부합니다. 가맹점은 Apple 결제 버튼이 사용되는 모든 도메인을 확인해야 합니다. 국가 제한이 적용됩니다. 도메인 확인 요구 사항에 대한 자세한 내용은 [Apple 결제 설명서](https://developer.apple.com/documentation/applepayontheweb/)를 참조하세요.
 
 자세한 내용은 [결제 옵션](payments-options.md#apple-pay-button)을 참조하세요.
 
 1. _관리자_ 사이드바에서 **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**(으)로 이동합니다.
 1. 왼쪽 패널에서 **[!UICONTROL Sales]**&#x200B;을(를) 확장하고 **[!UICONTROL Payment Methods]**&#x200B;을(를) 선택합니다.
 1. _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;섹션을 확장합니다.
-1. _[!UICONTROL [!DNL Payment Services]]_&#x200B;섹션에서&#x200B;_[!UICONTROL Apple Pay]_ 섹션을 확장합니다.
+1. _[!UICONTROL Payment Services]_&#x200B;섹션에서&#x200B;_[!UICONTROL Apple Pay]_ 섹션을 확장합니다.
 1. **[!UICONTROL Title]**&#x200B;의 경우 필요한 경우 체크아웃 중에 표시된 대로 결제 방법 이름을 변경하려면 텍스트를 입력하십시오.
 1. [결제 작업을 설정](production.md#set-payment-services-as-payment-method)하려면 **[!UICONTROL Authorize]** 또는 **[!UICONTROL Authorize and Capture]**&#x200B;을(를) 선택하십시오.
 1. 필요에 따라 다음 옵션에서 `Yes`을(를) 선택하여 Adobe Commerce에서 [!DNL Apple Pay] 옵션이 활성화된 위치를 지정하십시오.
@@ -259,7 +285,7 @@ ht-degree: 0%
 1. _관리자_ 사이드바에서 **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**(으)로 이동합니다.
 1. 왼쪽 패널에서 **[!UICONTROL Sales]**&#x200B;을(를) 확장하고 **[!UICONTROL Payment Methods]**&#x200B;을(를) 선택합니다.
 1. _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;섹션을 확장합니다.
-1. _[!UICONTROL [!DNL Payment Services]]_&#x200B;섹션에서&#x200B;_[!UICONTROL Google Pay]_ 섹션을 확장합니다.
+1. _[!UICONTROL Payment Services]_&#x200B;섹션에서&#x200B;_[!UICONTROL Google Pay]_ 섹션을 확장합니다.
 1. (선택 사항) **[!UICONTROL Title]** 필드에 새 이름을 입력하여 체크아웃 중에 표시되는 결제 방법의 이름을 변경합니다.
 1. **[!UICONTROL Authorize]** 또는 **[!UICONTROL Authorize and Capture]**&#x200B;을(를) 선택하여 [결제 작업을 설정](production.md#set-payment-services-as-payment-method)합니다.
 1. 필요에 따라 다음 옵션에서 `Yes`을(를) 선택하여 Adobe Commerce에서 [!DNL Google Pay] 옵션이 활성화된 위치를 지정하십시오.
@@ -306,7 +332,7 @@ ht-degree: 0%
 
 관리자 내에서 PayPal 결제 버튼 결제 옵션을 활성화하고 구성할 수 있습니다.
 
-[!DNL Payment Services] 2.17.0 이상에서 **[!UICONTROL Skip Review]**&#x200B;은(는) 쇼핑객이 PayPal 결제 양식을 떠난 후 PayPal Express 체크아웃에 판매자 리뷰 페이지가 포함되는지 여부를 제어합니다. 이 검토 페이지는 PayPal 결제 양식과 별개입니다. 자세한 내용은 [PayPal Express 검토 페이지](payments-options.md#paypal-express-review-page)를 참조하십시오.
+[!DNL Payment Services] 2.17.0 이상에서 **[!UICONTROL Skip Review]**&#x200B;은(는) 쇼핑객이 PayPal 결제 양식을 떠난 후 PayPal Express Checkout에 판매자 리뷰 페이지가 포함되는지 여부를 제어합니다. 이 검토 페이지는 PayPal 결제 양식과 별개입니다. 자세한 내용은 [PayPal Express 검토 페이지](payments-options.md#paypal-express-review-page)를 참조하십시오.
 
 1. _관리자_ 사이드바에서 **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**(으)로 이동합니다.
 1. 왼쪽 패널에서 **[!UICONTROL Sales]**&#x200B;을(를) 확장하고 **[!UICONTROL Payment Methods]**&#x200B;을(를) 선택합니다.
@@ -314,7 +340,7 @@ ht-degree: 0%
 1. _[!UICONTROL Payment Services]_&#x200B;섹션에서&#x200B;_[!UICONTROL PayPal payment buttons]_ 섹션을 확장합니다.
 1. 결제 방법 이름을 변경하려면 _[!UICONTROL Title]_&#x200B;필드를 편집합니다.
 1. [결제 작업을 설정](production.md#set-payment-services-as-payment-method)하려면 **[!UICONTROL Authorize]** 또는 **[!UICONTROL Authorize and Capture]**&#x200B;을(를) 선택하십시오.
-1. PayPal Express 체크아웃의 경우 구매자가 주문하기 전에 가맹점 리뷰 페이지를 표시하려면 **[!UICONTROL Skip Review]**&#x200B;을(를) `No`(으)로 설정하고, 건너뛰려면 `Yes`을(를) 설정합니다.
+1. PayPal Express Checkout의 경우 구매자가 주문하기 전에 가맹점 리뷰 페이지를 표시하려면 **[!UICONTROL Skip Review]**&#x200B;을(를) `No`(으)로 설정하고 건너뛰려면 `Yes`을(를) 설정합니다.
 1. 체크아웃 페이지에서 결제 방법의 우선 순위를 지정하려면 **[!UICONTROL Sort order]** 필드에 `Numeric Only` 값을 입력하십시오.
 1. [나중에 결제 메시지](payments-options.md#pay-later-button)를 활성화/비활성화하려면 **[!UICONTROL Display Pay Later Message]**&#x200B;에 대해 `Yes`/`No`을(를) 선택하십시오.
 
@@ -385,7 +411,7 @@ ht-degree: 0%
 
 ## 라인 항목
 
-라인 품목은 제품 세부 사항, 수량 및 가격을 포함한 자세한 주문 정보를 PayPal로 보냅니다. 이 기능은 기본적으로 활성화되어 있습니다. 자세한 내용은 [라인 항목](line-items.md)을 참조하세요.
+라인 품목은 제품 세부 사항, 수량 및 가격을 포함한 자세한 주문 정보를 PayPal로 보냅니다. 기본적으로 이 기능은 활성화되어 있습니다. 자세한 내용은 [라인 항목](line-items.md)을 참조하세요.
 
 ### 구성 옵션
 
@@ -400,7 +426,7 @@ ht-degree: 0%
 1. _관리자_ 사이드바에서 **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**(으)로 이동합니다.
 1. 왼쪽 패널에서 **[!UICONTROL Sales]**&#x200B;을(를) 확장하고 **[!UICONTROL Payment Methods]**&#x200B;을(를) 선택합니다.
 1. _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_&#x200B;섹션을 확장합니다.
-1. _[!UICONTROL [!DNL Payment Services]]_&#x200B;섹션에서&#x200B;_[!UICONTROL PayPal Smart Button Styling]_ 섹션을 확장합니다.
+1. _[!UICONTROL Payment Services]_&#x200B;섹션에서&#x200B;_[!UICONTROL PayPal Smart Button Styling]_ 섹션을 확장합니다.
 1. 레이아웃을 설정하려면 **[!UICONTROL Layout]**&#x200B;에 대해 `Vertical` 또는 `Horizontal`을(를) 선택하십시오
 1. 색상을 설정하려면 **[!UICONTROL Color]**&#x200B;에서 사용 가능한 색상 중에서 선택하십시오.
 1. 모양을 설정하려면 **[!UICONTROL Shape]**&#x200B;에 대해 `Rectangular` 또는 `Pill`을(를) 선택하십시오.
@@ -424,7 +450,7 @@ ht-degree: 0%
 
 ## 캐시 초기화
 
-Apple Pay, Venmo 또는 PayPal PayLater 단추를 전환하는 등 _설정_&#x200B;에서 구성을 변경하는 경우 저장소에 최신 구성이 표시되도록 캐시를 수동으로 플러시하십시오.
+_설정_&#x200B;에서 구성을 변경하는 경우 저장소에 최신 구성이 표시되도록 캐시를 수동으로 플러시하십시오.
 
 1. _관리자_ 사이드바에서 **[!UICONTROL System]** > **[!UICONTROL Cache Management]**(으)로 이동합니다.
 1. 잘못된 모든 캐시를 새로 고치려면 **[!UICONTROL Flush Cache]**&#x200B;을(를) 클릭합니다.
@@ -437,7 +463,7 @@ Apple Pay, Venmo 또는 PayPal PayLater 단추를 전환하는 등 _설정_&#x20
 
 관리자 사용자가 Commerce 관리에서 주문을 만들고 관리할 수 있도록 하려면 사용자 역할에 [!DNL Payment Services]별 리소스를 사용하도록 설정하십시오.
 
-역할을 관리하는 방법은 [사용자 역할](https://experienceleague.adobe.com/ko/docs/commerce-admin/systems/user-accounts/permissions-user-roles)을 참조하세요.
+역할을 관리하는 방법을 알아보려면 [사용자 역할](https://experienceleague.adobe.com/ko/docs/commerce-admin/systems/user-accounts/permissions-user-roles)을 참조하세요.
 
 역할에 리소스를 할당할 때 다음을 선택해야 합니다.
 
@@ -450,7 +476,7 @@ Apple Pay, Venmo 또는 PayPal PayLater 단추를 전환하는 등 _설정_&#x20
 
 ## 카드 보관
 
-고객이 향후 구매를 위해 사용할 신용 카드 정보를 내 계정에 저장(저장)할 수 있는 기능을 활성화할 수 있습니다.
+고객이 자신의 신용 카드 정보를 내 계정에 저장하여 향후 구매에 사용할 수 있도록 하는 기능을 활성화할 수 있습니다.
 
 또한 관리자의 카드 보관을 사용하여 기존 고객에 대한 후속 주문을 완료할 수 있습니다.
 
@@ -468,7 +494,7 @@ Apple Pay, Venmo 또는 PayPal PayLater 단추를 전환하는 등 _설정_&#x20
 
 ## 여러 PayPal 계정 사용
 
-[!UICONTROL Payment Services]에서 웹 사이트 수준의 **one** 판매자 계정 내에서 여러 PayPal 계정을 사용할 수 있습니다. 예를 들어, 여러 국가([다양한 통화](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/site-store/currency/currency) 사용)에서 스토어를 운영하거나 비즈니스의 일부에 Adobe Commerce을 사용하려고 하지만 _모두_&#x200B;는 사용하지 않으려는 경우, 판매자 계정을 설정하여 여러 PayPal 계정을 사용할 수 있습니다.
+[!UICONTROL Payment Services]에서 웹 사이트 수준의 **one** 판매자 계정 내에서 여러 PayPal 계정을 사용할 수 있습니다. 예를 들어 여러 국가에서 스토어를 운영하고 있거나(다른 [통화](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/site-store/currency/currency) 사용) 비즈니스의 일부에 Adobe Commerce을 사용하고 싶지만 _모두_&#x200B;가 아닌 경우, 판매자 계정을 설정하여 여러 PayPal 계정을 사용할 수 있습니다.
 
 웹 사이트, 스토어 및 스토어 보기의 계층 구조에 대한 자세한 내용은 [사이트, 스토어 및 보기 범위](https://experienceleague.adobe.com/ko/docs/commerce-admin/start/setup/websites-stores-views)를 참조하십시오.
 

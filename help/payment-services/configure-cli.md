@@ -9,6 +9,12 @@ badgePaas: label="PaaS만" type="Informative" url="https://experienceleague.adob
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -28,7 +34,7 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
 source-wordcount: '734'
 ht-degree: 0%
@@ -143,7 +149,7 @@ bin/magento cache:clean:payment_services_merchant_scopes
 
 >[!WARNING]
 >
-> PayPal을 사용한 레벨 2 및 레벨 3 처리와 통합은 미국 판매자만 사용할 수 있습니다. 자세한 내용은 PayPal 개발자 설명서에서 [결제 처리](https://developer.paypal.com/docs/checkout/advanced/processing/){target=_blank}를 참조하십시오.
+> PayPal을 사용한 레벨 2 및 레벨 3 처리와 통합은 미국 판매자만 사용할 수 있습니다. 자세한 내용은 PayPal 개발자 설명서에서 [결제 처리](https://developer.paypal.com/expanded/level2-level3-processing){target=_blank}를 참조하십시오.
 
 [!DNL Payment Services]에 대한 L2/L3 처리 데이터를 사용하거나 질문이 있는 경우 [!DNL Payment Services] 계정 관리자에게 문의하십시오.
 

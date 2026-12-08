@@ -8,6 +8,12 @@ badgePaas: label="PaaS만" type="Informative" url="https://experienceleague.adob
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -22,9 +28,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '611'
+source-wordcount: '640'
 ht-degree: 0%
 ---
 # [!DNL Payment Services] 설치
@@ -33,7 +39,7 @@ ht-degree: 0%
 
 >[!INFO]
 >
-> 자세한 내용은 [Adobe Commerce에 대해 구성 [!DNL Payment Services] 구성](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/admin/adobe-commerce-services/configure-adobe-payment-services) 비디오를 참조하십시오.
+> 자세한 내용은 [Adobe Commerce에 대해 구성 [!DNL Payment Services] 구성](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-payment-services) 비디오를 참조하십시오.
 
 [!DNL Adobe Commerce] 및 [!DNL Magento Open Source]에 대한 [!DNL Payment Services] 확장을 다운로드하고 설치하는 것은 [!DNL Payment Services]을(를) 사용하기 위한 필수 단계입니다.
 
@@ -118,6 +124,10 @@ ht-degree: 0%
 >[!NOTE]
 >
 > [!DNL Payment Services] 1.6.1은 PHP 버전 7.x와 호환됩니다. 그러나 최신 [!DNL Payment Services] 버전으로 업데이트하는 것이 좋습니다.
+
+## Hyvä 호환성 모듈
+
+스토어에서 Hyvä를 사용하는 경우 호환성 모듈 요구 사항 및 설치 지침은 [Hyvä 테마의 설치 [!DNL Payment Services] 설치](hyva-themes.md) 또는 [Hyvä 체크아웃의 설치 [!DNL Payment Services] 설치](hyva-checkout.md)를 참조하십시오.
 
 ## 확장 업그레이드
 

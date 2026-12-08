@@ -6,6 +6,12 @@ feature: Payments, Checkout, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -22,9 +28,9 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b3ce7cadce74310cef2b7253b965eccb4a17107d
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '806'
+source-wordcount: '801'
 ht-degree: 0%
 ---
 # 테스트 및 유효성 검사
@@ -36,23 +42,27 @@ ht-degree: 0%
 샌드박스 환경에서 [!DNL Payment Services]을(를) 테스트하는 것은 중요한 유효성 검사 단계입니다. 실제 은행과 판매자가 아니라 PayPal 샌드박스에만 연결된 시뮬레이션된 환경입니다.
 
 1. [신용 카드 필드](payments-options.md#credit-card-fields) 또는 [PayPal 결제 단추](payments-options.md#paypal-payment-buttons)를 사용하여 스토어에서 성공적으로 체크아웃하세요. 테스트를 위해 가짜 신용 카드를 사용하는 방법에 대한 자세한 내용은 [자격 증명 테스트](#testing-credentials)를 참조하십시오.
-1. 결제 액션이 [을(를) `Authorize and Capture`](production.md#set-payment-services-as-payment-method)(으)로 설정한 경우, [환불](refunds.md) 또는 [무효](voids.md)를 방금 완료된 주문을 캡처합니다. 결제 작업이 `Authorize and Capture` 대신 `Authorize`(으)로 설정된 경우 주문에 대해 [송장을 만들기](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice){target="_blank"}할 수도 있습니다.
+1. 완료된 주문을 캡처(결제 액션이 [을(를) `Authorize and Capture`](production.md#set-payment-services-as-payment-method)(으)로 설정), [환불](refunds.md) 또는 [무효](voids.md).
+
+결제 작업이 `Authorize and Capture` 대신 `Authorize`(으)로 설정된 경우 주문에 대해 [송장을 만들](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice){target="_blank"}수도 있습니다.
+
 1. 24~48시간 내에 [지급 보고서](payouts.md)에서 거래 및 기타 정보를 봅니다.
+
 1. [주문 결제 상태 보고서](order-payment-status.md)에서 주문 세부 사항을 확인하세요.
 
 ### 로컬 개발 환경에서 테스트
 
-로컬 개발 환경에서 PayPal, PayLater 및 Venmo 결제 방법을 테스트하려면 인터넷에서 환경에 액세스해야 합니다. 이러한 결제 방법은 PayPal이 Commerce 인스턴스와 통신하여 배송 옵션을 검색하고 합계를 계산해야 하는 [서버측 배송 콜백](https://developer.paypal.com/docs/multiparty/checkout/standard/customize/shipping-module/)을 사용합니다.
+로컬 개발 환경에서 PayPal, PayLater 및 Venmo 결제 방법을 테스트하려면 인터넷에서 환경에 액세스해야 합니다. 이러한 결제 방법은 PayPal이 Commerce 인스턴스와 통신하여 배송 옵션을 검색하고 합계를 계산해야 하는 [서버측 배송 콜백](https://developer.paypal.com/platforms/checkout/standard/customize/shipping-module)을 사용합니다.
 
 >[!INFO]
 >
->인터넷에 액세스할 수 있는 URL이 없으면 배송 콜백이 작동하지 않아 프로덕션과 다른 체크아웃 흐름이 발생합니다. 정확한 결과를 얻으려면 항상 액세스 가능한 URL로 테스트하십시오.
+>정확한 결과를 보장하려면 항상 액세스 가능한 URL로 테스트하십시오. 인터넷에 액세스할 수 있는 URL을 사용하지 않는 경우 shipping callback이 작동하지 않으므로 프로덕션과 다른 체크아웃 흐름이 발생합니다.
 
 로컬 환경을 노출하려면 다음을 수행하십시오.
 
 1. [ngrok](https://ngrok.com/)과(와) 같은 터널링 서비스를 사용하여 로컬 환경에 대해 공개적으로 액세스할 수 있는 URL을 만드십시오.
 
-1. Ngrok URL과 일치하도록 Commerce 기본 URL 구성 업데이트:
+1. 링크 URL을 일치시키려면 Commerce 기본 URL 구성을 업데이트합니다.
 
    ```bash
    bin/magento config:set web/unsecure/base_url https://your-ngrok-url.ngrok.io/
@@ -75,18 +85,18 @@ Apple Pay는 로컬 개발을 위해 추가 구성이 필요합니다. Apple Pay
 * **공개적으로 액세스할 수 있음**, Apple이 인터넷에서 도메인에 연결할 수 있어야 합니다.
 * **HTTPS 프로토콜**, Apple Pay는 보안 연결에서만 작동합니다.
 
-[ngrok](https://ngrok.com/)과(와) 같은 터널링 서비스를 사용하면 두 요구 사항을 모두 충족할 수 있습니다. 위에서 설명한 대로 ngrok를 설정한 후 **ngrok** URL을 사용하여 PayPal에 [샌드박스 도메인을 등록](https://developer.paypal.com/docs/checkout/apm/apple-pay/#link-registeryoursandboxdomains)합니다.
+[ngrok](https://ngrok.com/)과(와) 같은 터널링 서비스를 사용하면 두 요구 사항을 모두 충족할 수 있습니다. 위에서 설명한 대로 ngrok를 설정한 후 **ngrok** URL을 사용하여 PayPal에 [샌드박스 도메인을 등록](https://developer.paypal.com/v5/apple-pay/integrate#register-your-sandbox-domains)합니다.
 
 ### 자격 증명 테스트
 
 샌드박스를 테스트하고 확인할 때 기존 신용카드 계정에 실제 요금을 부과하지 않도록 가짜 신용카드 번호를 사용해야 합니다.
 
-PayPal의 신용 카드 생성기를 사용하여 테스트를 위해 [무작위 신용 카드 정보를 생성](https://www.paypal.com/us/smarthelp/article/where-can-i-find-test-credit-card-numbers-ts2157)하세요.
+PayPal의 신용 카드 생성기를 사용하여 테스트를 위해 [무작위 신용 카드 정보를 생성](https://developer.paypal.com/credit-card-number-generator)하세요.
 
 샌드박스 모드에서 Apple Pay를 테스트하려면 다음을 수행하십시오.
 
 * 가짜 신용 카드와 청구 정보를 사용하여 [Apple 샌드박스 테스터 계정](https://developer.apple.com/apple-pay/sandbox-testing/#create-a-sandbox-tester-account)을 만듭니다.
-* [샌드박스 도메인을 등록](https://developer.paypal.com/docs/checkout/apm/apple-pay/#link-registeryoursandboxdomains)합니다.
+* [샌드박스 도메인을 등록](https://developer.paypal.com/v5/apple-pay/integrate#register-your-sandbox-domains)합니다.
 
 >[!NOTE]
 >
@@ -94,17 +104,17 @@ PayPal의 신용 카드 생성기를 사용하여 테스트를 위해 [무작위
 
 ## 프로덕션에서 테스트
 
-쇼핑객에게 이 기능을 노출하기 전에 실제 신용 카드와 은행으로 프로덕션에서 [!DNL Payment Services]을(를) 테스트하는 것이 좋습니다. 샌드박스에서 [!DNL Payment Services]을(를) 테스트하는 것이 중요하지만 프로덕션에서 테스트하는 것은 [!DNL Payment Services]이(가) 예상대로 작동하는지 확인하기 위한 가장 어리석은 방법입니다.
+쇼핑객에게 이 기능을 노출하기 전에 실제 신용 카드 및 은행으로 프로덕션에서 [!DNL Payment Services]을(를) 테스트하는 것이 좋습니다. 샌드박스에서 [!DNL Payment Services]을(를) 테스트하는 것이 중요하지만 [!DNL Payment Services]이(가) 예상대로 작동하는지 확인하기 위해 프로덕션에서 테스트하는 것이 가장 안정적인 방법입니다.
 
-다음 두 가지 방법 중 하나로 프로덕션에서 [!DNL Payment Services]을(를) 테스트할 수 있습니다.
+다음 방법 중 하나를 사용하여 프로덕션에서 [!DNL Payment Services]을(를) 테스트할 수 있습니다.
 
-* 구매자가 주문을 하지 않을 때를 선택합니다.
+* 쇼핑객들이 주문을 하지 않는 시간을 선택하십시오.
 * 일시적으로 쇼핑객에게 액세스할 수 없지만 테스트를 위해 액세스할 수 있는 웹 스토어를 사용하십시오.
 
 실제 신용 카드 및 PayPal 계정으로 프로덕션 테스트를 완료하고 캡처 및 환불을 포함한 전체 결제 라이프사이클을 테스트합니다. 테스트 중에 전체 체크아웃 및 결제 흐름을 완료하면 라이브 구매자가 [!DNL Payment Services] 기능을 사용할 때 작동하는 방식을 가장 명확하게 파악할 수 있습니다.
 
-또한 생산 테스트에 사용하는 결제 방법에 대한 은행 거래 명세서에 표시되는 정보가 정확하고 예상되는지 확인해야 합니다(비즈니스 설명 포함).
+생산 테스트에 사용하는 결제 방법에 대한 은행 거래 명세서에 표시되는 정보가 정확하고 예상되는지 확인합니다(비즈니스 설명 포함).
 
 ### 프로덕션에서 Apple Pay 테스트
 
-프로덕션 모드에서 Apple 페이를 테스트하려면 [프로덕션 도메인을 등록](https://developer.paypal.com/docs/checkout/apm/apple-pay/#register-your-live-domain)해야 합니다.
+프로덕션 모드에서 Apple 페이를 테스트하려면 [프로덕션 도메인을 등록](https://developer.paypal.com/v5/apple-pay/integrate#register-your-live-domain-on-paypal)해야 합니다.

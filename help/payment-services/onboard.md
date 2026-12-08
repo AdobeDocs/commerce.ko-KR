@@ -8,6 +8,12 @@ feature: Payments, Checkout, Integration, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -25,14 +31,14 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '633'
+source-wordcount: '650'
 ht-degree: 0%
 ---
 # [!DNL Payment Services] 흐름 온보딩
 
-[!DNL Payment Services] 사용을 시작하려면 몇 가지 온보딩 단계를 완료해야 합니다. 정확한 지침을 위해 조직의 인스턴스 및 버전에 가장 적합한 아래 Adobe Commerce 옵션을 선택하십시오.
+[!DNL Payment Services] 사용을 시작하려면 몇 가지 온보딩 단계를 완료해야 합니다. 지침을 보려면, 조직의 인스턴스 및 버전에 가장 적합한 아래의 Adobe Commerce 옵션을 선택하십시오.
 
 이 흐름 다이어그램은 모든 버전에서 [!DNL Payment Services] 온보딩에 대한 일반 프로세스를 보여 줍니다.
 
@@ -40,7 +46,11 @@ ht-degree: 0%
 
 [!DNL Payment Services]을(를) 사용하여 온보딩할 특정 Adobe Commerce 버전에 대해서는 아래를 참조하십시오.
 
-## 내 인스턴스 및 버전 찾기 지원
+## Hyvä 구현
+
+스토어에서 Hyvä를 사용하는 경우 호환성 모듈을 설치하기 전에 [!DNL Payment Services] 설치, 온보딩 및 구성을 완료하십시오. 요구 사항 및 설치 지침은 [Hyvä 테마](hyva-themes.md) 및 [Hyvä 체크아웃](hyva-checkout.md)을 참조하십시오.
+
+## 인스턴스 및 버전 식별
 
 ### Adobe Commerce 또는 Magento Open Source | v2.4.7+
 
@@ -50,7 +60,7 @@ ht-degree: 0%
 
 >[!TAB 샌드박스]
 
-이 흐름 다이어그램은 v2.4.7보다 최신 Adobe Commerce 또는 Magento Open Source을 사용한 온보딩 샌드박스 프로세스를 보여 줍니다. 여기서 [!DNL Payment Services]은(는) Adobe Commerce을 사용하여 즉시 사용할 수 있습니다.
+이 흐름 다이어그램은 v2.4.7 이상의 Adobe Commerce 또는 Magento Open Source을 사용하는 온보딩 샌드박스 프로세스를 보여 줍니다. 여기서 [!DNL Payment Services]은(는) Adobe Commerce에 포함됩니다.
 
 ![온보딩 흐름](assets/flow-sandbox-configuration-onboarding-2.4.7.png){width="700" zoomable="yes"}
 
@@ -70,12 +80,12 @@ ht-degree: 0%
 
 **버전 v2.4.7에 대한 온보딩 단계+ 2부: 프로덕션**
 
-1. 샌드박스 모드에서 테스트 결제 처리를 시작하려면 [결제 방법으로  [!DNL Payment Services] 설정](production.md#set-payment-services-as-payment-method)합니다.
+1. 테스트 결제 처리를 시작하려면 샌드박스 모드에서 [결제 방법으로 설정 [!DNL Payment Services] 합니다](production.md#set-payment-services-as-payment-method).
 1. [결제 권한을 요청](production.md#request-payments-entitlement-from-adobe)하여 실시간 온보딩을 사용하도록 설정하십시오.
 1. [판매자 온보딩 완료](production.md#complete-merchant-onboarding)를 통해 Commerce 웹 사이트에 대한 실시간 결제를 사용할 수 있습니다.
-1. [판매자 ID를  [!DNL Payment Services] 받은 후](production.md#configure-pricing-tier)영업팀에 제출하여 올바른 가격 책정 계층을 구성하세요.
+1. [판매자 ID를 가져와서 [!DNL Payment Services] 판매자 ID를](production.md#configure-pricing-tier)판매처에 제공하여 올바른 가격 책정 계층을 구성하세요.
 1. [실시간 결제 처리를 시작하려면 [!DNL Payment Services] 실시간 모드에서 사용](production.md#enable-live-payments)하세요.
-1. [샌드박스](sandbox.md#test-in-sandbox-environment) 및 [프로덕션](production.md#test-in-production) 환경 모두에서 결제를 테스트합니다.
+1. [샌드박스](sandbox.md#test-in-sandbox-environment) 및 [프로덕션](production.md#test-in-production) 환경에서 결제를 테스트합니다.
 
 [![자세히 알아보기](assets/learn-more-button.svg)](production.md)
 
@@ -83,7 +93,7 @@ ht-degree: 0%
 
 ### Adobe Commerce 또는 Magento Open Source | v2.4.0-2.4.6 [!BADGE PaaS만 해당]{type=Informative tooltip="Adobe Commerce on Cloud 프로젝트에만 적용됩니다(Adobe 관리 PaaS 인프라)."}
 
-이 흐름 다이어그램은 Adobe Commerce 또는 Magento Open Source 버전 2.4.0에서 2.4.6으로 [!DNL Payment Services]을(를) 온보딩하는 일반 프로세스를 보여 줍니다. 온보딩을 시작하려면 [!DNL Payment Services]을(를) 다운로드하여 설치해야 합니다.
+이 흐름 다이어그램은 Adobe Commerce 또는 Magento Open Source 버전 2.4.0에서 2.4.6으로 [!DNL Payment Services]을(를) 온보딩하는 일반 프로세스를 보여 줍니다. 온보딩을 시작하려면 [!DNL Payment Services]을(를) 다운로드하여 설치하십시오.
 
 >[!BEGINTABS]
 
@@ -111,10 +121,10 @@ ht-degree: 0%
 
 **버전 v2.4.0-2.4.6의 온보딩 단계 2부: 프로덕션**
 
-1. 샌드박스 모드에서 테스트 결제 처리를 시작하려면 [결제 방법으로  [!DNL Payment Services] 설정](production.md#set-payment-services-as-payment-method)합니다.
+1. 테스트 결제 처리를 시작하려면 샌드박스 모드에서 [결제 방법으로 설정 [!DNL Payment Services] 합니다](production.md#set-payment-services-as-payment-method).
 1. [결제 권한을 요청](production.md#request-payments-entitlement-from-adobe)하여 실시간 온보딩을 사용하도록 설정하십시오.
 1. [판매자 온보딩 완료](production.md#complete-merchant-onboarding)를 통해 Commerce 웹 사이트에 대한 실시간 결제를 사용할 수 있습니다.
-1. [판매자 ID를  [!DNL Payment Services] 받은 후](production.md#configure-pricing-tier)영업팀에 제출하여 올바른 가격 책정 계층을 구성하세요.
+1. [판매자 ID를 가져와서 [!DNL Payment Services] 판매자 ID를](production.md#configure-pricing-tier)판매처에 제공하여 올바른 가격 책정 계층을 구성하세요.
 1. [실시간 결제 처리를 시작하려면 [!DNL Payment Services] 실시간 모드에서 사용](production.md#enable-live-payments)하세요.
 1. [샌드박스](sandbox.md#test-in-sandbox-environment) 및 [프로덕션](production.md#test-in-production) 환경 모두에서 결제를 테스트합니다.
 

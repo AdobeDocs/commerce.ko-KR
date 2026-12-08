@@ -8,6 +8,12 @@ feature: Payments, Checkout, Configuration, Install, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -29,9 +35,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '778'
+source-wordcount: '774'
 ht-degree: 0%
 ---
 # 테스트 샌드박스 설정
@@ -91,12 +97,12 @@ PayPal 샌드박스 계정을 사용하면 테스트 모드에서 [!DNL Payment 
 
 샌드박스 계정을 재설정하려면:
 
-1. **[!UICONTROL Reset sandbox]**&#x200B;을(를) 클릭합니다. [PayPal 비즈니스 샌드박스 계정을 만듭니다](https://developer.paypal.com/docs/api-basics/sandbox/accounts/#create-a-business-sandbox-account).
+1. **[!UICONTROL Reset sandbox]**&#x200B;을(를) 클릭합니다. [PayPal 비즈니스 샌드박스 계정을 만듭니다](https://developer.paypal.com/sandbox-testing/accounts#create-a-sandbox-account).
 1. **[!UICONTROL Sandbox onboarding]**&#x200B;을(를) 클릭하고 다음 단계 집합을 완료합니다.
 
 ## 연락처 전화 번호 사용
 
-연락처 전화 번호를 사용하면 PayPal이 고객으로부터 수집하는 연락처 전화 번호를 얻을 수 있습니다. PayPal은 항상 PayPal 계정 소유자로부터 연락처 전화 번호를 수집하여 ID를 확인하고 연락하여 계정의 문제를 해결하거나 이행 프로세스를 완료합니다. 하지만 페이팔은 매출에 부정적인 영향을 미칠 수 있기 때문에 가맹점에서 직접 연락처 전화번호를 사용하는 것을 권장하지 않습니다. 자세한 내용은 [PayPal 연락처 전화 번호 가져오기](https://www.sandbox.paypal.com/businessmanage/preferences/website) 설명서를 참조하십시오.
+연락처 전화 번호를 사용하면 PayPal이 고객으로부터 수집하는 연락처 전화 번호를 얻을 수 있습니다. PayPal은 항상 PayPal 계정 소유자로부터 연락처 전화 번호를 수집하여 ID를 확인하고 연락하여 계정의 문제를 해결하거나 이행 프로세스를 완료합니다. 하지만 페이팔은 매출에 부정적인 영향을 미칠 수 있기 때문에 가맹점에서 직접 연락처 전화번호를 사용하는 것을 권장하지 않습니다. 자세한 내용은 [PayPal 연락처 전화 번호 가져오기](https://www.sandbox.paypal.com/unifiedsettings/webPreferences) 설명서를 참조하십시오.
 
 이 기능은 기본적으로 `off`입니다. 이 기능을 활성화하면 고객이 체크아웃 페이지 외부에서 브랜드 체크아웃 플로우를 완료하면 스토어 관리자가 전화번호를 볼 수 있습니다.
 

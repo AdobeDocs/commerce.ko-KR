@@ -7,6 +7,12 @@ badgePaas: label="PaaS만" type="Informative" url="https://experienceleague.adob
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -23,9 +29,9 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '698'
+source-wordcount: '710'
 ht-degree: 0%
 ---
 
@@ -37,7 +43,7 @@ API 키 및 개인 키를 사용하여 Commerce 인스턴스를 연결하고 [Co
 
 >[!INFO]
 >
-> 자세한 내용은 [[!DNL Adobe Commerce] 서비스 커넥터](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/admin/adobe-commerce-services/configure-adobe-commerce-services-connector) 비디오를 참조하십시오.
+> 자세한 내용은 [[!DNL Adobe Commerce] 서비스 커넥터](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-commerce-services-connector) 비디오를 참조하십시오.
 
 * *이미 인스턴스에 연결*&#x200B;한 경우 API 자격 증명을 획득 및 사용하고 Commerce 서비스를 구성하면 [테스트 샌드박스 설정](sandbox.md)을 진행할 수 있습니다.
 * *인스턴스에 연결해야 하는 경우* 이 항목에서 [API 자격 증명 가져오기](#obtain-api-credentials) 및 [Commerce 서비스 구성](#configure-commerce-services)에 대한 정보를 참조하십시오.
@@ -90,7 +96,7 @@ API 키가 손실된 경우 새 API 키 쌍은 관리자의 Commerce 서비스 �
 
    >[!INFO]
    >
-   > 자세한 내용은 [[!DNL Adobe Commerce] 서비스 커넥터](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/admin/adobe-commerce-services/configure-adobe-commerce-services-connector#configuration-faqs) 비디오를 참조하십시오.
+   > 자세한 내용은 [[!DNL Adobe Commerce] 서비스 커넥터](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-commerce-services-connector#configuration-faqs) 비디오를 참조하십시오.
 
 ## 엔드포인트
 

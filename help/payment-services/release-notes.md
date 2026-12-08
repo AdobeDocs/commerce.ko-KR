@@ -8,6 +8,12 @@ feature: Payments, Release Notes
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -21,7 +27,7 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: d112f591ea46e4f3bdc081566a9a036df4ccfe5a
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
 source-wordcount: '5695'
 ht-degree: 0%
@@ -273,7 +279,7 @@ _2025년 9월 18일_
 
 [!BADGE 지원됨]{type=Informative tooltip="지원됨"} Adobe Commerce 버전 2.4.4 이상
 
-![문제 해결](../assets/fix.svg)<!-- PAY-6164 --> 이제 [!DNL Payment Services]은(는) [PayPal SSSC(서버측 배달 콜백)](https://developer.paypal.com/docs/multiparty/checkout/standard/customize/shipping-module/)에서 사용 가능한 배달 방법에 기본 통화를 사용합니다.
+![문제 해결](../assets/fix.svg)<!-- PAY-6164 --> 이제 [!DNL Payment Services]은(는) [PayPal SSSC(서버측 배달 콜백)](https://developer.paypal.com/platforms/checkout/standard/customize/shipping-module)에서 사용 가능한 배달 방법에 기본 통화를 사용합니다.
 
 ![문제 해결](../assets/fix.svg)<!-- PAY-6267 --> **ISPU(매장 내 픽업)**&#x200B;를 선택하면 체크아웃 페이지에서 **배송처** 블록이 숨겨집니다.
 
@@ -370,7 +376,7 @@ _2024년 12월 13일_
 
 ![새로 만들기](../assets/fix.svg)<!-- PAY-5789 --> [!DNL Payment Services]은(는) 이제 Google Pay를 사용한 [3D 보안 인증](security.md#3ds)을 지원하므로 결제 거래 중 가맹점과 고객에 대한 보안이 강화됩니다.
 
-![수정](../assets/fix.svg)<!-- PAY-5703 --> [!DNL Payment Services]은(는) [고객이 자신의 **내 계정**](vaulting.md#vaulting-without-purchase)&#x200B;에서 직접 카드를 저장할 수 있는 기능을 추가하여 편리성을 높이고 향후 체크아웃을 간소화합니다. `Vault without purchase functionality might not be 100% compatible with Adobe Commerce 2.4.4 due to a known issue with` [`GraphQL authorization mechanisms`](https://developer.adobe.com/commerce/webapi/graphql/usage/authorization-tokens/).
+![수정](../assets/fix.svg)<!-- PAY-5703 --> [!DNL Payment Services]은(는) [고객이 자신의 **내 계정**](vaulting.md#vaulting-without-purchase)&#x200B;에서 직접 카드를 저장할 수 있는 기능을 추가하여 편리성을 높이고 향후 체크아웃을 간소화합니다. `Vault without purchase functionality might not be 100% compatible with Adobe Commerce 2.4.4 due to a known issue with` [`GraphQL authorization mechanisms`](https://developer.adobe.com/commerce/webapi/graphql/usage/authorization-tokens).
 
 ![수정](../assets/fix.svg)<!-- PAY-5762 --> 주문이 PDP(제품 세부 사항 페이지)에서 시작된 경우 주문 검토 페이지에 쿠폰 코드가 적용되지 않는 문제를 해결했습니다.
 
@@ -446,7 +452,7 @@ _2024년 6월 4일_
 
 ![신규](../assets/new.svg)<!-- PAY-4877 --> [!DNL Payment Services]에서 [L2/L3 가격 기능을 지원합니다](levels-card-payment-transactions.md#level-2-and-level-3). 이 기능은 IC++ 가격이 활성화된 [!DNL Payment Services] 고객에게만 제공됩니다. [!DNL Payment Services]에 대한 L2/L3 처리 데이터를 사용하려면 [!DNL Payment Services] 계정 관리자에게 문의하십시오.
 
-![수정](../assets/fix.svg)<!-- PAY-5455 -->[!DNL Payment Services]을 사용하면 [도메인 연결 파일](https://developer.paypal.com/docs/checkout/apm/apple-pay/#register-your-live-domain)을 다운로드하여 호스팅하지 않고 확장에서 직접 Apple Pay를 사용할 수 있습니다.
+![수정](../assets/fix.svg)<!-- PAY-5455 -->[!DNL Payment Services]을 사용하면 [도메인 연결 파일](https://developer.paypal.com/v5/apple-pay/integrate#register-your-live-domain-on-paypal)을 다운로드하여 호스팅하지 않고 확장에서 직접 Apple Pay를 사용할 수 있습니다.
 
 ## v2.5.0
 

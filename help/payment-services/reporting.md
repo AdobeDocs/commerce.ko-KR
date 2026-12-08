@@ -1,6 +1,6 @@
 ---
 title: 보고
-description: 관리자의  [!DNL Payment Services] 트랜잭션 보고서를 사용하여 Adobe Commerce on cloud, 온-프레미스 및 SaaS 배포에 대한 인증 비율, 트랜잭션 결과, 응답 코드 및 트렌드를 검토합니다.
+description: 관리자의 [!DNL Payment Services] 트랜잭션 보고서를 사용하여 Adobe Commerce on cloud, 온-프레미스 및 SaaS 배포에 대한 권한 부여 비율, 트랜잭션 결과, 응답 코드 및 트렌드를 검토합니다.
 role: User
 level: Intermediate
 exl-id: dd1d80f9-5983-4181-91aa-971522eb56fa
@@ -8,6 +8,12 @@ TQID: https://experienceleague.adobe.com/G4EOSDBdBepDJG0HyuCcQlq3-megOqpOGzSbEEn
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: ba9e5be9-7de1-4f71-a5d2-baead0e425ee
     internal-label: Security
@@ -30,13 +36,11 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: d0d0634283493f61faae94bebb9da1c8bd177e55
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: 1439
+source-wordcount: '1435'
 ht-degree: 0%
-
 ---
-
 # 보고
 
 [!DNL Adobe Commerce] 및 [!DNL Magento Open Source]에 대한 [!DNL Payment Services]은(는) 스토어의 거래, 주문 및 결제를 명확하게 볼 수 있도록 포괄적인 보고를 제공합니다.
@@ -178,13 +182,13 @@ _[!UICONTROL Live]_&#x200B;이(가) 선택한 데이터 소스인 경우 프로�
 | [!UICONTROL PayPal Transaction ID] | 결제 제공자가 제공한 거래 ID. 성공적인 거래에 대한 값만 포함되고 거부된 거래에 대한 대시가 포함됩니다. 이 ID를 클릭하여 PayPal 거래 세부 사항 페이지에 액세스할 수 있습니다. |
 | [!UICONTROL Customer ID] | 주문의 Commerce 고객 ID<br> <br>자세한 내용은 [고객 정보](https://experienceleague.adobe.com/ko/docs/commerce-admin/customers/customer-accounts/account-create){target="_blank"} 항목을 참조하십시오. |
 | [!UICONTROL Transaction Date] | 트랜잭션 날짜 타임스탬프 |
-| [!UICONTROL Payment Method] | 브랜드 및 카드 유형에 대한 정보로 거래에 사용되는 결제 유형. 자세한 내용은 [카드 유형](https://developer.paypal.com/docs/api/orders/v2/#definition-card_type)을 참조하십시오. 결제 서비스 버전 1.6.0 이상에서 사용할 수 있습니다 |
+| [!UICONTROL Payment Method] | 브랜드 및 카드 유형에 대한 정보로 거래에 사용되는 결제 유형. 자세한 내용은 [카드 유형](https://developer.paypal.com/api/orders/v2/definitions/card_type)을 참조하십시오. 결제 서비스 버전 1.6.0 이상에서 사용할 수 있습니다 |
 | [!UICONTROL Payment Detail] | 거래에 사용된 결제 유형에 대한 추가 정보를 제공합니다(사용 가능한 경우). |
 | [!UICONTROL Card Last Four] | 거래에 사용된 신용 카드 또는 직불 카드의 마지막 4자리 |
 | [!UICONTROL Result] | 거래 결과—*[!UICONTROL OK]*(거래 성공), *[!UICONTROL Rejected by Payment Provider]*(PayPal에서 거부), *[!UICONTROL Rejected by Bank]*(카드를 발급한 은행에서 거부) |
-| [!UICONTROL Response Code] | 결제 공급자 또는 은행에서 거부 이유를 제공하는 오류 코드. [`Rejected by Bank` 상태](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response) 및 [`Rejected by Payment Provider` 상태](https://developer.paypal.com/api/rest/reference/orders/v2/errors/)에 대해 가능한 응답 코드 목록 및 설명을 참조하십시오. |
-| [!UICONTROL AVS Code] | 주소 확인 서비스 코드, 결제 요청에 대한 프로세서 응답 정보. 자세한 내용은 [가능한 코드 및 설명 목록](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response)을 참조하세요. |
-| [!UICONTROL CVV Code] | 신용 카드 및 직불 카드의 카드 인증 값 코드입니다. 자세한 내용은 [가능한 코드 및 설명 목록](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response)을 참조하세요. |
+| [!UICONTROL Response Code] | 결제 공급자 또는 은행에서 거부 이유를 제공하는 오류 코드. [`Rejected by Bank` 상태](https://developer.paypal.com/api/orders/v2/definitions/processor_response) 및 [`Rejected by Payment Provider` 상태](https://developer.paypal.com/api/orders/v2/error-messages)에 대해 가능한 응답 코드 목록 및 설명을 참조하십시오. |
+| [!UICONTROL AVS Code] | 주소 확인 서비스 코드, 결제 요청에 대한 프로세서 응답 정보. 자세한 내용은 [가능한 코드 및 설명 목록](https://developer.paypal.com/api/orders/v2/definitions/processor_response)을 참조하세요. |
+| [!UICONTROL CVV Code] | 신용 카드 및 직불 카드의 카드 인증 값 코드입니다. 자세한 내용은 [가능한 코드 및 설명 목록](https://developer.paypal.com/api/orders/v2/definitions/processor_response)을 참조하세요. |
 | [!UICONTROL Amount] | 거래 주문 금액 |
 | [!UICONTROL Currency] | 거래에서 주문에 사용된 통화 |
 | [!UICONTROL Type] | [거래에 대한 결제 작업](../payment-services/production.md#set-payment-services-as-payment-method)—`Authorize` 또는 `Authorize and Capture` |

@@ -9,6 +9,12 @@ recommendations: noCatalog
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -25,9 +31,9 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
-source-wordcount: '539'
+source-wordcount: '553'
 ht-degree: 1%
 ---
 
@@ -56,6 +62,8 @@ Adobe Commerce 및 Magento Open Source용 [!DNL Payment Services]은(는) Commer
 [!DNL Payment Services]이(가) 상거래 작업을 어떻게 변화시킬 수 있는지 궁금하거나 Adobe Commerce 및 Magento Open Source에 대한 [!DNL Payment Services]에 대한 추가 기술 지침이 필요한 경우 이 안내서에서 다루도록 했습니다.
 
 기능 및 혜택을 포함한 즉시 사용 가능한 결제 솔루션에 대한 개요를 보려면 [주요 이점](introduction.md)으로 시작하십시오. 구현에 대한 단계별 지침을 보려면 [온보딩](onboard.md)(으)로 건너뜁니다.
+
+Hyvä를 사용하는 스토어의 경우 [Hyvä 테마](hyva-themes.md) 및 [Hyvä 체크아웃](hyva-checkout.md)의 설치 지침을 참조하십시오.
 
 <table style="table-layout:fixed">
 <tr style="border: 0;">
