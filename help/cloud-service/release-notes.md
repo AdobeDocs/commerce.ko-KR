@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 51684cdeb0f1e9f82c3dc5eee935510ddcf169f1
+source-git-commit: e3aef9c6f07c6ebda67dbadd8f7f5e202b8537fe
 workflow-type: tm+mt
-source-wordcount: '11751'
+source-wordcount: '11715'
 ht-degree: 0%
 ---
 # 릴리스 정보
@@ -84,24 +84,24 @@ ht-degree: 0%
 
 ## 2026년 12월 - 릴리스 #2 {#latest}
 
-[!BADGE 샌드박스]{type=Caution tooltip="나열된 항목은 현재 샌드박스 환경에서만 사용할 수 있습니다. Adobe은 프로덕션 환경에서 릴리스를 사용하기 전에 예정된 변경 사항을 테스트할 시간을 제공하기 위해 먼저 샌드박스 환경에서 새 릴리스를 사용할 수 있도록 합니다."}
+<!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
-<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+[!BADGE 프로덕션]{type=Neutral tooltip="나열된 항목은 현재 프로덕션 환경에서 사용할 수 있습니다."}
 
-다음 항목은 2026년 12월 8일에 프로덕션 환경에 릴리스됩니다.
+다음 항목은 2026년 12월 8일에 프로덕션 환경에 릴리스되었습니다.
 
 >[!BEGINSHADEBOX]
 
 ### 사용자 정의 이메일에 PDF 파일 첨부
 
-이제 [`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) REST 끝점이 선택적 `attachments` 배열을 수락하여 반환 레이블과 같은 파일을 이메일로 보낼 수 있습니다. <!-- ACCS-2224 -->
+이제 [`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email#attach-files-to-an-email) REST 끝점이 선택적 `attachments` 배열을 수락하여 반환 레이블과 같은 파일을 이메일로 보낼 수 있습니다. <!-- ACCS-2224 -->
 
 1. [미리 지정된 업로드 끝점](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/s3-uploads)이(가) 있는 파일을 업로드합니다. `mediaResourceType`을(를) `CUSTOM_EMAIL_ATTACHMENT`(으)로 설정합니다.
 1. `attachments` 배열의 업로드에 의해 반환된 `key`을(를) 수신자에게 표시할 선택적 `filename`과(와) 함께 보냅니다.
 
 ### 선택한 주문 항목 취소
 
-새 `POST /V1/orders/:orderId/cancel-items` REST 끝점이 나머지 주문에 영향을 주지 않고 선택한 주문 항목을 취소합니다.<!-- ACCS-2379, ACCS-2380 -->
+새 [`POST /V1/orders/:orderId/cancel-items`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/order-management#cancel-selected-order-items) REST 끝점이 나머지 주문에 영향을 주지 않고 선택한 주문 항목을 취소합니다. <!-- ACCS-2379, ACCS-2380 -->
 
 선택한 항목을 취소하면 결제가 무효화되거나 전체 주문 취소 웹후크가 트리거되지 않습니다.
 
@@ -113,12 +113,6 @@ ht-degree: 0%
 * 세금 징수 웹후크 페이로드의 `oopQuote.items`에 있는 제품 줄에 일치하는 장바구니 항목의 `line_key`이(가) 포함되어 있습니다. <!-- CEXT-7102, ACCS-2275 -->
 * 항목 가격 및 할인 응답에서 해당 `line_key`(으)로 저장하지 않은 항목을 참조합니다. `price_updates` 항목에서 `item_id` 대신 `line_key`을(를) 사용하거나 `discount_item_id_array`에 줄 키를 나열하세요.
 * 이제 처리 전 합계 수집기 웹후크 페이로드의 장바구니 항목에 저장되지 않은 항목이 포함된 `is_virtual`이(가) 포함됩니다. <!-- ACCS-2383 -->
-
-### 고객의 주문 편집 체인 나열
-
-새 GraphQL `Customer.order_chains` 개체는 현재 스토어 보기에 대해 고객의 주문 편집 체인, 원래 주문 및 여기에서 편집된 모든 주문을 나열합니다. 가장 최근 활동이 있는 체인이 먼저 나열됩니다. <!-- ACCS-2226, ACCS-2248 -->
-
-이 기능을 활성화하려면 Adobe Commerce 고객 성공 관리자에게 문의하거나 지원 티켓을 만드십시오.
 
 ### 배송 요금을 사용할 수 없음으로 표시
 
@@ -132,7 +126,7 @@ ht-degree: 0%
 
 ### 관리자 주문 생성을 위해 비교된 제품 검색
 
-새 관리 REST 끝점은 고객의 비교 제품을 반환하므로 [!DNL Admin UI SDK]&#x200B;(으)로 빌드된 사용자 지정 주문 만들기 페이지에서 해당 제품을 장바구니에 추가할 수 있습니다.
+새 [관리자 REST 끝점](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/customer-compare-lists)은 고객의 비교 제품을 반환하므로 [!DNL Admin UI SDK]&#x200B;(으)로 빌드된 사용자 지정 주문 만들기 페이지에서 해당 제품을 장바구니에 추가할 수 있습니다.
 
 * `GET /V1/customers/:customerId/compare-list/items`이(가) 고객의 비교 목록에 있는 제품을 반환합니다. <!-- ACCS-2331 -->
 
@@ -147,7 +141,7 @@ ht-degree: 0%
 
 ### 개별 쿠폰에 대한 만료 날짜 설정
 
-특정 쿠폰을 사용하는 장바구니 가격 규칙은 이제 각 쿠폰 코드에 대한 만료 날짜를 설정할 수 있습니다. <!-- CCSAAS-5883 -->
+특정 쿠폰을 사용하는 장바구니 가격 규칙은 이제 [각 쿠폰 코드에 대한 만료 날짜](https://experienceleague.adobe.com/ko/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-coupon#coupon-expiration-dates)를 설정할 수 있습니다. <!-- CCSAAS-5883 -->
 
 쿠폰 만료 날짜를 사용하려면 장바구니 가격 규칙에서 **[!UICONTROL Use individual coupon expiration dates]**&#x200B;을(를) 켜세요. 이 옵션은 쿠폰 코드를 자동 생성하지 않는 [!UICONTROL Specific Coupon] 규칙에 사용할 수 있습니다.
 
