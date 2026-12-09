@@ -1,7 +1,7 @@
 ---
-source-git-commit: 12108447a29bb96f0d41d30176d8ef17b559b7a2
+source-git-commit: c4928783a89b338e057738d33a0b2a09ba155ce4
 workflow-type: tm+mt
-source-wordcount: '507'
+source-wordcount: '510'
 ht-degree: 0%
 ---
 # MDEE 로그 코드 참조
@@ -105,6 +105,7 @@ ht-degree: 0%
 | CDE03-27 | 오류 | `CDE03-27 Failed to invalidate indexers after config "{config_section}" change. Error: {error_message}` |
 | CDE03-28 | 경고 | `CDE03-28 StagedCategoryUrlKeyChangeDetector: catalog category staging schema is not present; skipping staged url_key change detection.` |
 | CDE03-29 | 경고 | `CDE03-29 Product sync scheduling error on review summary change` |
+| CDE03-30 | 오류 | `CDE03-30 Product sync scheduling error on stock "{stock_id}" assignment change. Run resync. Error: {error_message}` |
 
 ## 그룹 04 - 인덱스 또는 구성과 관련된 일반 오류
 
