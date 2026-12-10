@@ -4,9 +4,9 @@ description: 사용자 환경을 식별하고 필요한 헤더를 설정하고 �
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: f6aecbdb07afd8915c004d0988a60c9dc91227b4
 workflow-type: tm+mt
-source-wordcount: '687'
+source-wordcount: '710'
 ht-degree: 1%
 ---
 
@@ -28,7 +28,7 @@ MCP 클라이언트를 환경에 지정된 구매자 MCP 서버 엔드포인트�
 | 배포 | 식별자 | 찾을 수 있는 위치 |
 | --- | --- | --- |
 | 클라우드 인프라 또는 온프레미스의 [!DNL Adobe Commerce] | 환경 ID 또는 SaaS 데이터 공간 ID(UUID) | Commerce 관리에서 **[!UICONTROL System]** > **[!UICONTROL Services]** > **[!UICONTROL Commerce Services Connector]**(으)로 이동한 다음 프로덕션 또는 비프로덕션 데이터 공간을 선택합니다. |
-| [!DNL Adobe Commerce as a Cloud Service] | 테넌트 ID 또는 인스턴스 ID(짧고 UUID가 아닌 값) | [!DNL Commerce Cloud Manager] 또는 상점 GraphQL 끝점 또는 `config.json`의 테넌트 세그먼트에서. |
+| [!DNL Adobe Commerce as a Cloud Service] | 테넌트 ID 또는 인스턴스 ID(짧고 UUID가 아닌 값) 및 셀 ID | [!DNL Commerce Cloud Manager] 또는 상점 GraphQL 끝점 또는 `config.json`의 테넌트 세그먼트에서. 셀 ID가 지역입니다. 예를 들어, 북미에서는 `na1`이고 유럽은 `eu1`입니다. |
 | [!DNL Adobe Commerce Optimizer] | 할당된 테넌트 또는 인스턴스 식별자 및 보기 식별자(`X-View-Id`) | [!DNL Adobe Commerce] 담당자에게 두 값을 모두 확인합니다. |
 
 ## 2단계: 엔드포인트 가져오기 {#get-endpoint}
@@ -39,7 +39,7 @@ MCP 클라이언트를 환경에 지정된 구매자 MCP 서버 엔드포인트�
 | --- | --- |
 | 클라우드 인프라 또는 온-프레미스(프로덕션)의 [!DNL Adobe Commerce] | `https://commerce-storefront.adobe.io/mcp` |
 | 클라우드 인프라 또는 온-프레미스(샌드박스)의 [!DNL Adobe Commerce] | `https://commerce-storefront-sandbox.adobe.io/mcp` |
-| [!DNL Adobe Commerce as a Cloud Service] | `https://<cell-id>[-sandbox].api.commerce.adobe.com/<tenant-id>/storefront/mcp` |
+| [!DNL Adobe Commerce as a Cloud Service]&#x200B;(`<cell-id>`은(는) 내 지역(예: `na1`) | `https://<cell-id>[-sandbox].api.commerce.adobe.com/<tenant-id>/storefront/mcp` |
 | [!DNL Adobe Commerce Optimizer]&#x200B;(프로덕션) | `https://commerce-storefront.adobe.io/mcp` |
 | [!DNL Adobe Commerce Optimizer]&#x200B;(샌드박스) | `https://commerce-storefront-sandbox.adobe.io/mcp` |
 

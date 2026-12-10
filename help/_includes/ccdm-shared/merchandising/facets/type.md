@@ -1,7 +1,7 @@
 ---
-source-git-commit: 4032a0871d0a9b129ad870c93f62a2a7596ea8b7
+source-git-commit: 09c4e7afffa9cc12bcd7b61bd0678815093d43e6
 workflow-type: tm+mt
-source-wordcount: '209'
+source-wordcount: '235'
 ht-degree: 0%
 ---
 <!--
@@ -20,7 +20,7 @@ This includes related images in help/assets/ccdm-shared/.
 
 - 고정 패싯 - 가장 일반적으로 사용되는 패싯을 목록 맨 위에 고정할 수 있습니다. 나머지 패싯은 고정된 패싯 다음에 *정렬 형식* 순서로 나열됩니다.
 - 동적 패싯 - [Adobe AI](https://business.adobe.com/kr/ai.html)이(가) 제품 집합 및 쿼리와 가장 관련이 있는 제품 특성입니다. 이 계산은 전체 카탈로그의 속성 메타데이터를 고려하고 쿼리 시간에 쿼리에 가장 적합한 패싯을 결정합니다.
-- 가격 패싯 - 가격 범위별로 제품을 반환합니다. [*설정*](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/settings) 작업 영역에서 선택 항목 수와 가격 범위 간격을 지정할 수 있습니다.
+- 가격 패싯 - 가격 범위별로 제품을 반환합니다. [*설정*](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/settings) 작업 영역에서 각 가격 범위의 선택 횟수와 간격 값을 지정하십시오. 기본값은 간격 값이 5인 선택 항목 8개입니다. 업데이트된 설정이 상점 앞에 표시되는 데에는 약 15분이 소요됩니다.
 
 ## Facet 레이블
 

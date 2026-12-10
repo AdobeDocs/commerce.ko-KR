@@ -17,13 +17,11 @@ role_v2:
 topic_v2:
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 0a8adc9dc2c13e0f74fa21b0fbdeb3b904a9bcc6
+source-git-commit: f04d6b923f27116409c9b3b51a3431c8053653df
 workflow-type: tm+mt
-source-wordcount: 2878
+source-wordcount: '2833'
 ht-degree: 0%
-
 ---
-
 # 규칙 추가
 
 규칙을 작성하기 위한 첫 번째 단계는 규칙 편집기를 사용하여 관련 이벤트를 트리거하는 구매자 쿼리 텍스트에 조건을 정의하는 것입니다. 그런 다음 규칙 세부 사항을 완료하고 결과를 테스트한 다음 규칙을 게시합니다.
@@ -142,10 +140,6 @@ ht-degree: 0%
 **수동 등급을 대신 사용해야 하는 경우**
 
 특정 제품을 정확한 위치에 배치해야 하거나 카탈로그 전체 신호에 관계없이 가시성이 보장되어야 하는 경우 **pin**, **boost** 또는 **bury**&#x200B;를 사용하십시오. **[!UICONTROL Intelligent Ranking Boost]**&#x200B;이(가) 해당 규칙에 대한 **전역** 동작 가중치를 조정하며 SKU 수준 제어를 대체하지 않습니다.
-
->[!NOTE]
->
-> 같은 제품에서 높은 **[!UICONTROL Intelligent Ranking Boost]**&#x200B;이(가) **수동 증폭**&#x200B;보다 클 수 있습니다. 부스트된 SKU가 **[!UICONTROL Test your rule]** 또는 상점 첫 화면에서 예상한 것보다 낮은 순위를 갖는 경우 **[!UICONTROL Intelligent Ranking Boost]** 또는 **핀**&#x200B;을(를) 특정 위치로 낮춥니다. 두 변경 모두 결과에서 수동으로 순위가 매겨진 제품을 더 높게 이동합니다.
 
 ### 지능적인 순위 점수 책정 방식(검색)
 

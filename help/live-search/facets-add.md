@@ -15,9 +15,9 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: a652b6d5659dd6d5aede27d771736222b72b9c5e
+source-git-commit: fe34f3ea31f9901fb0710012bf2034f624ad1b28
 workflow-type: tm+mt
-source-wordcount: '622'
+source-wordcount: '620'
 ht-degree: 3%
 ---
 # 패싯 추가
@@ -40,7 +40,8 @@ ht-degree: 3%
    * 특정 제품 특성을 찾으려면 *검색* 상자에 특성 이름의 처음 몇 문자를 입력하십시오. **추가**&#x200B;를 클릭합니다.
 
      가격 인상 간격 및 그룹화를 구성하려면 [설정](settings.md)을 참조하세요. 자세한 내용을 보려면 [Facet Types](facets-type.md)(으)로 이동하십시오.
-     패싯이 *동적 패싯* 목록에 오름차순으로 추가되고 *변경 사항 게시* 단추를 사용할 수 있습니다.
+
+패싯이 *동적 패싯* 목록에 추가되어 사전순으로 정렬되고 대/소문자를 구분합니다.
 
 1. 추가하려는 패싯을 찾을 수 없는 경우 **스토어** > 특성 > **제품**(으)로 이동하여 특성에 패싯으로 사용할 [필수 속성](facets.md)이 있는지 확인하십시오. 필요한 경우 속성에 대해 다음 Storefront 속성을 업데이트합니다.
 

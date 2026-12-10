@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 82da0a6749a2c3e6496992a6450c9ea0e7070b17
+source-git-commit: 972fd39b5fea0a15f33cb9035cc796ff061bf511
 workflow-type: tm+mt
-source-wordcount: '1448'
+source-wordcount: '1471'
 ht-degree: 0%
 ---
 # 경계 및 제한
@@ -69,7 +69,7 @@ ht-degree: 0%
 - 기본적으로 최대 100개의 필터링 가능한 속성을 패싯으로 구성할 수 있습니다. 자격 있는 판매자는 [Adobe 지원](https://experienceleague.adobe.com/ko/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide){target="_blank"}을 통해 최대 500패싯까지 증액을 요청할 수 있습니다. 승인은 자격 및 성과 평가의 대상입니다.
 - Facet 내에서 최대 100개의 버킷이 반환될 수 있습니다. 100개가 넘는 버킷을 반환해야 하는 경우 [지원 티켓을 만드십시오](https://experienceleague.adobe.com/ko/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide). 그러면 Adobe에서 성능에 대한 영향을 분석하고 환경에 대한 이 제한을 늘릴 수 있는지 확인할 수 있습니다.
 - 동적 패싯은 큰 인덱스와 순서가 높은 인덱스에서 성능 문제를 일으킬 수 있습니다. 동적 패싯을 만들어 성능 저하 또는 페이지가 시간 초과 오류와 함께 로드되지 않은 것을 발견한 경우 패싯을 고정으로 변경하여 성능 문제가 해결되는지 확인하십시오.
-- 재고 상태(`quantity_and_stock_status`)는 패싯으로 지원되지 않습니다. 관리에서 [!UICONTROL Display Out of Stock Products] = [!UICONTROL No]을(를) 설정하여 재고 제품을 필터링할 수 있습니다. 이 기능은 기본적으로 `[PLP Widget](plp-styling.md)` 모듈에서 지원됩니다. 자세한 내용은 [재고 부족 제품 관리](manage-out-of-stock-products.md)를 참조하세요.
+- 재고 상태(`quantity_and_stock_status`)는 패싯으로 지원되지 않습니다. 클라우드 인프라 및 온-프레미스의 [!DNL Adobe Commerce]에서 관리자의 [!UICONTROL Display Out of Stock Products] = [!UICONTROL No]을(를) 설정하여 재고 부족 제품을 필터링할 수 있습니다. 이 기능은 기본적으로 [PLP 위젯](plp-styling.md) 모듈에서 지원됩니다. 이 설정은 [!DNL Adobe Commerce as a Cloud Service] 관리자에서 사용할 수 없으므로 대신 `inStock` API 필터를 사용하십시오. 자세한 내용은 [재고 부족 제품 관리](manage-out-of-stock-products.md)를 참조하세요.
 - 날짜 유형 속성은 패싯으로 지원되지 않습니다.
 - 해당 속성이 Facet으로 추가된 후 속성 메타데이터에 수행된 모든 변경 사항은 Facet에 반영되지 않습니다.
 - 최대 50개의 정렬 가능한 속성과 200개의 검색 가능한 속성을 가질 수 있습니다.
