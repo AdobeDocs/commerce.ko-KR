@@ -50,4 +50,4 @@ ht-degree: 6%
 - [문제 해결 [!DNL Live Search]](playbook.md)
 - [개발자 안내서](https://developer.adobe.com/commerce/services/shared-services/storefront-events/)
 - [Storefront 이벤트 개발자 설명서](developer-documentation.md)
-- [Commerce 서비스 홈으로 돌아가기](https://experienceleague.adobe.com/en/docs/commerce/user-guides/home)
+- [Commerce 서비스 홈으로 돌아가기](https://experienceleague.adobe.com/ko/docs/commerce/user-guides/home)
