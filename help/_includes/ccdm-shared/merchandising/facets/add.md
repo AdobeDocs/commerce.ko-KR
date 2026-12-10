@@ -1,12 +1,12 @@
 ---
-source-git-commit: 06042742e80262e45d6f0ccd11036d48a861f267
+source-git-commit: 2dfbe2a0e2f608fd7ba24e88673c97cc581c2292
 workflow-type: tm+mt
-source-wordcount: '443'
+source-wordcount: '430'
 ht-degree: 0%
 ---
 <!--
 SOURCE OF TRUTH: Edit this file in the commerce.en repo:
-https://github.com/Adobe-Enterprise-Docs/commerce.ko-KR/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
+https://github.com/Adobe-Enterprise-Docs/commerce.en/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
 
 This content is shared by the Adobe Commerce Optimizer Guide (commerce.en) and the
 Merchandising Services with CCDM Guide (commerce-admin.en). Changes made in commerce.en
@@ -72,7 +72,7 @@ This includes related images in help/assets/ccdm-shared/.
 1. **삭제**&#x200B;를 클릭합니다.
 1. 확인 메시지가 표시되면 **패싯 삭제**&#x200B;를 클릭합니다.
 
-   삭제된 Facet이 캐시되지 않은 Storefront 요청에서 즉시 사라집니다. 캐시된 요청은 최대 15분 동안 계속 표시할 수 있습니다.
+   삭제된 패싯은 바로 상점 앞에서 사라집니다.
 
 ## 추가 정보
 
