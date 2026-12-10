@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 27d636e0b82e34475daeddaf79838d2c74312dfd
+source-git-commit: 94ad94a945c85540c28fd01034699d407322d6c3
 workflow-type: tm+mt
-source-wordcount: '3813'
+source-wordcount: '3851'
 ht-degree: 0%
 ---
 # [!DNL SaaS Data Export Extension] 릴리스 정보
@@ -60,6 +60,14 @@ ht-degree: 0%
 >[!DNL SaaS data export] 확장은 [!DNL Live Search], [!DNL Product Recommendations] 및 [!DNL Catalog Service]과(와) 함께 자동으로 설치된 모듈의 컬렉션입니다. [!DNL Composer]을(를) 사용하여 시스템에 설치된 버전을 확인할 수 있습니다. 경우에 따라 Commerce 서비스 버전을 업데이트하지 않고 시스템에서 데이터 내보내기 확장 기능을 업그레이드하여 수정 사항이나 새 기능을 선택할 수 있습니다.
 
 ## 2026 릴리스 {#release-notes-2026}
+
+### 103.6.3 릴리스
+
+_2026년 12월 9일_
+
+![수정](../assets/fix.svg) 관리자에서 사용자 지정 범주 특성을 정의하고 관리하는 기능을 추가했습니다. <!--MDEE-1463-->
+![수정](../assets/fix.svg) 다른 할인 유형이 적용되면 계층 가격 처리가 수정됩니다. <!--MDEE-1494-->
+주식을 전환할 때 ![수정](../assets/fix.svg) 제품 가용성 업데이트가 수정되었습니다. <!--MDEE-729-->
 
 ### 103.6.2 릴리스
 

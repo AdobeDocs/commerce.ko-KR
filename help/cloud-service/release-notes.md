@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: e3aef9c6f07c6ebda67dbadd8f7f5e202b8537fe
+source-git-commit: 6ccccc38ed86267d53fd616c7d6642d349f196bb
 workflow-type: tm+mt
-source-wordcount: '11715'
+source-wordcount: '11742'
 ht-degree: 0%
 ---
 # 릴리스 정보
@@ -107,7 +107,7 @@ ht-degree: 0%
 
 ### 웹후크에서 저장되지 않은 장바구니 항목 식별
 
-이제 처리 중단된 합계 수집기 및 세금 징수 웹후크에서 [Adobe Commerce Webhooks 1.23.0](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes)에 추가된 장바구니 라인 키를 사용하므로 앱이 저장되기 전에 장바구니 항목에서 작업할 수 있습니다.
+이제 처리 중단된 [합계 수집기](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/totals-collector-development-considerations#identify-cart-items) 및 [세금 컬렉션](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/tax-use-cases#identify-cart-items) 웹후크에서 [Adobe Commerce 웹후크 1.23.0](https://developer.adobe.com/commerce/extensibility/webhooks/release-notes)에 추가된 장바구니 라인 키를 사용하므로 앱이 저장되기 전에 장바구니 항목에서 작업할 수 있습니다.
 
 * 합계 수집기 웹후크 페이로드(할인, 사용자 지정 수수료 및 항목 가격)에는 각 장바구니 항목의 `line_key` 및 `parent_line_key`이(가) 포함됩니다.
 * 세금 징수 웹후크 페이로드의 `oopQuote.items`에 있는 제품 줄에 일치하는 장바구니 항목의 `line_key`이(가) 포함되어 있습니다. <!-- CEXT-7102, ACCS-2275 -->
