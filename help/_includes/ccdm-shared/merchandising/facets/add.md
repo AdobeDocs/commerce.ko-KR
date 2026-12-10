@@ -1,12 +1,12 @@
 ---
-source-git-commit: 4032a0871d0a9b129ad870c93f62a2a7596ea8b7
+source-git-commit: 06042742e80262e45d6f0ccd11036d48a861f267
 workflow-type: tm+mt
-source-wordcount: '463'
+source-wordcount: '443'
 ht-degree: 0%
 ---
 <!--
 SOURCE OF TRUTH: Edit this file in the commerce.en repo:
-https://github.com/Adobe-Enterprise-Docs/commerce.ko-KR/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
+https://github.com/Adobe-Enterprise-Docs/commerce.en/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
 
 This content is shared by the Adobe Commerce Optimizer Guide (commerce.en) and the
 Merchandising Services with CCDM Guide (commerce-admin.en). Changes made in commerce.en
@@ -28,7 +28,7 @@ This includes related images in help/assets/ccdm-shared/.
    - *패싯 특성* 목록에서 패싯으로 사용할 제품 특성을 선택하고 **추가**&#x200B;를 클릭합니다.
    - 특정 제품 특성을 찾으려면 *검색* 상자에 특성 이름의 처음 몇 문자를 입력하십시오. **추가**&#x200B;를 클릭합니다.
 
-   패싯이 *동적 패싯* 목록의 맨 아래에 추가되고 *변경 사항 게시* 단추를 사용할 수 있습니다.
+   패싯이 *동적 패싯* 목록의 맨 아래에 추가됩니다.
 
 1. 추가할 패싯을 찾을 수 없는 경우 [메타데이터 API](https://developer.adobe.com/commerce/services/reference/rest/#tag/Metadata){target="_blank"}를 사용하여 `filterable` 매개 변수를 설정하십시오.
 
@@ -71,12 +71,8 @@ This includes related images in help/assets/ccdm-shared/.
 1. 목록에서 패싯을 찾고 (![추가 선택기](/help/assets/ccdm-shared/recommendations/btn-more.png)) 추가 선택기를 클릭합니다.
 1. **삭제**&#x200B;를 클릭합니다.
 1. 확인 메시지가 표시되면 **패싯 삭제**&#x200B;를 클릭합니다.
-Facet은 변경 사항이 게시된 후 상점 첫 화면에서 제거됩니다.
 
-## 변경 사항 게시
-
-1. 변경 내용으로 상점 전면을 업데이트하려면 **[!UICONTROL Publish]**&#x200B;을(를) 클릭합니다.
-1. 스토어에 업데이트가 나타날 때까지 15분 정도 기다립니다.
+   삭제된 Facet이 캐시되지 않은 Storefront 요청에서 즉시 사라집니다. 캐시된 요청은 최대 15분 동안 계속 표시할 수 있습니다.
 
 ## 추가 정보
 

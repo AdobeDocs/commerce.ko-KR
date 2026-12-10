@@ -23,9 +23,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 972fd39b5fea0a15f33cb9035cc796ff061bf511
 workflow-type: tm+mt
-source-wordcount: '451'
+source-wordcount: '495'
 ht-degree: 0%
 ---
 # 품절 제품 관리
@@ -40,17 +40,23 @@ Adobe Commerce 스톡 특성 `quantity_and_stock_status`은(는) 패싯으로 �
 
 다음 방법 중 하나를 사용하여 품절 제품을 숨깁니다.
 
-### Commerce 구성
+### Commerce 구성 {#commerce-configuration}
 
-1.*관리자*&#x200B;에서 **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Catalog]**>**[!UICONTROL Inventory]**(으)로 이동합니다.
+PLP 위젯을 통과하는 상점 내 쿼리에서 품절 제품을 숨기려면 인벤토리 구성을 사용합니다.
 
-&#x200B;1. **[!UICONTROL Display Out of Stock Products]**&#x200B;을(를) **[!UICONTROL No]**(으)로 설정합니다.
+>[!IMPORTANT]
+>
+>**[!UICONTROL Display Out of Stock Products]** 설정은 클라우드 인프라 및 온-프레미스의 [!DNL Adobe Commerce]에서만 사용할 수 있습니다. [!DNL Adobe Commerce as a Cloud Service] 관리자에서는 사용할 수 없습니다. [!DNL Adobe Commerce as a Cloud Service]의 경우 대신 [API 필터](#api-filter)를 사용하십시오.
+
+1. *관리자*&#x200B;에서 **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Catalog]**>**[!UICONTROL Inventory]**(으)로 이동합니다.
+
+1. **[!UICONTROL Display Out of Stock Products]**&#x200B;을(를) **[!UICONTROL No]**(으)로 설정합니다.
 
 1. **[!UICONTROL Save Config]**&#x200B;을(를) 클릭합니다.
 
-**[!UICONTROL Display Out of Stock Products]**&#x200B;이(가) `No`(으)로 설정되어 있으면 [!DNL Live Search]이(가) PLP 위젯을 통해 상점 앞에 있는 쿼리에 `inStock = 'no`을(를) 추가하므로 품절 제품이 반환되지 않습니다.
+**[!UICONTROL Display Out of Stock Products]**&#x200B;이(가) `No`(으)로 설정되어 있으면 [!DNL Live Search]이(가) PLP 위젯을 통해 상점 쿼리에 `inStock` = `true` 필터를 추가하므로 품절 제품이 반환되지 않습니다.
 
-### API 필터
+### API 필터 {#api-filter}
 
 [!DNL Live Search] API를 직접 호출하는 경우(GraphQL 또는 REST), 다음과 같이 품절 제품을 명시적으로 필터링합니다.
 
@@ -81,7 +87,7 @@ query productSearchInStockOnly {
 결과 세트에서 품절된 제품을 유지하지만 관련성을 기준으로 정렬할 때 항상 품절 상태 제품을 유지하려면 Adobe에서 환경에 대한 내부 기능 플래그를 활성화할 수 있습니다.
 
 - 이 기능 플래그는 [!DNL Live Search] 관리 UI에 노출되지 않습니다.
-- 요청하려면 [Adobe 지원에 문의](https://experienceleague.adobe.com/ko/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide){target="_blank"}하고 기능을 참조하여 재고 부족 제품을 검색 결과 끝으로 이동하십시오.
+- 요청하려면 [Adobe 지원에 문의](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide){target="_blank"}하고 기능을 참조하여 재고 부족 제품을 검색 결과 끝으로 이동하십시오.
 
 >[!NOTE]
 >
@@ -104,4 +110,4 @@ query productSearchInStockOnly {
 >[!MORELIKETHIS]
 >
 > - [머천다이징 규칙 검색](rules.md)
-> - [Inventory management 글로벌 옵션 구성](https://experienceleague.adobe.com/ko/docs/commerce-admin/inventory/configuration/configuration)
+> - [Inventory management 글로벌 옵션 구성](https://experienceleague.adobe.com/en/docs/commerce-admin/inventory/configuration/configuration)

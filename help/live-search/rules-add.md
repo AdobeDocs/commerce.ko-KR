@@ -17,13 +17,11 @@ role_v2:
 topic_v2:
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 0a8adc9dc2c13e0f74fa21b0fbdeb3b904a9bcc6
+source-git-commit: f04d6b923f27116409c9b3b51a3431c8053653df
 workflow-type: tm+mt
-source-wordcount: 2878
+source-wordcount: '2833'
 ht-degree: 0%
-
 ---
-
 # 규칙 추가
 
 규칙을 작성하기 위한 첫 번째 단계는 규칙 편집기를 사용하여 관련 이벤트를 트리거하는 구매자 쿼리 텍스트에 조건을 정의하는 것입니다. 그런 다음 규칙 세부 사항을 완료하고 결과를 테스트한 다음 규칙을 게시합니다.
@@ -31,7 +29,7 @@ ht-degree: 0%
 ## 규칙 추가
 
 1. 관리자의 **마케팅** > SEO 및 검색 > **[!DNL Live Search]**(으)로 이동합니다.
-1. 규칙이 적용되는 [스토어 보기](https://experienceleague.adobe.com/ko/docs/commerce-admin/start/setup/websites-stores-views#scope-settings)를 식별하도록 **범위**&#x200B;를 설정하십시오.
+1. 규칙이 적용되는 [스토어 보기](https://experienceleague.adobe.com/en/docs/commerce-admin/start/setup/websites-stores-views#scope-settings)를 식별하도록 **범위**&#x200B;를 설정하십시오.
 1. **머천다이징 검색** 작업 영역을 클릭합니다.
 1. **규칙 추가**&#x200B;를 클릭하여 규칙 편집기를 시작합니다.
 
@@ -65,14 +63,14 @@ ht-degree: 0%
 
    ![규칙 - 단순](assets/rule-simple-test.png)
 
-1. 다른 쿼리를 테스트하려면 *규칙 테스트* 검색 상자에서 쿼리 텍스트를 변경하고 **반환**&#x200B;을 누르십시오.
+1. 다른 쿼리를 테스트하려면 *규칙 테스트* 검색 상자에서 쿼리 텍스트를 변경하고 **반환**을 누르십시오.
 처음에 테스트 창은 조건 검색 상자에서 쿼리를 렌더링합니다. 하지만 이제 테스트 쿼리 상자에서 쿼리를 렌더링하고 있습니다. 테스트 창은 한 번에 하나의 쿼리만 렌더링합니다.
 1. 결과가 마음에 들면 *조건* 검색 상자의 텍스트를 업데이트하세요. 그런 다음 페이지의 아무 곳이나 클릭하여 테스트 창의 결과를 업데이트합니다.
 1. 하나의 조건으로 간단한 규칙을 만들려면 3단계: [이벤트 추가](#manual-ranking)(으)로 이동합니다.
 
 ### 여러 조건
 
-1. 여러 조건을 사용하여 규칙을 작성하려면 **조건 추가**&#x200B;를 클릭하십시오.
+1. 여러 조건을 사용하여 규칙을 작성하려면 **조건 추가**를 클릭하십시오.
 규칙에는 최대 10개의 조건이 있을 수 있습니다. 두 조건을 결합하는 논리 연산자는 현재 *일치* 설정을 기반으로 합니다. 기본적으로 *일치*&#x200B;은(는) `All`이고 논리 연산자는 `AND`입니다.
 
 1. 두 번째 조건을 선택하고 필요한 쿼리 텍스트를 입력합니다.
@@ -142,10 +140,6 @@ ht-degree: 0%
 **수동 등급을 대신 사용해야 하는 경우**
 
 특정 제품을 정확한 위치에 배치해야 하거나 카탈로그 전체 신호에 관계없이 가시성이 보장되어야 하는 경우 **pin**, **boost** 또는 **bury**&#x200B;를 사용하십시오. **[!UICONTROL Intelligent Ranking Boost]**&#x200B;이(가) 해당 규칙에 대한 **전역** 동작 가중치를 조정하며 SKU 수준 제어를 대체하지 않습니다.
-
->[!NOTE]
->
-> 같은 제품에서 높은 **[!UICONTROL Intelligent Ranking Boost]**&#x200B;이(가) **수동 증폭**&#x200B;보다 클 수 있습니다. 부스트된 SKU가 **[!UICONTROL Test your rule]** 또는 상점 첫 화면에서 예상한 것보다 낮은 순위를 갖는 경우 **[!UICONTROL Intelligent Ranking Boost]** 또는 **핀**&#x200B;을(를) 특정 위치로 낮춥니다. 두 변경 모두 결과에서 수동으로 순위가 매겨진 제품을 더 높게 이동합니다.
 
 ### 지능적인 순위 점수 책정 방식(검색)
 
