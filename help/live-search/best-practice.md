@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 82da0a6749a2c3e6496992a6450c9ea0e7070b17
+source-git-commit: 41eabd906260d2e48fd86f830ae6ca87c6359e22
 workflow-type: tm+mt
-source-wordcount: '3008'
+source-wordcount: '3023'
 ht-degree: 0%
 ---
 # 우수 사례
@@ -195,7 +195,7 @@ Facet에 대해 자세히 알아보기:
 
 #### 문제 해결
 
-검색 결과가 무작위 또는 무관하다고 판단되는 경우 이 체크리스트를 사용하여 제품 결함으로 에스컬레이션하십시오.
+검색 결과가 무작위 또는 무관하다고 판단되는 경우 이 체크리스트를 사용한 후 제품 결함으로 에스컬레이션하십시오. 해당 액세서리 아래의 기본 제품 등급과 같은 특정 등급 시나리오에 대해서는 [문제 해결 [!DNL Live Search]](playbook.md#relevance)을 참조하십시오.
 
 1. **검색 가능한 특성 구성 검토:**
 

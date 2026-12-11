@@ -4,10 +4,10 @@ breadcrumb-title: '[!DNL Live Search]'
 user-guide-description: 이 안내서에서는 Adobe Commerce에서 [!DNL Live Search]을(를) 사용하는 방법에 대한 자세한 지침을 제공합니다.
 role: Admin
 feature: Services, Search
-source-git-commit: 70a28237d3c5b35e70f47002b7c1f3066f9c125d
+source-git-commit: 24e62676bf78c0e825c70e1b03fcf0d9f640c8b5
 workflow-type: tm+mt
-source-wordcount: '104'
-ht-degree: 7%
+source-wordcount: '115'
+ht-degree: 6%
 ---
 # Commerce용 [!DNL Live Search] {#live-search}
 
@@ -47,5 +47,7 @@ ht-degree: 7%
   - [GraphQL](graphql.md)
   - [설정](settings.md)
   - [의미 체계 검색](semantic-search.md)
+- [문제 해결 [!DNL Live Search]](playbook.md)
+- [개발자 안내서](https://developer.adobe.com/commerce/services/shared-services/storefront-events/)
 - [Storefront 이벤트 개발자 설명서](developer-documentation.md)
 - [Commerce 서비스 홈으로 돌아가기](https://experienceleague.adobe.com/ko/docs/commerce/user-guides/home)

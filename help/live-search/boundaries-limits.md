@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 972fd39b5fea0a15f33cb9035cc796ff061bf511
+source-git-commit: 24e62676bf78c0e825c70e1b03fcf0d9f640c8b5
 workflow-type: tm+mt
-source-wordcount: '1471'
+source-wordcount: '1284'
 ht-degree: 0%
 ---
 # 경계 및 제한
@@ -125,10 +125,4 @@ ht-degree: 0%
 
 ## 문제 해결
 
-[!DNL Live Search]의 일반적인 문제를 해결하는 데 대한 도움말을 보려면 다음 기술 자료를 참조하십시오.
-
-- [[!DNL Live Search] 카탈로그가 동기화되지 않음](https://experienceleague.adobe.com/ko/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-catalog-data-sync) - Adobe Commerce 스토어와 Live Search 서비스 간에 제품 카탈로그 데이터가 올바르게 동기화되지 않는 경우 솔루션을 제공합니다. 이 문서에서는 동기화 상태를 확인하고, 동기화 오류를 식별하며, 데이터 동기화 문제를 해결하는 방법에 대해 설명합니다.
-- [[!DNL Live Search] 대시보드 및 검색 결과 순위가 잘못됨](https://experienceleague.adobe.com/ko/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-dashboard-ranking-incorrect) - 실시간 검색 대시보드에 표시된 검색 결과 또는 성능 지표가 예상대로 표시되지 않는 문제를 해결합니다. 이 문서에서는 순위 불일치 및 대시보드 데이터 불일치를 해결하는 방법에 대해 설명합니다.
-- [[!DNL Live Search] 패싯이 알파벳순으로 정렬되지 않음](https://experienceleague.adobe.com/ko/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/live-search-facets-not-sorted) - 패싯 값이 알파벳순이 아닌 예기치 않은 순서로 표시되는 문제를 해결합니다. 이 문서에서는 상점 첫 화면에서 패싯 정렬 동작을 구성하고 수정하는 단계를 제공합니다.
-
-추가 지원이 필요한 경우 [지원](https://experienceleague.adobe.com/ko/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide)에 문의하십시오.
+일반적인 [!DNL Live Search] 문제에 대한 해결 방법은 [문제 해결 [!DNL Live Search]](playbook.md)을 참조하세요.
