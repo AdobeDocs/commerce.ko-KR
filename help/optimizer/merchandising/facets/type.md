@@ -22,8 +22,8 @@ topic_v2:
     internal-label: Metadata
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-last-update: 2026-11-16
-source-git-commit: e0c7b4c2eba10c12f0ce728decad6f9be8bae14f
+last-update: 2026-12-10
+source-git-commit: a5cc3190f2c36e9b249db3e368ce636401e1fda7
 workflow-type: tm+mt
 source-wordcount: '39'
 ht-degree: 0%
