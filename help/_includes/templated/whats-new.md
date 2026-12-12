@@ -1,7 +1,7 @@
 ---
-source-git-commit: 38c228754e48f09dc49ea26a82156d445b540ac3
+source-git-commit: dd51bb9384213fd08647a71c660884ca186cdd05
 workflow-type: tm+mt
-source-wordcount: '2205'
+source-wordcount: '2224'
 ht-degree: 1%
 ---
 # 새로운 기능 템플릿
@@ -12,9 +12,12 @@ ht-degree: 1%
 
 | 설명 | 유형 | 날짜/소스 |
 | --- | --- | --- |
+| [SaaS 데이터 내보내기 확장 버전 103.6.3](https://experienceleague.adobe.com/ko/docs/commerce/saas-data-export/release-notes)에 대한 릴리스 정보가 추가되었습니다. | 릴리스 정보 | [2026년 12월 10일](https://github.com/AdobeDocs/commerce.en/commit/9101b80cc6682915e61667dc4602f5dc3ac490e7) |
+| 최신 [소스 log-codes.md](https://github.com/magento/commerce-data-export/blob/main/dev/tests/log-codes.md)에서 [데이터 내보내기 로그 코드 참조](https://experienceleague.adobe.com/ko/docs/commerce/saas-data-export/troubleshooting/log-codes-reference)을(를) 업데이트했습니다. | 기술 | [2026년 12월 9일](https://github.com/AdobeDocs/commerce.en/commit/9030e9d4f2be4246489824065a6c6dbfa0531529) |
 | [SaaS 데이터 내보내기 확장 버전 103.6.2](https://experienceleague.adobe.com/ko/docs/commerce/saas-data-export/release-notes)에 대한 릴리스 정보가 추가되었습니다. | 릴리스 정보 | [2026년 12월 8일](https://github.com/AdobeDocs/commerce.en/commit/a3d0ae177889f670ae2d062661e76caf8d5c934a) |
 | Adobe Commerce as a Cloud Service에 대한 샌드박스 [릴리스 노트](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/release-notes)를 추가했습니다. | 릴리스 정보 | [2026년 12월 8일](https://github.com/AdobeDocs/commerce.en/commit/d33802754b9bc251d10e322bc06ab4b948a4c23c) |
 | `--continue-resync` 옵션이 백그라운드 엔터티 업데이트가 발생하지 않은 초기 재동기화에만 안정적이며, 그 외의 경우에는 전체 재동기화를 실행해야 함을 명확히 하기 위해 [Commerce CLI를 사용하여 피드를 동기화](https://experienceleague.adobe.com/ko/docs/commerce/saas-data-export/reference/data-export-cli-commands#--continue-resync)했습니다. | 피드백 | [2026년 12월 8일](https://github.com/AdobeDocs/commerce.en/commit/31e1efa762dc083fd472dc8df0112daa494f5de8) |
+| Adobe Commerce as a Cloud Service에 대한 프로덕션 [릴리스 노트](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/release-notes)를 추가했습니다. | 주요 업데이트, 릴리스 정보 | [2026년 12월 8일](https://github.com/AdobeDocs/commerce.en/commit/79b436d55a48884e5c94be317983519ef8c9511a) |
 | 사전 요구 사항, 구성 및 제한 사항을 포함하여 [Hyvä 테마](https://experienceleague.adobe.com/ko/docs/commerce/payment-services/get-started/hyva-implementation/hyva-themes) 및 [Hyvä 체크아웃](https://experienceleague.adobe.com/ko/docs/commerce/payment-services/get-started/hyva-implementation/hyva-checkout)에 대한 결제 서비스 호환성 모듈에 대한 설치 안내서를 추가했습니다. | 주요 업데이트, 새 주제 | [2026년 12월 8일](https://github.com/AdobeDocs/commerce.en/commit/61c5faf508947ee8a9452c1060ab6f4e8d15d485) |
 | Live Search 안내서의 탐색 기능이 향상되었습니다.<br/>- 연결된 개발자 리소스의 범위를 설명하기 위해 [Storefront 이벤트 개발자 설명서](https://experienceleague.adobe.com/ko/docs/commerce/live-search/developer-documentation)를 추가했습니다.<br/>- 기존 업데이트 지침을 더 쉽게 찾을 수 있도록 [Live Search 설치 또는 업데이트](https://experienceleague.adobe.com/ko/docs/commerce/live-search/install)로 이름을 변경했습니다. | 피드백, 새 주제 | [2026년 12월 8일](https://github.com/AdobeDocs/commerce.en/commit/6e56c436c13802fc9bf9f41dc111d2780cd0aca4) |
 | [Adobe Commerce Optimizer Connector 버전 1.2.2](https://experienceleague.adobe.com/ko/docs/commerce/aco-optimizer-connector/release-notes)에 대한 릴리스 정보가 추가되었습니다. | 릴리스 정보 | [2026년 12월 7일](https://github.com/AdobeDocs/commerce.en/commit/7c2f9dd19b7dd7f565d149c975b15e8b32548016) |
@@ -54,5 +57,3 @@ ht-degree: 1%
 | Adobe Commerce as a Cloud Service에 Adobe Managed Services을 포함하도록 [공유 권한](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/security/shared-responsibility) 표를 업데이트했습니다. | 주요 업데이트 | [2026년 10월 21일](https://github.com/AdobeDocs/commerce.en/commit/56bb1f5c9723842386af60afe5611c85213f4aeb) |
 | [머천다이징 규칙 개요](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/merchandising/rules/overview), [규칙 만들기 및 관리](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/merchandising/rules/add) 및 [릴리스 정보](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/release-notes)에서 모든 제품 목록 규칙 유형의 이름을 기본 검색 규칙으로 바꾸도록 머천다이징 규칙 설명서를 업데이트했습니다. 이는 관리 규칙 유형 메뉴에서 이름이 바뀐 옵션과 일치합니다. | 피드백 | [2026년 10월 16일](https://github.com/AdobeDocs/commerce.en/commit/b5c9b1b4ead9f355cd7438d3a8f1b90ac08b12d1) |
 | [머천다이징 규칙 만들기 및 관리](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)에서 [!UICONTROL Intelligent Ranking Boost]에 대해 문서화된 기본 및 범위 값을 수정했습니다. 기본값은 `50`(이전에는 `5`)이고 최대 범위는 `1000`(이전에는 `100`)입니다. | 기술 | [2026년 10월 14일](https://github.com/AdobeDocs/commerce.en/commit/07fb011b0303ebca11dd3e0948d264c72bd2422e) |
-| 권장 사항에서 품절 제품을 제외하는 [필터](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/merchandising/recommendations/filters)의 권장 사항 단위에 대한 새로운 품절 제외 필터에 대한 설명서를 추가했습니다. | 피드백, 주요 업데이트 | [2026년 10월 12일](https://github.com/AdobeDocs/commerce.en/commit/abba2327d9c678e374a94c5bc5ed091f401c8aff) |
-| 최신 [소스 log-codes.md](https://github.com/magento/commerce-data-export/blob/main/dev/tests/log-codes.md)에서 [데이터 내보내기 로그 코드 참조](https://experienceleague.adobe.com/ko/docs/commerce/saas-data-export/logs-troubleshooting/log-codes-reference)을(를) 업데이트했습니다. | 기술 | [2026년 10월 12일](https://github.com/AdobeDocs/commerce.en/commit/83acf0b6474920141c0bcc354f7c49ea7d10d29c) |
