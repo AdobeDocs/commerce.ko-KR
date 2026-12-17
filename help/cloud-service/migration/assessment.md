@@ -44,9 +44,9 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 26c68c75f9b96aeef811b4310540cc34e602266f
 workflow-type: tm+mt
-source-wordcount: '2707'
+source-wordcount: '2869'
 ht-degree: 0%
 ---
 
@@ -72,6 +72,30 @@ IMS 조직의 모든 구성원은 https://experience.adobe.com/commerce-migratio
 - 위험 예측 지표에서 계산된 마이그레이션 복잡성 등급(높음, Medium 또는 낮음)
 - 마이그레이션 계획이 필요한 가장 영향력이 큰 백엔드 및 상점 영역에 대한 우선 순위 보기
 - Adobe의 AI 개발자 도구에 대한 직접 입력으로 사용할 수 있는 각 사용자 정의 모듈에 대한 설명입니다
+
+## 마이그레이션 평가 요청
+
+마이그레이션 평가 보고서를 요청하려면 [Adobe Commerce 마이그레이션 평가 요청](https://forms.cloud.microsoft/r/PA6H3FLbJw) 양식을 작성하십시오. [!DNL Commerce on Cloud Infrastructure] 고객은 양식을 제출할 때 클라우드 프로젝트 ID를 제공해야 합니다.
+
+**클라우드 프로젝트 ID 찾기**
+
+[!DNL Adobe Commerce on Cloud Infrastructure] 고객은 [클라우드 프로젝트 ID](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/project/overview#project-overview)를 제공해야 합니다. [!DNL Adobe Commerce on-premises]명의 고객이 `N/A`에 입장할 수 있습니다.
+
+1. [[!DNL Cloud Console]](https://console.adobecommerce.com)에 로그인합니다.
+1. **[!UICONTROL All projects]** 목록에서 프로젝트를 선택하십시오.
+1. 지역 옆에 나열된 13자로 된 프로젝트 ID를 복사합니다.
+
+`magento-cloud project:list` 명령을 실행하여 프로젝트를 나열할 수도 있습니다.
+
+**IMS 조직 ID 찾기**
+
+IMS 조직 ID는 선택 사항이지만 Adobe이 평가 보고서를 조직과 연결하는 데 도움이 됩니다.
+
+1. [[!DNL Adobe Experience Cloud]](https://experience.adobe.com)에 로그인합니다.
+1. **Ctrl+i**&#x200B;을 눌러 사용자 프로필 도구 모달을 엽니다.
+1. **[!UICONTROL User Information]** 탭에서 **[!UICONTROL Current Org ID]** 값을 복사합니다.
+
+관리자는 [[!DNL Adobe Admin Console]](https://adminconsole.adobe.com) URL에서 [조직 ID를 찾을](https://experienceleague.adobe.com/ko/docs/core-services/interface/administration/organizations#view-your-organization-id)수도 있습니다.
 
 ## 마이그레이션 평가 액세스
 
