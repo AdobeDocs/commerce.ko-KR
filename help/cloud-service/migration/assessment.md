@@ -79,7 +79,7 @@ IMS 조직의 모든 구성원은 https://experience.adobe.com/commerce-migratio
 
 **클라우드 프로젝트 ID 찾기**
 
-[!DNL Adobe Commerce on Cloud Infrastructure] 고객은 [클라우드 프로젝트 ID](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/overview#project-overview)를 제공해야 합니다. [!DNL Adobe Commerce on-premises]명의 고객이 `N/A`에 입장할 수 있습니다.
+[!DNL Adobe Commerce on Cloud Infrastructure] 고객은 [클라우드 프로젝트 ID](https://experienceleague.adobe.com/ko/docs/commerce-on-cloud/user-guide/project/overview#project-overview)를 제공해야 합니다. [!DNL Adobe Commerce on-premises]명의 고객이 `N/A`에 입장할 수 있습니다.
 
 1. [[!DNL Cloud Console]](https://console.adobecommerce.com)에 로그인합니다.
 1. **[!UICONTROL All projects]** 목록에서 프로젝트를 선택하십시오.
@@ -95,7 +95,7 @@ IMS 조직 ID는 선택 사항이지만 Adobe이 평가 보고서를 조직과 �
 1. **Ctrl+i**&#x200B;을 눌러 사용자 프로필 도구 모달을 엽니다.
 1. **[!UICONTROL User Information]** 탭에서 **[!UICONTROL Current Org ID]** 값을 복사합니다.
 
-관리자는 [[!DNL Adobe Admin Console]](https://adminconsole.adobe.com) URL에서 [조직 ID를 찾을](https://experienceleague.adobe.com/en/docs/core-services/interface/administration/organizations#view-your-organization-id)수도 있습니다.
+관리자는 [[!DNL Adobe Admin Console]](https://adminconsole.adobe.com) URL에서 [조직 ID를 찾을](https://experienceleague.adobe.com/ko/docs/core-services/interface/administration/organizations#view-your-organization-id)수도 있습니다.
 
 ## 마이그레이션 평가 액세스
 
@@ -376,7 +376,7 @@ Manages custom shipping rate calculations based on customer account tier and ord
     - [스킬 및 프롬프트](https://developer.adobe.com/commerce/extensibility/developer-agent/skills-and-prompts)
     - [사용 사례](https://developer.adobe.com/commerce/extensibility/developer-agent/use-cases)
   - [App Builder 개요](https://developer.adobe.com/app-builder/docs/intro_and_overview/)
-  - [Adobe Commerce용 App Builder](https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/extensibility/adobe-developer-app-builder/introduction-to-app-builder)
+  - [Adobe Commerce용 App Builder](https://experienceleague.adobe.com/ko/docs/commerce-learn/tutorials/extensibility/adobe-developer-app-builder/introduction-to-app-builder)
   - 스타터 키트
     - [백엔드 통합 시작 키트](https://developer.adobe.com/commerce/extensibility/starter-kit/integration/)
     - [체크아웃 스타터 키트](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/)
