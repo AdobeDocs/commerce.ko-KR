@@ -4,9 +4,9 @@ description: OAuth 2.0 인증 서버 및 클라이언트를 MCP 레지스트리�
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: 22fcfefc59f343a04e289023495023c6b877f90f
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '2542'
+source-wordcount: '2548'
 ht-degree: 0%
 ---
 
@@ -72,11 +72,7 @@ ht-degree: 0%
 
 ### 환경별 엔드포인트 {#endpoints}
 
-| 서비스 | 프로덕션 | 샌드박스 |
-| --- | --- | --- |
-| 구매자 MCP 서버(에이전트) | `https://commerce-storefront.adobe.io/mcp` | `https://commerce-storefront-sandbox.adobe.io/mcp` |
-| MCP 레지스트리 GraphQL API | EU: `https://eu1.api.commerce.adobe.com/mcp-registry/api/graphql`<br>NA: `https://na1.api.commerce.adobe.com/mcp-registry/api/graphql` | `https://na1-sandbox.api.commerce.adobe.com/mcp-registry/api/graphql` |
-| MCP 인증 서버 콜백 | `https://commerce-merchandising-mcp-auth-server.adobe.io/oauth2/callback` | `https://commerce-merchandising-mcp-auth-server-sandbox.adobe.io/oauth2/callback` |
+각 지역 및 환경에 대한 구매자 MCP 서버, MCP 레지스트리 및 MCP 인증 서버 끝점에 대해서는 [지역 및 환경별 끝점](../connect.md#endpoints)을 참조하십시오.
 
 >[!TIP]
 >

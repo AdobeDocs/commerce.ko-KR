@@ -4,9 +4,9 @@ description: 결제 흐름, 구현한 구성 요소 및 예제 코드를 포함�
 role: Admin, Developer
 feature: Storefront, Integration, Payments
 recommendations: noCatalog
-source-git-commit: 8aa7320ff8a7c2c626f7e842ed21c2fd7caf0574
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '411'
+source-wordcount: '438'
 ht-degree: 0%
 ---
 
@@ -16,7 +16,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->체크아웃 및 결제 도구는 [조기 액세스](early-access.md)에 있습니다. [!DNL Adobe Commerce] 클라우드 인프라 또는 온-프레미스 및 [!DNL Adobe Commerce as a Cloud Service]에서 쇼핑객 MCP 서버를 통해 [!DNL Google Pay]을(를) 사용할 수 있습니다.
+>체크아웃 및 결제 도구는 [조기 액세스](early-access.md)에 있습니다. [!DNL Adobe Commerce]은(는) 클라우드 인프라 또는 온프레미스에서 [!DNL Google Pay]을(를), [!DNL Adobe Commerce as a Cloud Service]은(는) 북미(NA), 유럽 연합(EU), 영국(UK), 싱가포르(SG) 및 호주(AU)에서만 사용할 수 있습니다. 아직 인도(IN) 및 일본(JP)에서는 사용할 수 없습니다.
 
 ## 사전 요구 사항 {#prerequisites}
 

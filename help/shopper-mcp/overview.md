@@ -5,14 +5,12 @@ role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
 product_v2:
-  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
-    internal-label: Commerce on Prem
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
   - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
     internal-label: Commerce on Cloud
   - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
     internal-label: Commerce as a Cloud Service
-  - id: eadea719-cf89-469b-a6fd-a236a7138047
-    internal-label: Commerce
 feature_v2:
   - id: cc04bd17-78d5-5120-8c3d-1b8a57e49280
     internal-label: Integration
@@ -24,12 +22,12 @@ role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
 topic_v2:
-  - id: b5ce8718-c3af-4fdb-a1e9-fca32f83a87c
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 62592cc7a81ed0c52f9b675f069a1401e60645d6
+source-git-commit: 31b164dfe08ba149201092333671a3cb65946398
 workflow-type: tm+mt
-source-wordcount: '660'
-ht-degree: 1%
+source-wordcount: '725'
+ht-degree: 0%
 ---
 
 # 구매자 MCP 서버 개요
@@ -77,9 +75,11 @@ MCP 클라이언트는 HTTP를 통해 대상 환경에 대해 구성된 구매�
 
 | 배포 | 지원되는 영역 | 기타 지역 |
 | --- | --- | --- |
-| [!DNL Adobe Commerce as a Cloud Service] | 북미 (NA) 및 유럽 연합 (EU) | 곧 출시 예정 |
-| [!DNL Adobe Commerce Optimizer] | 북미 (NA) 및 유럽 연합 (EU) | 곧 출시 예정 |
+| [!DNL Adobe Commerce as a Cloud Service] | 북미(NA), 유럽 연합(EU), 호주(AU), 영국(UK), 싱가포르(SG), 인도(IN) 및 일본(JP) | 곧 출시 예정 |
+| [!DNL Adobe Commerce Optimizer] | 북미(NA), 유럽 연합(EU), 호주(AU), 영국(UK), 싱가포르(SG), 인도(IN) 및 일본(JP) | 곧 출시 예정 |
 | 클라우드 인프라 또는 온프레미스의 [!DNL Adobe Commerce] | 북미 (NA) | 모든 지역은 북아메리카로 향합니다 |
+
+체크아웃 및 결제 도구는 북미(NA), 유럽 연합(EU), 영국(UK), 싱가포르(SG) 및 호주(AU)에서만 조기 액세스가 가능합니다. 인도(IN) 및 일본(JP)에서는 아직 사용할 수 없으며 조기 액세스에도 사용할 수 없습니다. [조기 액세스](early-access.md#regions)를 참조하세요.
 
 ## 시작하기 {#get-started}
 

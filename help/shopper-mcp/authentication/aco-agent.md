@@ -4,9 +4,9 @@ description: MCP 레지스트리를 사용하여 AI 에이전트를 온보딩하
 role: Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '1085'
+source-wordcount: '1091'
 ht-degree: 0%
 ---
 
@@ -23,7 +23,7 @@ ht-degree: 0%
 - 비밀 관리자와 같은 비밀(에이전트 API 키)을 저장할 위치가 있습니다.
 - 판매자의 테넌트 ID(`X-Environment-Id`)와 보기 ID(`X-View-Id`)가 있습니다.
 
-구매자 MCP 서버 및 MCP 레지스트리 URL에 대해서는 [환경별 끝점](aco-merchant.md#endpoints)을 참조하십시오.
+구매자 MCP 서버 및 MCP 레지스트리 URL에 대해서는 [끝점 가져오기](../connect.md#get-endpoint) 및 [지역 및 환경별 끝점 가져오기](../connect.md#endpoints)를 참조하십시오.
 
 ## 1단계: 에이전트 등록 {#register-agent}
 

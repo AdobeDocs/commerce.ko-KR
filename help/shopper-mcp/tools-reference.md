@@ -4,9 +4,9 @@ description: Shopper MCP Server가 제공하는 제품 검색, 장바구니 관�
 role: Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f67470cdd954f660eb4cb0b6e591aff2a88206dc
+source-git-commit: afadc9ce864a922e23ec7931137ee6442e2d87e5
 workflow-type: tm+mt
-source-wordcount: '966'
+source-wordcount: '997'
 ht-degree: 0%
 ---
 
@@ -48,7 +48,7 @@ MCP 레지스트리에 OAuth 2.0 클라이언트가 있는 테넌트의 경우 �
 
 ## 체크아웃 및 결제 {#checkout}
 
-체크아웃 및 결제 도구는 [조기 액세스](early-access.md)에 있습니다.
+체크아웃 및 결제 도구는 북미(NA), 유럽 연합(EU), 영국(UK), 싱가포르(SG) 및 호주(AU)에서만 [조기 액세스](early-access.md)할 수 있습니다. 인도(IN) 및 일본(JP)에서는 아직 사용할 수 없습니다. [지역 가용성](early-access.md#regions)을 참조하세요.
 
 | 도구 | 목적 | 종속성 또는 메모 |
 | --- | --- | --- |

@@ -16,9 +16,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b02fb8e31f4a25cff9e52f64a64812f30d6858b8
+source-git-commit: 9c8173bb695ca408e0a128ab7315b837cf026fa5
 workflow-type: tm+mt
-source-wordcount: '2009'
+source-wordcount: '2059'
 ht-degree: 0%
 ---
 # AEM Assets 통합 릴리스 노트
@@ -48,6 +48,14 @@ _2025년 2월 11일_
 ![새 문제](../assets/new.svg) 이제 판매자는 제품 및 범주에 대한 이미지를 동기화할 수 있습니다.
 
 +++
+
+## v1.4.13
+
+_2026년 12월 14일_
+
+[!BADGE 지원됨]{type=Informative tooltip="지원됨"} Adobe Commerce 버전 2.4.6 이상 릴리스.
+
+![문제 해결](../assets/fix.svg)<!-- Issue ACAP-1368 --> 이미지에 할당된 이미지 역할이 없는 경우 [!DNL AEM Assets]에서 이미지를 삭제해도 [!DNL Catalog Service]에서 제거되지 않는 문제가 해결되었습니다. 이러한 삭제 작업은 이제 [!DNL Catalog Service]에 동기화되므로 이미지가 더 이상 상점 앞에 나타나지 않습니다.
 
 ## v1.4.12
 

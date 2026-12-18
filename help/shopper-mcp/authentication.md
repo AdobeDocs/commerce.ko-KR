@@ -4,9 +4,9 @@ description: 쇼핑객이 AI 에이전트에서 [!DNL Adobe Commerce] 계정에 
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: 0a91b6c66de4d395b5fcda90166e63c2570c9304
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '1581'
+source-wordcount: '1591'
 ht-degree: 3%
 ---
 
@@ -177,7 +177,7 @@ OAuth 2.0 클라이언트는 구매자에 대한 액세스를 요청하는 애�
 
 구매자 MCP를 비활성화하려면 **[!UICONTROL Deactivate]**&#x200B;을(를) 클릭합니다.  비활성화해도 레지스트리에서 스토어가 제거되지 않습니다.
 
-Commerce Services Connector 환경은 프로덕션 키는 프로덕션에, 샌드박스 키는 샌드박스에 게시하는 레지스트리를 결정합니다.
+Commerce Services Connector 환경은 프로덕션 키는 프로덕션에, 샌드박스 키는 샌드박스에 게시하는 레지스트리를 결정합니다. 레지스트리 끝점에 대해서는 [지역 및 환경별 끝점](connect.md#endpoints)을 참조하십시오.
 
 ## 5단계: 설정 확인 {#verify}
 
