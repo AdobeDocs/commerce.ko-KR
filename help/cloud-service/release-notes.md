@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 6ccccc38ed86267d53fd616c7d6642d349f196bb
+source-git-commit: b0a506bd392994328eb77988beb49add93df482c
 workflow-type: tm+mt
-source-wordcount: '11742'
+source-wordcount: '12686'
 ht-degree: 0%
 ---
 # 릴리스 정보
@@ -82,7 +82,145 @@ ht-degree: 0%
 
 자세한 내용은 Adobe 통합 환경의 [Commerce 관리자](https://experienceleague.adobe.com/ko/docs/commerce-admin/start/admin/admin-unified-experience)를 참조하세요.
 
-## 2026년 12월 - 릴리스 #2 {#latest}
+## 2027년 1월 - 릴리스 #1 {#latest}
+
+[!BADGE 샌드박스]{type=Caution tooltip="나열된 항목은 현재 샌드박스 환경에서만 사용할 수 있습니다. Adobe은 프로덕션 환경에서 릴리스를 사용하기 전에 예정된 변경 사항을 테스트할 시간을 제공하기 위해 먼저 샌드박스 환경에서 새 릴리스를 사용할 수 있도록 합니다."}
+
+<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+
+다음 항목은 2027년 1월 5일에 샌드박스 환경에 릴리스되었습니다.
+
+>[!BEGINSHADEBOX]
+
+
+### 비공개 카탈로그 보기에 대한 자신의 공개 키 추가
+
+새 **[!UICONTROL Public Access Keys]** 페이지를 사용하면 자신의 공개 키를 추가하고 카탈로그 보기에 할당할 수 있으므로 Commerce 외부에서 생성하고 관리하는 RSA 키 쌍을 사용하여 [비공개 카탈로그 보기](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/setup/restricted-access-keys)에 액세스할 수 있습니다. <!-- COMOPT-2946 -->
+
+### 위시리스트에서 품절 제품 허용
+
+새로운 **[!UICONTROL Allow Out-of-Stock Products in Wish Lists]** 설정을 사용하면 구매자가 상점 앞의 다른 곳에서 품절 제품을 표시하지 않고 품절 제품을 희망 목록에 저장할 수 있습니다. <!-- ACCS-2409 -->
+
+이 설정을 사용하려면 [!UICONTROL Stores] > [!UICONTROL Settings] > [!UICONTROL Configuration] > [!UICONTROL Customers] > [!UICONTROL Wish List] > [!UICONTROL General Options]&#x200B;(으)로 이동하고 **[!UICONTROL Allow Out-of-Stock Products in Wish Lists]**&#x200B;을(를) **예**(으)로 설정합니다.
+
+### 상점에서 선택한 주문 항목 취소
+
+새로운 `cancelOrderItems` GraphQL 돌연변이로 인해 로그인한 고객이 자신의 주문에 따라 선택한 항목을 취소할 수 있습니다. <!-- ACCS-2447 -->
+
+이 돌연변이를 사용하려면 스토어에 대해 [주문 취소](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/shopper-tools/cancel-allow)를 사용하도록 설정해야 합니다.
+
+### 미지급 송장 생성 및 외부 지급 기록
+
+이제 결제를 캡처하지 않고 **보류 중** 상태의 송장을 만든 다음 Commerce 외부에서 수집한 후 결제를 기록할 수 있습니다. <!-- ACCS-2227 -->
+
+* 미지급 송장을 만들려면 `POST /V1/order/:orderId/invoice` 요청에서 `deferred_payment`을(를) `true`(으)로 설정하십시오. 이 설정은 `capture: true`을(를) 재정의합니다.
+
+  ```json
+  {
+    "capture": true,
+    "arguments": {
+      "extension_attributes": {
+        "deferred_payment": true
+      }
+    }
+  }
+  ```
+
+* 결제를 수집한 후 `POST /V1/invoices/:invoiceId/capture` 요청을 금액 없이 보냅니다. Commerce은 전체 송장 금액에 대한 지급을 기록하고 지급 공급업체에 연락하지 않고 송장, 주문 및 지급 합계를 업데이트합니다.
+
+### 이벤트 순서로 관리자 사용자 식별
+
+이제 이벤트 구독에는 변경한 관리자의 사용자 이름과 이메일이 포함될 수 있습니다. `context_admin_user.get_username` 및 `context_admin_user.get_email`을(를) [컨텍스트 필드](https://developer.adobe.com/commerce/extensibility/events/context-fields) 원본으로 사용합니다(예: `observer.sales_order_save_after` 및 `observer.sales_order_status_history_save_after` 구독). <!-- ACCS-1889 -->
+
+### GraphQL을 통해 주문 편집 체인 검색
+
+`customer.order_chains` GraphQL 쿼리가 고객의 주문 편집 체인을 반환합니다. 체인은 원래 주문이며 모든 주문은 여기에서 편집됩니다. <!-- ACCS-2226 -->
+
+`OrderChain`에 포함된 항목:
+
+* `anchor_number`, `order_count` 및 `order_numbers`은(는) 원래 주문을 식별하고 체인에 주문을 나열합니다.
+* `items`은(는) 주문, 송장 발행, 배송 및 환불된 수량과 함께 체인의 모든 주문에 걸쳐 라인 품목을 통합합니다. <!-- ACCS-2248 -->
+* `current_order_number`과(와) `current_order`은(는) 체인에서 가장 최신 순서를 반환하고 `original_order`은(는) 원래 순서를 반환하며 `orders`은(는) 가장 오래된 순서부터 체인의 모든 순서를 반환합니다. <!-- ACCS-2318 -->
+* `totals`은(는) 체인의 모든 주문에서 집계된 판매 합계를 반환합니다. <!-- ACCS-2226 -->
+
+B2B 회사 사용자의 경우 `order_chains` 및 `chain_totals`은(는) `customer.orders` 쿼리와 동일한 회사 주문 표시 규칙을 따릅니다. <!-- ACCS-2318, ACCS-2362 -->
+
+>[!IMPORTANT]
+>
+>이 기능은 기본적으로 비활성화되어 있습니다. 활성화하려면 Adobe Commerce 고객 성공 관리자에게 문의하거나 지원 티켓을 만드십시오.
+
+### REST를 통해 기타 반환 사유 저장
+
+이제 `POST /V1/returns` 및 `PUT /V1/returns/:id` REST 끝점이 반환 항목에 대해 `reason_other`을(를) 수락하고 반환합니다. 이 필드에는 항목의 이유가 **기타**&#x200B;인 경우 반환을 설명하는 텍스트가 저장됩니다. <!-- ACCS-2348 -->
+
+### AI 상담원의 올바른 로그인 페이지로 쇼핑객 보내기
+
+이제 [!DNL Commerce Shopper MCP Server]이(가) 각 스토어 보기의 로그인 URL을 수신하므로 AI 에이전트는 쇼핑객을 자신의 계정이 있는 웹 사이트의 로그인 페이지로 보냅니다. [상점 설정 구성](/help/shopper-mcp/authentication.md#storefront-settings)을 참조하세요. <!-- AGENTCOM-2780 -->
+
+### 체크박스에 대한 사용자 정의 수량 설정 및 다중 선택 번들 옵션
+
+이제 [!DNL Commerce Admin]에서 **[!UICONTROL Checkbox]** 및 **[!UICONTROL Multiple Select]** 번들 옵션에서 선택할 **[!UICONTROL User Defined]**&#x200B;을(를) 선택할 수 있습니다. 그런 다음 쇼핑객이 `addProductsToCart` GraphQL 돌연변이가 있는 장바구니에 번들을 추가할 때 선택한 각 제품의 수량을 설정할 수 있습니다. <!-- ACCS-2500 -->
+
+>[!IMPORTANT]
+>
+>이 기능은 기본적으로 비활성화되어 있습니다. 활성화하려면 Adobe Commerce 고객 성공 관리자에게 문의하거나 지원 티켓을 만드십시오.
+
+### 관리 그리드에 메모 사용자 지정 특성 표시
+
+이제 [!DNL Admin UI SDK] 앱에서 [메모 사용자 지정 특성 눈금 열](https://developer.adobe.com/commerce/extensibility/admin-ui-sdk/extension-points/v2/credit-memo/custom-attribute-grid-columns)을 사용하여 메모 눈금에 메모 사용자 지정 특성을 표시할 수 있습니다. <!-- ACCS-2157 -->
+
+이러한 열을 필터링하려면 기본적으로 비활성화되어 있는 대변 메모 사용자 정의 속성 필터링이 필요합니다. 활성화하려면 Adobe Commerce 고객 성공 관리자에게 문의하거나 지원 티켓을 만드십시오.
+
+### 뉴스레터 구독 이벤트 구독
+
+이제 `observer.newsletter_subscriber_save_after` 이벤트를 구독하여 뉴스레터 구독자 변경 내용을 받을 수 있습니다. 이벤트 페이로드에 `subscriber_id`, `store_id`, `customer_id`, `subscriber_email`, `subscriber_status` 및 `change_status_at`이(가) 포함됩니다. <!-- ACCS-2186 -->
+
+암호 및 토큰과 같은 이벤트 페이로드의 중요한 값은 클라우드 인프라 및 온프레미스의 [!DNL Adobe Commerce]과(와) 같은 방식으로 [마스크](https://developer.adobe.com/commerce/extensibility/events/module-development#mask-sensitive-data-in-event-payloads)됩니다.
+
+### 관리자 주문에 대한 장바구니 통화 전환
+
+새 `PUT /V1/carts/:cartId/currency` 관리자 REST 끝점은 장바구니를 관리자 **[!UICONTROL Create New Order]** 페이지의 통화 선택기와 같은 해당 저장소에 허용되는 다른 통화로 전환합니다. <!-- ACCS-2316 -->
+
+```json
+{
+  "currencyCode": "EUR"
+}
+```
+
+### 주문 항목 사용자 지정 속성 업데이트
+
+새 `POST /V1/orders/items/:itemId/customAttributes` REST 끝점은 기존 주문 항목에서 사용자 지정 특성을 추가, 업데이트 또는 제거합니다. <!-- ACCS-2304 -->
+
+* 특성을 `customAttributes` 배열로 보냅니다. 속성은 `attribute_code`에 의해 일치하며 요청에 없는 속성은 유지됩니다.
+* 속성을 제거하려면 빈 값을 전송하십시오.
+
+### 개선 사항 및 버그 수정
+
+이 릴리스에는 다음과 같은 개선 사항, 최적화 및 버그 수정이 포함되어 있습니다.
+
+* 이제 `ProductReview` GraphQL 형식에 `product_sku`, `product_name` 및 `product_url_key`이(가) 포함됩니다. <!-- ACCS-2291 -->
+
+* 스토어에 대해 재고 보충 또는 가격 알림을 사용하지 않도록 설정한 경우 `subscribeProductAlertStock` 및 `subscribeProductAlertPrice` GraphQL 돌연변이가 오류를 반환합니다. <!-- ACCS-2450 -->
+
+* `customer.orders` 및 `guestOrder`과(와) 같이 많은 주문 또는 항목을 반환하는 GraphQL 주문 쿼리의 성능이 개선되었습니다. <!-- ACCS-2531 -->
+
+* 특수 문자가 포함된 웹 사이트, 스토어 및 스토어 보기 이름을 저장하는 데 발생하는 문제가 해결되었습니다. <!-- ACCS-2558 -->
+
+* 이제 제품이 웹 사이트에 할당되지 않은 경우 REST API를 통해 제품을 장바구니에 추가할 수 없습니다.
+
+* 스토어의 루트 카테고리를 변경하면 오류가 반환되는 문제가 해결되었습니다. <!-- PR #2196 (no ticket) -->
+
+* 많은 옵션과 선택 사항이 포함된 번들 제품을 저장하지 못하는 문제가 해결되었습니다. <!-- ACCS-2553 -->
+
+* 구성 가능한 제품을 삭제하면 숨겨진 항목, 잘못된 수량 및 합계가 있는 카트가 남아서 체크아웃이 차단되는 문제를 해결했습니다. <!-- ACCS-2585, AC-20513 -->
+
+* 협상 가능한 견적에 포함된 제품 삭제를 개선했습니다. <!-- ACCS-2585, AC-20514 -->
+
+{{accs-release}}
+
+>[!ENDSHADEBOX]
+
+## 2026년 12월 - 릴리스 #2
 
 <!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
