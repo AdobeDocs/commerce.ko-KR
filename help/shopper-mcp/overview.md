@@ -60,7 +60,7 @@ MCP 클라이언트는 HTTP를 통해 대상 환경에 대해 구성된 구매�
 
 다음 비디오는 Shopper MCP Server를 사용하여 한 번의 대화에서 제품 검색, 장바구니 관리 및 체크아웃을 함께 수행하는 데모 쇼핑 도우미를 보여 줍니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492285)
+>[!VIDEO](https://video.tv.adobe.com/v/3492319?captions=kor)
 
 ## 배포별 가용성 {#availability}
 
