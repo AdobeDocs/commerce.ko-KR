@@ -5,7 +5,7 @@ feature-set: Commerce
 feature: App Builder, GraphQL, Integration, Saas
 role: Admin, Developer, User, Leader
 level: Beginner
-badgeSaas: label="SaaS만" type="Positive" url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce as a Cloud Service 및 Adobe Commerce Optimizer 프로젝트에만 적용됩니다(Adobe 관리 SaaS 인프라)."
+badgeSaas: label="SaaS만" type="Positive" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce as a Cloud Service 및 Adobe Commerce Optimizer 프로젝트에만 적용됩니다(Adobe 관리 SaaS 인프라)."
 exl-id: cf06dec6-8d6b-413e-9977-df88373c188e
 nudge: true
 autotag-review: '2026-06-18T16:04:15.842Z'
@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 6ccccc38ed86267d53fd616c7d6642d349f196bb
+source-git-commit: b0a506bd392994328eb77988beb49add93df482c
 workflow-type: tm+mt
-source-wordcount: '11742'
+source-wordcount: '12686'
 ht-degree: 0%
 ---
 # 릴리스 정보
@@ -72,7 +72,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->Adobe Commerce 온-프레미스 또는 Adobe Commerce 온-클라우드 인프라를 사용하는 경우 [Adobe Commerce 릴리스 노트](https://experienceleague.adobe.com/ko/docs/commerce-operations/release/notes/overview)를 참조하십시오.
+>Adobe Commerce 온-프레미스 또는 Adobe Commerce 온-클라우드 인프라를 사용하는 경우 [Adobe Commerce 릴리스 노트](https://experienceleague.adobe.com/en/docs/commerce-operations/release/notes/overview)를 참조하십시오.
 
 ## 관리자 UI 변경 사항
 
@@ -80,9 +80,147 @@ ht-degree: 0%
 
 각 관리자 경험에는 자체 URL이 있습니다. Commerce Cloud Manager의 인스턴스 링크는 기본적으로 **[!UICONTROL Admin URL (Unified Shell UI)]**&#x200B;을(를) 사용하여 새 Commerce 관리 환경을 엽니다. 클래식 UI는 계속 지원되므로 새로운 환경에 적응하는 동안 익숙한 워크플로를 계속 사용할 수 있습니다. 클래식 UI를 사용하려면 인스턴스 세부 정보 패널을 열고 **[!UICONTROL Admin URL (Classic UI)]**&#x200B;을(를) 선택합니다. 기존 관리자 URL 및 책갈피는 클래식 UI를 계속 엽니다.
 
-자세한 내용은 Adobe 통합 환경의 [Commerce 관리자](https://experienceleague.adobe.com/ko/docs/commerce-admin/start/admin/admin-unified-experience)를 참조하세요.
+자세한 내용은 Adobe 통합 환경의 [Commerce 관리자](https://experienceleague.adobe.com/en/docs/commerce-admin/start/admin/admin-unified-experience)를 참조하세요.
 
-## 2026년 12월 - 릴리스 #2 {#latest}
+## 2027년 1월 - 릴리스 #1 {#latest}
+
+[!BADGE 샌드박스]{type=Caution tooltip="나열된 항목은 현재 샌드박스 환경에서만 사용할 수 있습니다. Adobe은 프로덕션 환경에서 릴리스를 사용하기 전에 예정된 변경 사항을 테스트할 시간을 제공하기 위해 먼저 샌드박스 환경에서 새 릴리스를 사용할 수 있도록 합니다."}
+
+<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+
+다음 항목은 2027년 1월 5일에 샌드박스 환경에 릴리스되었습니다.
+
+>[!BEGINSHADEBOX]
+
+
+### 비공개 카탈로그 보기에 대한 자신의 공개 키 추가
+
+새 **[!UICONTROL Public Access Keys]** 페이지를 사용하면 자신의 공개 키를 추가하고 카탈로그 보기에 할당할 수 있으므로 Commerce 외부에서 생성하고 관리하는 RSA 키 쌍을 사용하여 [비공개 카탈로그 보기](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/restricted-access-keys)에 액세스할 수 있습니다. <!-- COMOPT-2946 -->
+
+### 위시리스트에서 품절 제품 허용
+
+새로운 **[!UICONTROL Allow Out-of-Stock Products in Wish Lists]** 설정을 사용하면 구매자가 상점 앞의 다른 곳에서 품절 제품을 표시하지 않고 품절 제품을 희망 목록에 저장할 수 있습니다. <!-- ACCS-2409 -->
+
+이 설정을 사용하려면 [!UICONTROL Stores] > [!UICONTROL Settings] > [!UICONTROL Configuration] > [!UICONTROL Customers] > [!UICONTROL Wish List] > [!UICONTROL General Options]&#x200B;(으)로 이동하고 **[!UICONTROL Allow Out-of-Stock Products in Wish Lists]**&#x200B;을(를) **예**(으)로 설정합니다.
+
+### 상점에서 선택한 주문 항목 취소
+
+새로운 `cancelOrderItems` GraphQL 돌연변이로 인해 로그인한 고객이 자신의 주문에 따라 선택한 항목을 취소할 수 있습니다. <!-- ACCS-2447 -->
+
+이 돌연변이를 사용하려면 스토어에 대해 [주문 취소](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/shopper-tools/cancel-allow)를 사용하도록 설정해야 합니다.
+
+### 미지급 송장 생성 및 외부 지급 기록
+
+이제 결제를 캡처하지 않고 **보류 중** 상태의 송장을 만든 다음 Commerce 외부에서 수집한 후 결제를 기록할 수 있습니다. <!-- ACCS-2227 -->
+
+* 미지급 송장을 만들려면 `POST /V1/order/:orderId/invoice` 요청에서 `deferred_payment`을(를) `true`(으)로 설정하십시오. 이 설정은 `capture: true`을(를) 재정의합니다.
+
+  ```json
+  {
+    "capture": true,
+    "arguments": {
+      "extension_attributes": {
+        "deferred_payment": true
+      }
+    }
+  }
+  ```
+
+* 결제를 수집한 후 `POST /V1/invoices/:invoiceId/capture` 요청을 금액 없이 보냅니다. Commerce은 전체 송장 금액에 대한 지급을 기록하고 지급 공급업체에 연락하지 않고 송장, 주문 및 지급 합계를 업데이트합니다.
+
+### 이벤트 순서로 관리자 사용자 식별
+
+이제 이벤트 구독에는 변경한 관리자의 사용자 이름과 이메일이 포함될 수 있습니다. `context_admin_user.get_username` 및 `context_admin_user.get_email`을(를) [컨텍스트 필드](https://developer.adobe.com/commerce/extensibility/events/context-fields) 원본으로 사용합니다(예: `observer.sales_order_save_after` 및 `observer.sales_order_status_history_save_after` 구독). <!-- ACCS-1889 -->
+
+### GraphQL을 통해 주문 편집 체인 검색
+
+`customer.order_chains` GraphQL 쿼리가 고객의 주문 편집 체인을 반환합니다. 체인은 원래 주문이며 모든 주문은 여기에서 편집됩니다. <!-- ACCS-2226 -->
+
+`OrderChain`에 포함된 항목:
+
+* `anchor_number`, `order_count` 및 `order_numbers`은(는) 원래 주문을 식별하고 체인에 주문을 나열합니다.
+* `items`은(는) 주문, 송장 발행, 배송 및 환불된 수량과 함께 체인의 모든 주문에 걸쳐 라인 품목을 통합합니다. <!-- ACCS-2248 -->
+* `current_order_number`과(와) `current_order`은(는) 체인에서 가장 최신 순서를 반환하고 `original_order`은(는) 원래 순서를 반환하며 `orders`은(는) 가장 오래된 순서부터 체인의 모든 순서를 반환합니다. <!-- ACCS-2318 -->
+* `totals`은(는) 체인의 모든 주문에서 집계된 판매 합계를 반환합니다. <!-- ACCS-2226 -->
+
+B2B 회사 사용자의 경우 `order_chains` 및 `chain_totals`은(는) `customer.orders` 쿼리와 동일한 회사 주문 표시 규칙을 따릅니다. <!-- ACCS-2318, ACCS-2362 -->
+
+>[!IMPORTANT]
+>
+>이 기능은 기본적으로 비활성화되어 있습니다. 활성화하려면 Adobe Commerce 고객 성공 관리자에게 문의하거나 지원 티켓을 만드십시오.
+
+### REST를 통해 기타 반환 사유 저장
+
+이제 `POST /V1/returns` 및 `PUT /V1/returns/:id` REST 끝점이 반환 항목에 대해 `reason_other`을(를) 수락하고 반환합니다. 이 필드에는 항목의 이유가 **기타**&#x200B;인 경우 반환을 설명하는 텍스트가 저장됩니다. <!-- ACCS-2348 -->
+
+### AI 상담원의 올바른 로그인 페이지로 쇼핑객 보내기
+
+이제 [!DNL Commerce Shopper MCP Server]이(가) 각 스토어 보기의 로그인 URL을 수신하므로 AI 에이전트는 쇼핑객을 자신의 계정이 있는 웹 사이트의 로그인 페이지로 보냅니다. [상점 설정 구성](/help/shopper-mcp/authentication.md#storefront-settings)을 참조하세요. <!-- AGENTCOM-2780 -->
+
+### 체크박스에 대한 사용자 정의 수량 설정 및 다중 선택 번들 옵션
+
+이제 [!DNL Commerce Admin]에서 **[!UICONTROL Checkbox]** 및 **[!UICONTROL Multiple Select]** 번들 옵션에서 선택할 **[!UICONTROL User Defined]**&#x200B;을(를) 선택할 수 있습니다. 그런 다음 쇼핑객이 `addProductsToCart` GraphQL 돌연변이가 있는 장바구니에 번들을 추가할 때 선택한 각 제품의 수량을 설정할 수 있습니다. <!-- ACCS-2500 -->
+
+>[!IMPORTANT]
+>
+>이 기능은 기본적으로 비활성화되어 있습니다. 활성화하려면 Adobe Commerce 고객 성공 관리자에게 문의하거나 지원 티켓을 만드십시오.
+
+### 관리 그리드에 메모 사용자 지정 특성 표시
+
+이제 [!DNL Admin UI SDK] 앱에서 [메모 사용자 지정 특성 눈금 열](https://developer.adobe.com/commerce/extensibility/admin-ui-sdk/extension-points/v2/credit-memo/custom-attribute-grid-columns)을 사용하여 메모 눈금에 메모 사용자 지정 특성을 표시할 수 있습니다. <!-- ACCS-2157 -->
+
+이러한 열을 필터링하려면 기본적으로 비활성화되어 있는 대변 메모 사용자 정의 속성 필터링이 필요합니다. 활성화하려면 Adobe Commerce 고객 성공 관리자에게 문의하거나 지원 티켓을 만드십시오.
+
+### 뉴스레터 구독 이벤트 구독
+
+이제 `observer.newsletter_subscriber_save_after` 이벤트를 구독하여 뉴스레터 구독자 변경 내용을 받을 수 있습니다. 이벤트 페이로드에 `subscriber_id`, `store_id`, `customer_id`, `subscriber_email`, `subscriber_status` 및 `change_status_at`이(가) 포함됩니다. <!-- ACCS-2186 -->
+
+암호 및 토큰과 같은 이벤트 페이로드의 중요한 값은 클라우드 인프라 및 온프레미스의 [!DNL Adobe Commerce]과(와) 같은 방식으로 [마스크](https://developer.adobe.com/commerce/extensibility/events/module-development#mask-sensitive-data-in-event-payloads)됩니다.
+
+### 관리자 주문에 대한 장바구니 통화 전환
+
+새 `PUT /V1/carts/:cartId/currency` 관리자 REST 끝점은 장바구니를 관리자 **[!UICONTROL Create New Order]** 페이지의 통화 선택기와 같은 해당 저장소에 허용되는 다른 통화로 전환합니다. <!-- ACCS-2316 -->
+
+```json
+{
+  "currencyCode": "EUR"
+}
+```
+
+### 주문 항목 사용자 지정 속성 업데이트
+
+새 `POST /V1/orders/items/:itemId/customAttributes` REST 끝점은 기존 주문 항목에서 사용자 지정 특성을 추가, 업데이트 또는 제거합니다. <!-- ACCS-2304 -->
+
+* 특성을 `customAttributes` 배열로 보냅니다. 속성은 `attribute_code`에 의해 일치하며 요청에 없는 속성은 유지됩니다.
+* 속성을 제거하려면 빈 값을 전송하십시오.
+
+### 개선 사항 및 버그 수정
+
+이 릴리스에는 다음과 같은 개선 사항, 최적화 및 버그 수정이 포함되어 있습니다.
+
+* 이제 `ProductReview` GraphQL 형식에 `product_sku`, `product_name` 및 `product_url_key`이(가) 포함됩니다. <!-- ACCS-2291 -->
+
+* 스토어에 대해 재고 보충 또는 가격 알림을 사용하지 않도록 설정한 경우 `subscribeProductAlertStock` 및 `subscribeProductAlertPrice` GraphQL 돌연변이가 오류를 반환합니다. <!-- ACCS-2450 -->
+
+* `customer.orders` 및 `guestOrder`과(와) 같이 많은 주문 또는 항목을 반환하는 GraphQL 주문 쿼리의 성능이 개선되었습니다. <!-- ACCS-2531 -->
+
+* 특수 문자가 포함된 웹 사이트, 스토어 및 스토어 보기 이름을 저장하는 데 발생하는 문제가 해결되었습니다. <!-- ACCS-2558 -->
+
+* 이제 제품이 웹 사이트에 할당되지 않은 경우 REST API를 통해 제품을 장바구니에 추가할 수 없습니다.
+
+* 스토어의 루트 카테고리를 변경하면 오류가 반환되는 문제가 해결되었습니다. <!-- PR #2196 (no ticket) -->
+
+* 많은 옵션과 선택 사항이 포함된 번들 제품을 저장하지 못하는 문제가 해결되었습니다. <!-- ACCS-2553 -->
+
+* 구성 가능한 제품을 삭제하면 숨겨진 항목, 잘못된 수량 및 합계가 있는 카트가 남아서 체크아웃이 차단되는 문제를 해결했습니다. <!-- ACCS-2585, AC-20513 -->
+
+* 협상 가능한 견적에 포함된 제품 삭제를 개선했습니다. <!-- ACCS-2585, AC-20514 -->
+
+{{accs-release}}
+
+>[!ENDSHADEBOX]
+
+## 2026년 12월 - 릴리스 #2
 
 <!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
@@ -134,14 +272,14 @@ ht-degree: 0%
 
 `createCompareList`, `addProductsToCompareList` 및 `assignCompareListToCustomer` GraphQL 돌연변이는 이제 로그인한 고객에 대해 최근에 비교한 제품을 기록하므로 이러한 제품은 관리자 만들기 순서에도 표시됩니다. <!-- ACCS-2333 -->
 
-이 기능을 사용하려면 [보고서를 사용](https://experienceleague.adobe.com/ko/docs/commerce-admin/config/general/reports)해야 합니다. [!UICONTROL Stores] > [!UICONTROL Configuration] > [!UICONTROL General] > [!UICONTROL Reports] > [!UICONTROL General Options]&#x200B;(으)로 이동하여 다음 설정을 확인하십시오.
+이 기능을 사용하려면 [보고서를 사용](https://experienceleague.adobe.com/en/docs/commerce-admin/config/general/reports)해야 합니다. [!UICONTROL Stores] > [!UICONTROL Configuration] > [!UICONTROL General] > [!UICONTROL Reports] > [!UICONTROL General Options]&#x200B;(으)로 이동하여 다음 설정을 확인하십시오.
 
 * **[!UICONTROL Enable Reports]**&#x200B;을(를) **[!UICONTROL Yes]**(으)로 설정
 * **[!UICONTROL Enable "Add Product To Compare List" Report]**&#x200B;을(를) **[!UICONTROL Yes]**(으)로 설정
 
 ### 개별 쿠폰에 대한 만료 날짜 설정
 
-특정 쿠폰을 사용하는 장바구니 가격 규칙은 이제 [각 쿠폰 코드에 대한 만료 날짜](https://experienceleague.adobe.com/ko/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-coupon#coupon-expiration-dates)를 설정할 수 있습니다. <!-- CCSAAS-5883 -->
+특정 쿠폰을 사용하는 장바구니 가격 규칙은 이제 [각 쿠폰 코드에 대한 만료 날짜](https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-coupon#coupon-expiration-dates)를 설정할 수 있습니다. <!-- CCSAAS-5883 -->
 
 쿠폰 만료 날짜를 사용하려면 장바구니 가격 규칙에서 **[!UICONTROL Use individual coupon expiration dates]**&#x200B;을(를) 켜세요. 이 옵션은 쿠폰 코드를 자동 생성하지 않는 [!UICONTROL Specific Coupon] 규칙에 사용할 수 있습니다.
 
@@ -268,7 +406,7 @@ ht-degree: 0%
 
 ### 제품 리뷰
 
-이제 [!DNL Adobe Commerce as a Cloud Service]에 대해 [제품 리뷰](https://experienceleague.adobe.com/ko/docs/commerce-admin/marketing/merchandising/product-reviews/product-reviews)을 사용할 수 있습니다. <!-- ACCS-2277, ACCS-432 -->
+이제 [!DNL Adobe Commerce as a Cloud Service]에 대해 [제품 리뷰](https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/merchandising/product-reviews/product-reviews)을 사용할 수 있습니다. <!-- ACCS-2277, ACCS-432 -->
 
 제품 리뷰는 기본적으로 비활성화되어 있습니다. 검토를 사용하려면 [!UICONTROL Stores] > [!UICONTROL Configuration] > [!UICONTROL Catalog] > [!UICONTROL Catalog] > [!UICONTROL Product Reviews]&#x200B;(으)로 이동하고 [!UICONTROL Use System Value] 확인란의 선택을 취소한 다음 [!UICONTROL Enabled]을(를) **예**(으)로 설정하십시오.
 
@@ -373,7 +511,7 @@ ht-degree: 0%
 
 이 릴리스에는 다음과 같은 개선 사항, 최적화 및 버그 수정이 포함되어 있습니다.
 
-* GraphQL 제품 쿼리에서 이미지 역할 없이 [!DNL AEM Assets] 제품 이미지가 반환되던 문제를 해결했습니다. 이 수정 전에 내보낸 제품에 대한 이미지 역할을 복원하려면 [제품 데이터 피드를 다시 동기화](https://experienceleague.adobe.com/ko/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status#manage-failed-exports)하십시오. <!-- ACCS-2180 -->
+* GraphQL 제품 쿼리에서 이미지 역할 없이 [!DNL AEM Assets] 제품 이미지가 반환되던 문제를 해결했습니다. 이 수정 전에 내보낸 제품에 대한 이미지 역할을 복원하려면 [제품 데이터 피드를 다시 동기화](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status#manage-failed-exports)하십시오. <!-- ACCS-2180 -->
 
 * 주문 항목에 사용자 지정 옵션이 있을 때 GraphQL 주문 응답의 `selected_options`에서 색상 또는 크기와 같이 구성 가능한 제품 옵션이 누락되는 문제를 해결했습니다. <!-- CCSAAS-5722 -->
 
@@ -419,7 +557,7 @@ ht-degree: 0%
 
 [`POST /V1/creditmemo/refund` REST 끝점](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/store-credit)은(는) 이제 고객의 스토어 크레딧으로 대변 메모의 전부 또는 일부를 환불하는 선택적 `extension_attributes.refund_to_store_credit_amount` 필드를 수락합니다.<!-- ACCS-2068 -->
 
-두 개의 [새 관리자 역할 권한](https://experienceleague.adobe.com/ko/docs/commerce-admin/customers/customer-accounts/store-credit/store-credit-using#store-credit-role-resources) 저장소 크레딧에 대한 액세스 제어: <!-- ACCS-1961 -->
+두 개의 [새 관리자 역할 권한](https://experienceleague.adobe.com/en/docs/commerce-admin/customers/customer-accounts/store-credit/store-credit-using#store-credit-role-resources) 저장소 크레딧에 대한 액세스 제어: <!-- ACCS-1961 -->
 
 * [!UICONTROL Customers] > [!UICONTROL All Customers] > [!UICONTROL Manage Store Credit Balances]
 * [!UICONTROL Sales] > [!UICONTROL Operations] > [!UICONTROL Orders] > [!UICONTROL Actions] > [!UICONTROL Create] > [!UICONTROL Can Spend Store Credit]
@@ -517,7 +655,7 @@ ht-degree: 0%
 
 <!-- needs link pending COMDOX-1862 -->
 
-이러한 외부 끝점이 변경되었으므로 [데이터 피드를 수동으로 다시 동기화](https://experienceleague.adobe.com/ko/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status#manage-failed-exports)해야 합니다.
+이러한 외부 끝점이 변경되었으므로 [데이터 피드를 수동으로 다시 동기화](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status#manage-failed-exports)해야 합니다.
 
 
 ### 개선 사항 및 버그 수정
@@ -584,7 +722,7 @@ ht-degree: 0%
 
 ### REST에서 카탈로그 가격 규칙 관리
 
-새로운 [REST API 끝점](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/catalog-price-rules)을 통해 통합에서 프로그래밍 방식으로 [카탈로그 가격 규칙](https://experienceleague.adobe.com/ko/docs/commerce-admin/marketing/promotions/catalog-rules/price-rules-catalog)을 관리하고 검색할 수 있습니다. <!-- ACCS-1621 -->
+새로운 [REST API 끝점](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/catalog-price-rules)을 통해 통합에서 프로그래밍 방식으로 [카탈로그 가격 규칙](https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/catalog-rules/price-rules-catalog)을 관리하고 검색할 수 있습니다. <!-- ACCS-1621 -->
 
 다음 끝점은 관리 카탈로그 가격 규칙 화면도 보호하는 `Magento_CatalogRule::promo_catalog` 권한으로 보호됩니다. 이 끝점을 사용하려면 관리자 또는 통합 수준 액세스 권한이 필요합니다.
 
@@ -629,7 +767,7 @@ ht-degree: 0%
 
 ### 일자 및 시간별 카탈로그 가격 규칙 예약
 
-이제 [카탈로그 가격 규칙](https://experienceleague.adobe.com/ko/docs/commerce-admin/marketing/promotions/catalog-rules/price-rules-catalog)의 하루 중 시간을 [!DNL Commerce Admin]에 시작하거나 종료하도록 설정할 수 있습니다. <!-- ACCS-1762 -->
+이제 [카탈로그 가격 규칙](https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/catalog-rules/price-rules-catalog)의 하루 중 시간을 [!DNL Commerce Admin]에 시작하거나 종료하도록 설정할 수 있습니다. <!-- ACCS-1762 -->
 
 ### 관리 REST API를 통해 사용자 지정 배송 할인 적용
 
@@ -639,7 +777,7 @@ ht-degree: 0%
 
 ### 사용자 지정 가격으로 장바구니 항목 추가
 
-이제 표준 추가 또는 업데이트 장바구니 항목 REST 끝점(`POST /V1/carts/:cartId/items` 및 `PUT /V1/carts/:cartId/items/:itemId`)에 `custom_price` 확장 특성을 추가하여 장바구니 항목[&#128279;](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/cart-custom-price)에 대한 사용자 지정 가격을 설정할 수 있습니다. 사용자 지정 가격을 설정하려면 관리자 또는 통합 토큰을 제공해야 합니다. 동적 가격이 적용된 번들 제품과 같이 음수 가격 또는 지원되지 않는 제품 유형의 요청은 거부됩니다. <!-- ACCS-1155 -->
+이제 표준 추가 또는 업데이트 장바구니 항목 REST 끝점(`POST /V1/carts/:cartId/items` 및 `PUT /V1/carts/:cartId/items/:itemId`)에 `custom_price` 확장 특성을 추가하여 장바구니 항목](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/cart-custom-price)에 대한 [사용자 지정 가격을 설정할 수 있습니다. 사용자 지정 가격을 설정하려면 관리자 또는 통합 토큰을 제공해야 합니다. 동적 가격이 적용된 번들 제품과 같이 음수 가격 또는 지원되지 않는 제품 유형의 요청은 거부됩니다. <!-- ACCS-1155 -->
 
 ```json
 {
@@ -671,7 +809,7 @@ ht-degree: 0%
 
 ### 벌크 API 제한
 
-이제 [Bulk API](https://developer.adobe.com/commerce/webapi/rest/use-rest/bulk-endpoints)에서 요청당 최대 엔터티 수를 적용합니다. 제한을 초과하는 요청은 오류를 반환합니다. [구성 참조](https://experienceleague.adobe.com/ko/docs/commerce-admin/config/general/bulk-api)의 구성할 수 없는 [!UICONTROL Maximum Entities Per Bulk Request] 필드에 제한이 표시됩니다. 자세한 내용은 [API 보안](https://developer.adobe.com/commerce/webapi/get-started/api-security#input-limit-for-rest-endpoints)을 참조하십시오. <!-- ACCS-703 -->
+이제 [Bulk API](https://developer.adobe.com/commerce/webapi/rest/use-rest/bulk-endpoints)에서 요청당 최대 엔터티 수를 적용합니다. 제한을 초과하는 요청은 오류를 반환합니다. [구성 참조](https://experienceleague.adobe.com/en/docs/commerce-admin/config/general/bulk-api)의 구성할 수 없는 [!UICONTROL Maximum Entities Per Bulk Request] 필드에 제한이 표시됩니다. 자세한 내용은 [API 보안](https://developer.adobe.com/commerce/webapi/get-started/api-security#input-limit-for-rest-endpoints)을 참조하십시오. <!-- ACCS-703 -->
 
 ### 개선 사항 및 버그 수정
 
@@ -731,7 +869,7 @@ ht-degree: 0%
 
 ### 인벤토리 소스 모양 제어
 
-이제 각 인벤토리 소스에는 [!DNL Commerce Admin]의 [소스 편집 페이지](https://experienceleague.adobe.com/ko/docs/commerce-admin/inventory/sources/sources-add)에서 [!UICONTROL **Storefront에 표시**] 토글이 포함됩니다([!UICONTROL **Stores**] > [!UICONTROL **인벤토리**] > [!UICONTROL **소스**]). [`sourceAvailability`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/source-availability) GraphQL 쿼리는 표시되는 것으로 플래그가 지정된 소스에 대해서만 재고 정보를 반환합니다. 소스는 기본적으로 숨겨집니다. <!-- ACCS-1645 -->
+이제 각 인벤토리 소스에는 [!DNL Commerce Admin]의 [소스 편집 페이지](https://experienceleague.adobe.com/en/docs/commerce-admin/inventory/sources/sources-add)에서 [!UICONTROL **Storefront에 표시**] 토글이 포함됩니다([!UICONTROL **Stores**] > [!UICONTROL **인벤토리**] > [!UICONTROL **소스**]). [`sourceAvailability`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/source-availability) GraphQL 쿼리는 표시되는 것으로 플래그가 지정된 소스에 대해서만 재고 정보를 반환합니다. 소스는 기본적으로 숨겨집니다. <!-- ACCS-1645 -->
 
 ### 복수 출처 출하 안내
 
@@ -799,7 +937,7 @@ ht-degree: 0%
 
 이제 [!DNL Adobe Commerce as a Cloud Service]에 [!DNL Adobe Commerce] 버전 2.4.9의 모든 변경 내용이 포함되어 있습니다.
 
-자세한 내용은 [Adobe Commerce 2.4.9 릴리스 노트](https://experienceleague.adobe.com/ko/docs/commerce-operations/release/notes/adobe-commerce/2-4-9)를 참조하세요.
+자세한 내용은 [Adobe Commerce 2.4.9 릴리스 노트](https://experienceleague.adobe.com/en/docs/commerce-operations/release/notes/adobe-commerce/2-4-9)를 참조하세요.
 
 ### REST API를 통해 샌드박스 및 프로덕션 구성 동기화
 
@@ -816,7 +954,7 @@ ht-degree: 0%
 
 새 [`sourceAvailability`](https://developer.adobe.com/commerce/webapi/graphql/schema/products/queries/source-availability) GraphQL 쿼리는 하나 이상의 SKU에 대해 소스당 재고 가용성을 반환하므로 제품 및 범주 페이지와 같은 스토프라인은 각 재고 소스에 대한 정확한 재고 정보를 표시할 수 있습니다.
 
-[Source당 **가용성 사용**](https://experienceleague.adobe.com/ko/docs/commerce-admin/inventory/configuration/global-options). <!-- ACCS-933 -->
+[Source당 **가용성 사용**](https://experienceleague.adobe.com/en/docs/commerce-admin/inventory/configuration/global-options). <!-- ACCS-933 -->
 
 ### GraphQL을 통해 영구 위시리스트 및 계정 공유 설정 읽기
 
@@ -871,18 +1009,18 @@ GraphQL 돌연변이 및 REST 끝점을 포함한 자세한 정보는 [Storefron
 
 ### 웹 사이트 범위에서 PayPal 계정 온보드
 
-판매자는 이제 [!DNL Commerce Admin]에서 직접 웹 사이트 범위에서 다른 PayPal 계정의 온보딩을 셀프서비스할 수 있습니다. 이제 결제 서비스 홈에 **웹 사이트의 다른 PayPal 계정 연결** 단추가 포함되어 있습니다. 이 단추는 결제 방법에 대한 관리자 구성 페이지로 리디렉션됩니다. 자세한 내용은 [웹 사이트의 다른 PayPal 계정 연결](https://experienceleague.adobe.com/ko/docs/commerce/payment-services/configure/connect-website-account)을 참조하십시오. <!-- PAY-6961 -->
+판매자는 이제 [!DNL Commerce Admin]에서 직접 웹 사이트 범위에서 다른 PayPal 계정의 온보딩을 셀프서비스할 수 있습니다. 이제 결제 서비스 홈에 **웹 사이트의 다른 PayPal 계정 연결** 단추가 포함되어 있습니다. 이 단추는 결제 방법에 대한 관리자 구성 페이지로 리디렉션됩니다. 자세한 내용은 [웹 사이트의 다른 PayPal 계정 연결](https://experienceleague.adobe.com/en/docs/commerce/payment-services/configure/connect-website-account)을 참조하십시오. <!-- PAY-6961 -->
 
 ### 무료 선물 카트 가격 규칙
 
-[**무료 선물** 장바구니 가격 규칙](https://experienceleague.adobe.com/ko/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-free-gift)은(는) 이제 [!DNL Commerce Admin]에서 상점 앞에 사용할 수 있습니다.
+[**무료 선물** 장바구니 가격 규칙](https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-free-gift)은(는) 이제 [!DNL Commerce Admin]에서 상점 앞에 사용할 수 있습니다.
 <!-- AC-17678 -->
 
 이 규칙을 사용하면 규칙 조건이 충족될 때 무료 선물 제품을 장바구니에 추가할 수 있습니다. 규칙에 선택이 필요한 경우, 쇼핑객은 구성 및 번들 선물 제품을 지원하는 새로운 [`selectFreeGiftForCart`](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift) GraphQL 돌연변이를 사용하여 선물 SKU를 선택할 수 있습니다.
 
 ### 일자 및 시간별 장바구니 가격 규칙 예약
 
-이제 [장바구니 가격 규칙](https://experienceleague.adobe.com/ko/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-create#rule-information)을(를) [!DNL Commerce Admin]에 시작하거나 종료할 시간을 설정할 수 있습니다. 장바구니 가격 규칙 그리드는 예약된 시간을 표시하며 REST API는 규칙을 자정으로 설정하는 대신 `from_date` 및 `to_date`에 제출된 시간을 적용합니다. <!-- ACCS-970 -->
+이제 [장바구니 가격 규칙](https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-create#rule-information)을(를) [!DNL Commerce Admin]에 시작하거나 종료할 시간을 설정할 수 있습니다. 장바구니 가격 규칙 그리드는 예약된 시간을 표시하며 REST API는 규칙을 자정으로 설정하는 대신 `from_date` 및 `to_date`에 제출된 시간을 적용합니다. <!-- ACCS-970 -->
 
 <!-- commenting this out until the B2B compatibility package version is live. -->
 
@@ -995,7 +1133,7 @@ GraphQL 돌연변이 및 REST 끝점을 포함한 자세한 정보는 [Storefron
 
 ID를 수동으로 조회하는 대신 `POST /V1/custom-email/send` 끝점에 반환된 템플릿 ID를 사용하십시오.
 
-모든 `custom-email` 끝점은 `Marketing > Communications > Email template` [역할 리소스](https://experienceleague.adobe.com/ko/docs/commerce-admin/systems/user-accounts/permissions-user-roles#step-2assign-resources)에 액세스해야 합니다. <!-- CCSAAS-5089, CCSAAS-5090 -->
+모든 `custom-email` 끝점은 `Marketing > Communications > Email template` [역할 리소스](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/user-accounts/permissions-user-roles#step-2assign-resources)에 액세스해야 합니다. <!-- CCSAAS-5089, CCSAAS-5090 -->
 
 ### REST API를 통해 전체 주문 시퀀스 관리
 
@@ -1036,7 +1174,7 @@ ID를 수동으로 조회하는 대신 `POST /V1/custom-email/send` 끝점에 �
 
 ### 영역 또는 템플릿별로 트랜잭션 이메일 제외
 
-새로운 [이메일 비표시](https://experienceleague.adobe.com/ko/docs/commerce-admin/config/services/email-suppression) 구성([!UICONTROL **스토어**] > [!UICONTROL **구성**] > [!UICONTROL **Adobe 서비스**] > [!UICONTROL **이메일 비표시**])을 사용하면 관리자가 [!DNL Commerce]에서 트랜잭션 이메일을 보내는 것을 선택적으로 중지할 수 있습니다. 기능 영역(고객 계정, Order Management, 반환, 체크아웃, 마케팅 또는 B2B)이나 정확한 템플릿 식별자 목록으로 이메일을 표시하지 않을 수 있습니다.<!-- ACCS-1025 -->
+새로운 [이메일 비표시](https://experienceleague.adobe.com/en/docs/commerce-admin/config/services/email-suppression) 구성([!UICONTROL **스토어**] > [!UICONTROL **구성**] > [!UICONTROL **Adobe 서비스**] > [!UICONTROL **이메일 비표시**])을 사용하면 관리자가 [!DNL Commerce]에서 트랜잭션 이메일을 보내는 것을 선택적으로 중지할 수 있습니다. 기능 영역(고객 계정, Order Management, 반환, 체크아웃, 마케팅 또는 B2B)이나 정확한 템플릿 식별자 목록으로 이메일을 표시하지 않을 수 있습니다.<!-- ACCS-1025 -->
 
 ### 관리자에서 주문 수정 내역 보기
 
@@ -1098,7 +1236,7 @@ ID를 수동으로 조회하는 대신 `POST /V1/custom-email/send` 끝점에 �
 
 ### 관리자에서 사용자 정의 쿠폰 코드 추가 및 편집
 
-판매자는 이제 수동 장바구니 가격 규칙의 [!DNL Commerce Admin]에서 직접 [사용자 지정 쿠폰 코드를 만들고 편집](https://experienceleague.adobe.com/ko/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-coupon#method-3-custom-coupon-codes)할 수 있습니다. 장바구니 가격 규칙을 편집할 때 [!UICONTROL **쿠폰 코드 관리**] 섹션에서 새 [!UICONTROL **사용자 지정 쿠폰 추가**] 단추를 사용할 수 있습니다. <!-- CCSAAS-4508 -->
+판매자는 이제 수동 장바구니 가격 규칙의 [!DNL Commerce Admin]에서 직접 [사용자 지정 쿠폰 코드를 만들고 편집](https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-coupon#method-3-custom-coupon-codes)할 수 있습니다. 장바구니 가격 규칙을 편집할 때 [!UICONTROL **쿠폰 코드 관리**] 섹션에서 새 [!UICONTROL **사용자 지정 쿠폰 추가**] 단추를 사용할 수 있습니다. <!-- CCSAAS-4508 -->
 
 ### 기본 및 사용자 지정 운송업체를 사용하여 배송 추적
 
@@ -1152,7 +1290,7 @@ ID를 수동으로 조회하는 대신 `POST /V1/custom-email/send` 끝점에 �
 
 ### 프로그래밍 방식의 OTP 인증을 위해 reCAPTCHA 건너뛰기
 
-새 구성 옵션을 사용하면 [`exchangeOtpForCustomerToken`](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/exchange-otp-customer-token) GraphQL 돌연변이에 대한 reCAPTCHA 유효성 검사를 건너뛸 수 있습니다. 이를 통해 B2B 펀칭 워크플로우를 사용할 수 있습니다. OTP(일회성 암호) 교환은 양식 항목 없이 프로그래밍 방식으로 시작되므로 reCAPTCHA 유효성 검사가 필요하지 않습니다. 이 기능은 2026년 3월 릴리스에 도입된 [1회 코드 로그인](https://experienceleague.adobe.com/ko/docs/commerce-admin/customers/customer-accounts/manage/login-as-customer){target="_blank"} 기능을 기반으로 합니다. 고객 로그인에 대해 reCAPTCHA를 사용하는 경우 `exchangeOtpForCustomerToken` 돌연변이에 기본적으로 reCAPTCHA가 계속 필요합니다. 이 옵션을 활성화하려면 Adobe Commerce Customer Success Manager에게 문의하십시오. <!-- ACCS-850 -->
+새 구성 옵션을 사용하면 [`exchangeOtpForCustomerToken`](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/exchange-otp-customer-token) GraphQL 돌연변이에 대한 reCAPTCHA 유효성 검사를 건너뛸 수 있습니다. 이를 통해 B2B 펀칭 워크플로우를 사용할 수 있습니다. OTP(일회성 암호) 교환은 양식 항목 없이 프로그래밍 방식으로 시작되므로 reCAPTCHA 유효성 검사가 필요하지 않습니다. 이 기능은 2026년 3월 릴리스에 도입된 [1회 코드 로그인](https://experienceleague.adobe.com/en/docs/commerce-admin/customers/customer-accounts/manage/login-as-customer){target="_blank"} 기능을 기반으로 합니다. 고객 로그인에 대해 reCAPTCHA를 사용하는 경우 `exchangeOtpForCustomerToken` 돌연변이에 기본적으로 reCAPTCHA가 계속 필요합니다. 이 옵션을 활성화하려면 Adobe Commerce Customer Success Manager에게 문의하십시오. <!-- ACCS-850 -->
 
 ### 부분 송장 발부 주문 편집
 
@@ -1208,7 +1346,7 @@ ID를 수동으로 조회하는 대신 `POST /V1/custom-email/send` 끝점에 �
 
 * 가져오기 파일 유효성 검사가 실패할 수 있는 문제를 해결했습니다. <!-- CCSAAS-4364 -->
 
-* [!DNL Adobe Commerce as a Cloud Service] 관리에서 지원되지 않으므로 **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**&#x200B;의&#x200B;**[!UICONTROL Catalog]**&#x200B;섹션에서&#x200B;**[!UICONTROL Recently Viewed/Compared Products]**&#x200B;구성을 제거했습니다. <!-- ACCS-793 -->
+* [!DNL Adobe Commerce as a Cloud Service] 관리에서 지원되지 않으므로 **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**의&#x200B;**[!UICONTROL Catalog]**섹션에서&#x200B;**[!UICONTROL Recently Viewed/Compared Products]**구성을 제거했습니다. <!-- ACCS-793 -->
 
 >[!ENDSHADEBOX]
 
@@ -1232,13 +1370,13 @@ ID를 수동으로 조회하는 대신 `POST /V1/custom-email/send` 끝점에 �
 >
 >이 기능은 실험적인 기능이며 Adobe Commerce 고객 성공 관리자에게 문의하거나 지원 티켓을 만들어 활성화해야 합니다.
 
-[전자 메일 미리 알림 규칙](https://experienceleague.adobe.com/ko/docs/commerce-admin/marketing/communications/email-reminders/email-reminder-rules#rule-repeatability)은(는) 이제 원래 트리거 조건이 더 이상 적용되지 않은 후에 동일한 규칙을 고객에게 다시 적용할 수 있도록 하는 선택적 규칙 재사용 가능성 설정을 지원합니다.
+[전자 메일 미리 알림 규칙](https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/communications/email-reminders/email-reminder-rules#rule-repeatability)은(는) 이제 원래 트리거 조건이 더 이상 적용되지 않은 후에 동일한 규칙을 고객에게 다시 적용할 수 있도록 하는 선택적 규칙 재사용 가능성 설정을 지원합니다.
 
 예를 들어 고객이 장바구니를 포기하고, 구매를 완료하고, 나중에 새 장바구니를 포기하는 경우 규칙이 다시 트리거될 수 있습니다. 이 설정이 없으면 원래 트리거를 지우는 고객은 동일한 규칙의 향후 일치에서 영구적으로 제외됩니다.
 
 ### 결제 서비스 거래 보고서 보기
 
-[[!DNL Payment Services]](https://experienceleague.adobe.com/ko/docs/commerce/payment-services/get-started/production)을(를) 활성화한 경우 이제 [!DNL Commerce Admin]에서 [대시보드 UI](../payment-services/payments-home.md)을(를) 사용할 수 있으며, 결제 거래를 보고 관리하기 위해 [거래 보고서](../payment-services/reporting.md#transactions-report-view)에 액세스할 수 있습니다. <!-- PAY-6510 -->
+[[!DNL Payment Services]](https://experienceleague.adobe.com/en/docs/commerce/payment-services/get-started/production)을(를) 활성화한 경우 이제 [!DNL Commerce Admin]에서 [대시보드 UI](../payment-services/payments-home.md)을(를) 사용할 수 있으며, 결제 거래를 보고 관리하기 위해 [거래 보고서](../payment-services/reporting.md#transactions-report-view)에 액세스할 수 있습니다. <!-- PAY-6510 -->
 
 ### 개선 사항 및 버그 수정
 
@@ -1268,7 +1406,7 @@ ID를 수동으로 조회하는 대신 `POST /V1/custom-email/send` 끝점에 �
 
 ### 음수 값을 지원하는 숫자 제품 속성 만들기
 
-새 `numeric` [제품 특성 입력 형식](https://experienceleague.adobe.com/ko/docs/commerce-admin/catalog/product-attributes/attributes-input-types)을(를) 사용하면 판매자는 음수 값을 지원하는 10진수 특성을 만들 수 있습니다. <!-- ACCS-600 -->
+새 `numeric` [제품 특성 입력 형식](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/product-attributes/attributes-input-types)을(를) 사용하면 판매자는 음수 값을 지원하는 10진수 특성을 만들 수 있습니다. <!-- ACCS-600 -->
 
 ### 하나의 GraphQL 요청에서 여러 양식에 대한 쿼리 reCAPTCHA 구성
 
@@ -1302,7 +1440,7 @@ ID를 수동으로 조회하는 대신 `POST /V1/custom-email/send` 끝점에 �
 
 ### 일회용 코드를 사용하여 고객으로 로그인
 
-이제 관리자는 [!DNL Commerce Admin] 및 REST API를 통해 고객 가장에 대해 [일회성 코드](https://experienceleague.adobe.com/ko/docs/commerce-admin/customers/customer-accounts/manage/login-as-customer)을(를) 생성할 수 있습니다. `generateCustomerToken` 또는 `exchangeOtpForCustomerToken` GraphQL 돌연변이를 통해 일회성 코드를 고객 액세스 토큰으로 교환할 수 있으므로 판매자 지원 쇼핑 시나리오에 대해 암호 없는 &quot;고객으로 로그인&quot; 흐름이 가능합니다. <!-- ACCS-404 -->
+이제 관리자는 [!DNL Commerce Admin] 및 REST API를 통해 고객 가장에 대해 [일회성 코드](https://experienceleague.adobe.com/en/docs/commerce-admin/customers/customer-accounts/manage/login-as-customer)을(를) 생성할 수 있습니다. `generateCustomerToken` 또는 `exchangeOtpForCustomerToken` GraphQL 돌연변이를 통해 일회성 코드를 고객 액세스 토큰으로 교환할 수 있으므로 판매자 지원 쇼핑 시나리오에 대해 암호 없는 &quot;고객으로 로그인&quot; 흐름이 가능합니다. <!-- ACCS-404 -->
 
 API를 사용하여 이 기능을 구현하는 방법에 대한 지침은 [REST API](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/login-as-customer/) 및 [GraphQL](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/generate-token) 설명서를 참조하십시오.
 
@@ -1320,7 +1458,7 @@ API를 사용하여 이 기능을 구현하는 방법에 대한 지침은 [REST 
 
 ### 제품 속성을 통해 PDF 및 기타 파일 업로드
 
-새 &quot;file&quot; [특성 입력 형식](https://experienceleague.adobe.com/ko/docs/commerce-admin/catalog/product-attributes/attributes-input-types)을(를) 사용하면 PDF와 같은 파일을 개별 제품에 업로드할 수 있는 특성 집합을 만들 수 있습니다. [!UICONTROL **스토어**] > [!UICONTROL **구성**] > [!UICONTROL _카탈로그_] > [!UICONTROL **제품 파일 특성**]&#x200B;으로 이동하여 허용되는 파일 확장명과 최대 파일 크기를 구성할 수 있습니다. <!-- ACCS-535, ACCS-565 -->
+새 &quot;file&quot; [특성 입력 형식](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/product-attributes/attributes-input-types)을(를) 사용하면 PDF와 같은 파일을 개별 제품에 업로드할 수 있는 특성 집합을 만들 수 있습니다. [!UICONTROL **스토어**] > [!UICONTROL **구성**] > [!UICONTROL _카탈로그_] > [!UICONTROL **제품 파일 특성**]&#x200B;으로 이동하여 허용되는 파일 확장명과 최대 파일 크기를 구성할 수 있습니다. <!-- ACCS-535, ACCS-565 -->
 
 ### 회사 사용자 지정 속성 구성
 
@@ -1331,7 +1469,7 @@ API를 사용하여 이 기능을 구현하는 방법에 대한 지침은 [REST 
 
 ### GraphQL을 통해 가격 및 주식 알림 구독
 
-이제 EDS 상점 전면이 [가격 및 재고 알림](https://experienceleague.adobe.com/ko/docs/commerce-admin/inventory/configuration/product-alerts/alert-setup)과(와) 함께 작동합니다. <!-- ACCS-334 -->
+이제 EDS 상점 전면이 [가격 및 재고 알림](https://experienceleague.adobe.com/en/docs/commerce-admin/inventory/configuration/product-alerts/alert-setup)과(와) 함께 작동합니다. <!-- ACCS-334 -->
 
 또한 가격 및 재고 경고를 구독하거나 구독 취소하는 몇 가지 새로운 GraphQL 돌연변이가 있습니다.
 
@@ -1448,7 +1586,7 @@ mutation {
 
 ### 요청 엔티티 생성 제한 변경
 
-기존에는 홈페이지, 스토어, 스토어 조회수 제한이 50개로 제한됐다. 필요한 경우 [지원 요청](https://experienceleague.adobe.com/home?lang=ko&support-tab=home#support)을 제출하여 이러한 제한을 수정할 수 있습니다. <!-- ACCS-398 -->
+기존에는 홈페이지, 스토어, 스토어 조회수 제한이 50개로 제한됐다. 필요한 경우 [지원 요청](https://experienceleague.adobe.com/home?support-tab=home#support)을 제출하여 이러한 제한을 수정할 수 있습니다. <!-- ACCS-398 -->
 
 ### 구조화된 오류 코드로 상점 인증 메시지 사용자 지정
 
@@ -1456,7 +1594,7 @@ mutation {
 
 ### 장바구니 및 위시리스트 비활동에 대한 자동 이메일 미리 알림 보내기
 
-[전자 메일 미리 알림 모듈](https://experienceleague.adobe.com/ko/docs/commerce-admin/marketing/communications/email-reminders/email-reminder-rules)&#x200B;(`Magento_Reminder`)이 현재 [!DNL Adobe Commerce as a Cloud Service]에서 활성 상태입니다. 이를 통해 판매자는 장바구니 및 위시리스트 비활성에 따라 고객에게 이메일을 트리거하는 자동화된 미리 알림 규칙을 만들 수 있습니다. <!-- CCSAAS-4597 -->
+[전자 메일 미리 알림 모듈](https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/communications/email-reminders/email-reminder-rules)&#x200B;(`Magento_Reminder`)이 현재 [!DNL Adobe Commerce as a Cloud Service]에서 활성 상태입니다. 이를 통해 판매자는 장바구니 및 위시리스트 비활성에 따라 고객에게 이메일을 트리거하는 자동화된 미리 알림 규칙을 만들 수 있습니다. <!-- CCSAAS-4597 -->
 
 ### 범주 삭제 이벤트 웹후크 구독
 
@@ -1464,7 +1602,7 @@ mutation {
 
 ### 등록된 이메일과 함께 수행한 게스트 주문 추적
 
-새로운 선택적 저장소 수준 구성을 사용하면 고객이 수행한 게스트 주문을 [추적](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/point-of-purchase/checkout/checkout-guest#allow-guest-order-access-for-registered-emails)할 수 있습니다. 이는 등록된 고객 계정과 일치하는 이메일 주소를 사용하여 주문이 이루어진 경우에 적용됩니다. <!-- ACCS-289 -->
+새로운 선택적 저장소 수준 구성을 사용하면 고객이 수행한 게스트 주문을 [추적](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/point-of-purchase/checkout/checkout-guest#allow-guest-order-access-for-registered-emails)할 수 있습니다. 이는 등록된 고객 계정과 일치하는 이메일 주소를 사용하여 주문이 이루어진 경우에 적용됩니다. <!-- ACCS-289 -->
 
 ### 개선 사항 및 버그 수정
 
@@ -1518,15 +1656,15 @@ mutation {
 
 * 배송 주소 사용자 지정 특성을 포함하도록 [배송 웹후크 페이로드](https://developer.adobe.com/commerce/extensibility/starter-kit/checkout/shipping-use-cases#payload)를 프로세스 외부에서 개선했습니다. 이 변경으로 판매자는 사용자 정의 배송 방법을 구현할 수 있습니다. <!-- ACCS-235 -->
 
-* [고객](https://experienceleague.adobe.com/ko/docs/commerce-admin/start/reporting/customer-reports), [마케팅](https://experienceleague.adobe.com/ko/docs/commerce-admin/start/reporting/marketing-reports), [제품](https://experienceleague.adobe.com/ko/docs/commerce-admin/start/reporting/product-reports) 및 [판매](https://experienceleague.adobe.com/ko/docs/commerce-admin/start/reporting/sales-reports)에 대한 보고서를 포함하는 관리 보고서에 대한 액세스 권한을 추가했습니다. <!-- CCSAAS-3085 -->
+* [고객](https://experienceleague.adobe.com/en/docs/commerce-admin/start/reporting/customer-reports), [마케팅](https://experienceleague.adobe.com/en/docs/commerce-admin/start/reporting/marketing-reports), [제품](https://experienceleague.adobe.com/en/docs/commerce-admin/start/reporting/product-reports) 및 [판매](https://experienceleague.adobe.com/en/docs/commerce-admin/start/reporting/sales-reports)에 대한 보고서를 포함하는 관리 보고서에 대한 액세스 권한을 추가했습니다. <!-- CCSAAS-3085 -->
 
 >[!NOTE]
 >
->[!DNL Adobe Commerce as a Cloud Service]에서 사용할 수 없는 보고서는 PaaS로만 레이블 지정([!BADGE PaaS만]{type=Informative url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."})됩니다.
+>[!DNL Adobe Commerce as a Cloud Service]에서 사용할 수 없는 보고서는 PaaS로만 레이블 지정([!BADGE PaaS만]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."})됩니다.
 
 ### REST API를 통해 사용자 지정 송장 금액 캡처
 
-이제 Invoice API가 확장 특성을 사용하여 [사용자 지정 캡처 양](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/order-management/invoices#custom-capture-amounts)을 지원합니다. <!-- ACCS-186, ACCS-197, ACCS-143 -->
+이제 Invoice API가 확장 특성을 사용하여 [사용자 지정 캡처 양](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/invoices#custom-capture-amounts)을 지원합니다. <!-- ACCS-186, ACCS-197, ACCS-143 -->
 
 >[!NOTE]
 >
@@ -1582,11 +1720,11 @@ B2B 드롭인 구성 요소는 다음과 같이 변경되었습니다.
 
 ### 외부 배송 추적기에 대한 클릭 가능한 링크
 
-[사용자 지정 추적 URL을 사용](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/delivery/shipping-settings#shipment-tracking-urls)하여 쇼핑객 전자 메일에 포함된 배송 추적 번호를 일반 텍스트에서 클릭 가능한 링크로 변환합니다. 이 기능은 USPS, UPS, FedEx 및 DHL에서 지원됩니다. <!-- See PR #716 in commerce-admin -->
+[사용자 지정 추적 URL을 사용](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/delivery/shipping-settings#shipment-tracking-urls)하여 쇼핑객 전자 메일에 포함된 배송 추적 번호를 일반 텍스트에서 클릭 가능한 링크로 변환합니다. 이 기능은 USPS, UPS, FedEx 및 DHL에서 지원됩니다. <!-- See PR #716 in commerce-admin -->
 
 ### Google reCAPTCHA Enterprise 지원
 
-[!DNL Adobe Commerce as a Cloud Service] 상점이 이제 [reCAPTCHA Enterprise](https://experienceleague.adobe.com/ko/docs/commerce-admin/systems/security/captcha/security-google-recaptcha-enterprise)을(를) 지원합니다. 이 기능은 적응형 위험 분석 및 머신 러닝을 사용하여 인간 사용자를 자동화된 봇과 정확하게 구별하여 고급 봇 보호를 제공합니다. 사이트 보안을 강화하고 사기 행위를 방지하며 스팸 및 남용을 줄여 신뢰할 수 있는 쇼핑 경험을 유지합니다. <!-- CCSAAS-4242 -->
+[!DNL Adobe Commerce as a Cloud Service] 상점이 이제 [reCAPTCHA Enterprise](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/security/captcha/security-google-recaptcha-enterprise)을(를) 지원합니다. 이 기능은 적응형 위험 분석 및 머신 러닝을 사용하여 인간 사용자를 자동화된 봇과 정확하게 구별하여 고급 봇 보호를 제공합니다. 사이트 보안을 강화하고 사기 행위를 방지하며 스팸 및 남용을 줄여 신뢰할 수 있는 쇼핑 경험을 유지합니다. <!-- CCSAAS-4242 -->
 
 ### 인스턴스별 관리자 액세스
 
@@ -1603,7 +1741,7 @@ B2B 드롭인 구성 요소는 다음과 같이 변경되었습니다.
 
 ### 카탈로그 가격 규칙에 대한 계층 가격 책정
 
-이제 [카탈로그 가격 규칙](https://experienceleague.adobe.com/ko/docs/commerce-admin/catalog/products/pricing/product-price-tier#enable-tier-pricing-for-catalog-price-rules)을 사용하여 계층화된 가격 할인과 카탈로그 규칙 할인을 결합할 수 있습니다. 이 향상된 기능을 통해 보다 역동적이고 경쟁력 있는 가격 전략을 수립하고 일괄 구매에 대한 보상을 제공하는 동시에 판촉 할인을 적용할 수 있습니다. 따라서 고객을 유치하고 주문 가치를 높이며 전환을 유도하는 유연성이 향상됩니다.<!-- See PR #708 in commerce-admin -->
+이제 [카탈로그 가격 규칙](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/products/pricing/product-price-tier#enable-tier-pricing-for-catalog-price-rules)을 사용하여 계층화된 가격 할인과 카탈로그 규칙 할인을 결합할 수 있습니다. 이 향상된 기능을 통해 보다 역동적이고 경쟁력 있는 가격 전략을 수립하고 일괄 구매에 대한 보상을 제공하는 동시에 판촉 할인을 적용할 수 있습니다. 따라서 고객을 유치하고 주문 가치를 높이며 전환을 유도하는 유연성이 향상됩니다.<!-- See PR #708 in commerce-admin -->
 
 ### 개선 사항 및 버그 수정
 
@@ -1648,6 +1786,6 @@ B2B 드롭인 구성 요소는 다음과 같이 변경되었습니다.
 
 #### 사용자 지정 순서 속성
 
-* 이제 관리자 사용자는 관리 패널의 [순서 보기], [편집] 및 [만들기] 화면에서 직접 [사용자 지정 순서 특성](https://experienceleague.adobe.com/ko/docs/commerce-admin/stores-sales/order-management/orders/order-processing#custom-order-attributes)을 보고 편집할 수 있습니다. 이 향상된 기능은 GraphQL을 통해 만들어진 사용자 지정 주문 데이터의 관리를 개선합니다. <!-- CEXT-5044 -->
+* 이제 관리자 사용자는 관리 패널의 [순서 보기], [편집] 및 [만들기] 화면에서 직접 [사용자 지정 순서 특성](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/order-processing#custom-order-attributes)을 보고 편집할 수 있습니다. 이 향상된 기능은 GraphQL을 통해 만들어진 사용자 지정 주문 데이터의 관리를 개선합니다. <!-- CEXT-5044 -->
 
 >[!ENDSHADEBOX]
