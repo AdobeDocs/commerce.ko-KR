@@ -5,8 +5,6 @@ role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
 product_v2:
-  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
-    internal-label: Commerce
   - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
     internal-label: Commerce on Cloud
   - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
@@ -24,9 +22,9 @@ role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
 topic_v2:
-  - id: b5ce8718-c3af-4fdb-a1e9-fca32f83a87c
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 006b1c7eca1622f6e8eb4695a8df175de262fa99
+source-git-commit: 4276cb1d8d27362c2e0f8b932cfb6b3c34785ddd
 workflow-type: tm+mt
 source-wordcount: '725'
 ht-degree: 0%
@@ -60,7 +58,7 @@ MCP 클라이언트는 HTTP를 통해 대상 환경에 대해 구성된 구매�
 
 다음 비디오는 Shopper MCP Server를 사용하여 한 번의 대화에서 제품 검색, 장바구니 관리 및 체크아웃을 함께 수행하는 데모 쇼핑 도우미를 보여 줍니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492319?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/3492285)
 
 ## 배포별 가용성 {#availability}
 
