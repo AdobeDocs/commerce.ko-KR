@@ -1,7 +1,7 @@
 ---
-source-git-commit: dd51bb9384213fd08647a71c660884ca186cdd05
+source-git-commit: fb52e7d90d83554e3ab9877acf26ca6e3f21f4d5
 workflow-type: tm+mt
-source-wordcount: '2224'
+source-wordcount: '2247'
 ht-degree: 1%
 ---
 # 새로운 기능 템플릿
@@ -12,6 +12,10 @@ ht-degree: 1%
 
 | 설명 | 유형 | 날짜/소스 |
 | --- | --- | --- |
+| Adobe Commerce as a Cloud Service 및 Adobe Commerce Optimizer에 대한 지역 범위가 확대되어 [구매자 MCP 서버 지역 가용성](https://experienceleague.adobe.com/ko/docs/commerce/shopper-mcp/overview)이 업데이트되었으며, 인도와 일본의 결제 도구 가용성이 명확해졌습니다. | 주요 업데이트 | [2026년 12월 18일](https://github.com/AdobeDocs/commerce.en/commit/8be5db4b3c2455ae7bb186e9e83a2e6989d82998) |
+| Adobe Commerce as a Cloud Service에 대한 샌드박스 [릴리스 노트](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/release-notes)를 추가했습니다. | 주요 업데이트, 릴리스 정보 | [2026년 12월 18일](https://github.com/AdobeDocs/commerce.en/commit/03b3d6f4dc185482a65437f5078fc58d39373244) |
+| [SaaS 데이터 내보내기 확장 버전 103.6.4](https://experienceleague.adobe.com/ko/docs/commerce/saas-data-export/release-notes)에 대한 릴리스 정보가 추가되었습니다. | 릴리스 정보 | [2026년 12월 17일](https://github.com/AdobeDocs/commerce.en/commit/8b4beba16184251337d789e60b7e933d12ab928b) |
+| [마이그레이션 평가 요청](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/migration/migration-tools/assessment#request-a-migration-assessment)에 대한 지침을 추가했습니다. | 주요 업데이트 | [2026년 12월 16일](https://github.com/AdobeDocs/commerce.en/commit/61db28e1e19bd64a4061496b6be91d3f696d6a94) |
 | [SaaS 데이터 내보내기 확장 버전 103.6.3](https://experienceleague.adobe.com/ko/docs/commerce/saas-data-export/release-notes)에 대한 릴리스 정보가 추가되었습니다. | 릴리스 정보 | [2026년 12월 10일](https://github.com/AdobeDocs/commerce.en/commit/9101b80cc6682915e61667dc4602f5dc3ac490e7) |
 | 최신 [소스 log-codes.md](https://github.com/magento/commerce-data-export/blob/main/dev/tests/log-codes.md)에서 [데이터 내보내기 로그 코드 참조](https://experienceleague.adobe.com/ko/docs/commerce/saas-data-export/troubleshooting/log-codes-reference)을(를) 업데이트했습니다. | 기술 | [2026년 12월 9일](https://github.com/AdobeDocs/commerce.en/commit/9030e9d4f2be4246489824065a6c6dbfa0531529) |
 | [SaaS 데이터 내보내기 확장 버전 103.6.2](https://experienceleague.adobe.com/ko/docs/commerce/saas-data-export/release-notes)에 대한 릴리스 정보가 추가되었습니다. | 릴리스 정보 | [2026년 12월 8일](https://github.com/AdobeDocs/commerce.en/commit/a3d0ae177889f670ae2d062661e76caf8d5c934a) |
@@ -55,5 +59,3 @@ ht-degree: 1%
 | <br/>결제 서비스 2.17.0 설명서에 구성, 자격 요건 및 송장 발행 워크플로 등 선택적 [PayPal Express 검토 페이지](https://experienceleague.adobe.com/ko/docs/commerce/payment-services/payments-checkout/payments-options#paypal-express-review-page) 및 [Overcapture](https://experienceleague.adobe.com/ko/docs/commerce/payment-services/payments-checkout/manage/over-capture)에 대한 지침이 추가되었습니다. | 주요 업데이트 | [2026년 10월 23일](https://github.com/AdobeDocs/commerce.en/commit/d2bcc58f34af50f26d4a4f082e5b3fc30089ab58) |
 | 고객과 파트너가 Commerce 오퍼링을 탐색하고, 구현 아키텍처를 비교하고, 마이그레이션 및 통합을 계획할 수 있는 새로운 시작점인 [Adobe Commerce 정보 센터](https://experienceleague.adobe.com/ko/docs/commerce/information-center/overview)를 추가했습니다. 상점, 결제, Commerce 서비스, AEM Assets, Adobe Commerce Optimizer, 샌드박스 환경 및 Adobe Experience Platform에 대한 역할 기반 탐색 및 구현 안내서와 자세한 제품 설명서에 대한 링크가 포함되어 있습니다. | 주요 업데이트, 새 주제 | [2026년 10월 21일](https://github.com/AdobeDocs/commerce.en/commit/fcb3c575a9af82ee75408fba4b4fe7cee5dbffa4) |
 | Adobe Commerce as a Cloud Service에 Adobe Managed Services을 포함하도록 [공유 권한](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/security/shared-responsibility) 표를 업데이트했습니다. | 주요 업데이트 | [2026년 10월 21일](https://github.com/AdobeDocs/commerce.en/commit/56bb1f5c9723842386af60afe5611c85213f4aeb) |
-| [머천다이징 규칙 개요](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/merchandising/rules/overview), [규칙 만들기 및 관리](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/merchandising/rules/add) 및 [릴리스 정보](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/release-notes)에서 모든 제품 목록 규칙 유형의 이름을 기본 검색 규칙으로 바꾸도록 머천다이징 규칙 설명서를 업데이트했습니다. 이는 관리 규칙 유형 메뉴에서 이름이 바뀐 옵션과 일치합니다. | 피드백 | [2026년 10월 16일](https://github.com/AdobeDocs/commerce.en/commit/b5c9b1b4ead9f355cd7438d3a8f1b90ac08b12d1) |
-| [머천다이징 규칙 만들기 및 관리](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)에서 [!UICONTROL Intelligent Ranking Boost]에 대해 문서화된 기본 및 범위 값을 수정했습니다. 기본값은 `50`(이전에는 `5`)이고 최대 범위는 `1000`(이전에는 `100`)입니다. | 기술 | [2026년 10월 14일](https://github.com/AdobeDocs/commerce.en/commit/07fb011b0303ebca11dd3e0948d264c72bd2422e) |
