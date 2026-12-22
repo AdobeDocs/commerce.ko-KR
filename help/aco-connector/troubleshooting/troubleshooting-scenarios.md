@@ -4,7 +4,7 @@ description: 동기화 결과를 잘못 구성하거나 잘못 해석하여 [!DN
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 feature: Integration, Configuration
-badgePaas: label="PaaS만" type="Informative" url="https://experienceleague.adobe.com/ko/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."
+badgePaas: label="PaaS만" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Adobe Commerce 온 클라우드 프로젝트(Adobe 관리 PaaS 인프라) 및 온프레미스 프로젝트에만 적용됩니다."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -37,9 +37,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 012ab087be50faf10a24cae58a9adc4b46ef7a08
 workflow-type: tm+mt
-source-wordcount: '646'
+source-wordcount: '703'
 ht-degree: 0%
 ---
 
@@ -51,11 +51,11 @@ ht-degree: 0%
 
 **문제:** **[!UICONTROL Data Feed Sync Status]** 페이지에서 동기화가 성공했다고 보고했지만 제품, 가격 등이 [!DNL Adobe Commerce Optimizer]에 예상대로 표시되지 않습니다.
 
-**원인:** 피드 상태가 성공하면 수집 끝점에서 데이터를 수락한 것이며 [!DNL Adobe Commerce Optimizer]을(를) 통해 전파가 완료된 것이 아닙니다. 전파 시간은 수집 후 몇 분 정도 소요될 수 있습니다.
+**원인:** 피드 상태가 성공하면 수집 끝점에서 데이터를 수락한 것으로, [!DNL Adobe Commerce Optimizer]에 대한 전파가 완료된 것이 아닙니다. 캐시되지 않은 쿼리는 일반적으로 3분 이내에 업데이트를 반영합니다. 상점 또는 CDN 캐시를 통해 제공되는 변경 사항은 표시되는 데 최대 20분이 걸릴 수 있습니다.
 
 **솔루션:**
 
-- 잠시 기다린 후 [!DNL Adobe Commerce Optimizer] 보기를 새로 고치십시오.
+- 최대 20분 동안 전파하고 모든 Storefront 또는 CDN 캐시를 새로 고친 다음 [!DNL Adobe Commerce Optimizer] 보기를 다시 로드할 수 있습니다. 캐시되지 않은 쿼리는 일반적으로 3분 이내에 업데이트됩니다. 20분 후에도 데이터가 여전히 누락된 경우 아래 검사를 계속 진행하고 해결되지 않은 경우 지원 티켓을 엽니다.
 - [!DNL Adobe Commerce]에 구성된 테넌트 ID가 확인 중인 [!DNL Commerce Optimizer] 환경과 일치하는지 확인하십시오.
 - [!DNL Commerce Optimizer]에서 올바른 [카탈로그 원본](../../optimizer/setup/catalog-sources.md)(스토어 보기 코드) 또는 가격 책자가 선택되어 있는지 확인하십시오.
 
