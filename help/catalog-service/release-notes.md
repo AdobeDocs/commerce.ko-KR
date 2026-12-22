@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 672e67ef99d52c942013a880ecfec0da31e76756
+source-git-commit: 8b963387fd56464fe0f8a87ccff3e3f0151d6338
 workflow-type: tm+mt
-source-wordcount: '3191'
+source-wordcount: '3281'
 ht-degree: 0%
 ---
 # [!DNL Commerce Storefront Catalog Service] 릴리스 정보
@@ -61,6 +61,13 @@ ht-degree: 0%
 최신 버전에 대한 지원이 제공됩니다. 이전 버전에 대한 릴리스 노트는 참조를 위해 포함됩니다.
 
 ## Storefront 카탈로그 서비스
+
+### 2026년 12월
+
+**릴리스 날짜**: 2026년 12월 22일
+
+![새로 만들기](../assets/new.svg) **새 `dataType` 필드**—이제 카탈로그 서비스 GraphQL API에 `ProductViewAttribute` 형식의 `dataType`(`String`) 필드가 포함되므로 상점 소비자가 제품 특성을 렌더링할 때 특성의 저장된 데이터 형식을 식별할 수 있습니다. 특성 값에서 형식을 유추하지 않고 형식 메타데이터가 없거나 알 수 없는 경우 필드가 `UNKNOWN_DATA_TYPE`을(를) 반환합니다. 클라우드 인프라(PaaS)의 Adobe Commerce의 경우 필드를 사용할 수 있지만 데이터 수집이 아직 형식 메타데이터를 채우지 않으므로 소비자는 `UNKNOWN_DATA_TYPE`을(를) 예상해야 합니다. 저장된 데이터 형식을 반환하는 것은 이 메타데이터를 채우는 데이터 수집에 따라 다릅니다.<!--DATA-7208-->
+
 
 ### 2026년 8월
 
