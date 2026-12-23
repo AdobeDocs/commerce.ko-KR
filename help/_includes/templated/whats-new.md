@@ -1,7 +1,7 @@
 ---
-source-git-commit: fb52e7d90d83554e3ab9877acf26ca6e3f21f4d5
+source-git-commit: 7724a77cc15b3b82d7d904cb9535f1f6d1792ec4
 workflow-type: tm+mt
-source-wordcount: '2247'
+source-wordcount: '2074'
 ht-degree: 1%
 ---
 # 새로운 기능 템플릿
@@ -56,6 +56,3 @@ ht-degree: 1%
 | 통합 셸의 새 Commerce 관리 UI를 설명하는 [릴리스 정보](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/release-notes) 섹션이 추가되었습니다. | 주요 업데이트 | [2026년 10월 28일](https://github.com/AdobeDocs/commerce.en/commit/deeb39e389025bc472e7a8e1502ad846b8844fa0) |
 | Adobe Commerce as a Cloud Service에 대한 프로덕션 [릴리스 노트](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/release-notes)를 추가했습니다. | 릴리스 정보 | [2026년 10월 28일](https://github.com/AdobeDocs/commerce.en/commit/602e3adbbe2e238c46b249ec9dd057a46e2b6456) |
 | 최신 [소스 log-codes.md](https://github.com/magento/commerce-data-export/blob/main/dev/tests/log-codes.md)에서 [데이터 내보내기 로그 코드 참조](https://experienceleague.adobe.com/ko/docs/commerce/saas-data-export/logs-troubleshooting/log-codes-reference)을(를) 업데이트했습니다. | 기술 | [2026년 10월 26일](https://github.com/AdobeDocs/commerce.en/commit/fd4ea4603999043844c786da3ab1e84fb8d4d4aa) |
-| <br/>결제 서비스 2.17.0 설명서에 구성, 자격 요건 및 송장 발행 워크플로 등 선택적 [PayPal Express 검토 페이지](https://experienceleague.adobe.com/ko/docs/commerce/payment-services/payments-checkout/payments-options#paypal-express-review-page) 및 [Overcapture](https://experienceleague.adobe.com/ko/docs/commerce/payment-services/payments-checkout/manage/over-capture)에 대한 지침이 추가되었습니다. | 주요 업데이트 | [2026년 10월 23일](https://github.com/AdobeDocs/commerce.en/commit/d2bcc58f34af50f26d4a4f082e5b3fc30089ab58) |
-| 고객과 파트너가 Commerce 오퍼링을 탐색하고, 구현 아키텍처를 비교하고, 마이그레이션 및 통합을 계획할 수 있는 새로운 시작점인 [Adobe Commerce 정보 센터](https://experienceleague.adobe.com/ko/docs/commerce/information-center/overview)를 추가했습니다. 상점, 결제, Commerce 서비스, AEM Assets, Adobe Commerce Optimizer, 샌드박스 환경 및 Adobe Experience Platform에 대한 역할 기반 탐색 및 구현 안내서와 자세한 제품 설명서에 대한 링크가 포함되어 있습니다. | 주요 업데이트, 새 주제 | [2026년 10월 21일](https://github.com/AdobeDocs/commerce.en/commit/fcb3c575a9af82ee75408fba4b4fe7cee5dbffa4) |
-| Adobe Commerce as a Cloud Service에 Adobe Managed Services을 포함하도록 [공유 권한](https://experienceleague.adobe.com/ko/docs/commerce/cloud-service/security/shared-responsibility) 표를 업데이트했습니다. | 주요 업데이트 | [2026년 10월 21일](https://github.com/AdobeDocs/commerce.en/commit/56bb1f5c9723842386af60afe5611c85213f4aeb) |
